@@ -1,0 +1,59 @@
+# SNES SPC700 Player and improved SNESAPU.DLL
+
+## Overview
+* The **SNES SPC700 Player** is a software for playing Super NES (SNES) music files (SPC) on your PC.
+* Based on [SNESAPU.DLL](http://www.alpha-ii.com/) v2.0, which has a reputation for reproducibility and sound quality, it incorporates some of the features of the latest v3.0 and its own extensions.
+* Supported compatible Script700, 32-bits float output, and no need to install a another runtime/framework, no use of system registry, simple and compact design.
+
+## Download
+* Please visit [release page](https://github.com/dgrfactory/spcplay/releases).
+
+## Supported OS
+* x86 Windows 2000, XP, Vista, 7, 8, 8.1, 10
+* x64 Windows Vista, 7, 8, 8.1, 10
+* Maybe also work on Linux with [Wine](https://www.winehq.org/) installed, but not guaranteed to.
+
+## Documents
+* How to use SNES SPC700 Player
+  * Now writing...
+* About improved SNESAPU.DLL
+  * Now writing...
+
+## How to build
+### spcplay.exe
+* Build commands:  
+  ⚠️Required software: dcc32 (Delphi6 UP2 RTL3)
+  ```
+  rc.exe /l 0x411 /fo spcplay.res /d "NDEBUG" spcplay.rc
+  dcc32.exe spcplay.dpr
+  ```
+
+### snesapu.dll (SNES SPC700 emulator)
+* Forks from [Alpha-II Productions](https://www.alpha-ii.com/)  
+* Build commands:  
+  ⚠️Required softwares: VC++ (VC++6 SP6), nasm (Netwide Assembler)
+  ```
+  nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\SPC700.obj SPC700.asm
+  nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\DSP.obj DSP.asm
+  nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\APU.obj APU.asm
+  rc.exe /l 0x411 /fo .\Release\version.res /d "NDEBUG" version.rc
+  cl.exe @option\snesapu-cl.txt
+  link.exe @option\snesapu-link.txt
+  ```
+* For 3rd-party players:
+  ```
+  copy /y thirdparty\* .
+    : (nasm, rc, cl)
+  link.exe @option\snesapu-3rd-link.txt
+  ```
+
+### spccmd.exe
+* Build commands:  
+  ⚠️Required software: dcc32 (Delphi6 UP2 RTL3)
+  ```
+  rc.exe /l 0x411 /fo spccmd.res /d "NDEBUG" spccmd.rc
+  dcc32.exe spccmd.dpr
+  ```
+
+## FAQ
+* Now writing...
