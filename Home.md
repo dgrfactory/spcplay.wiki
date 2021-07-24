@@ -1,5 +1,7 @@
 # SNES SPC700 Player and improved SNESAPU.DLL
 
+![SNES SPC700 Player](https://dgrfactory.jp/img/spcplaye.png)
+
 ## Overview
 * The **SNES SPC700 Player** is a software for playing Super NES (SNES) music files (SPC) on your PC.
 * Based on [SNESAPU.DLL](http://www.alpha-ii.com/) v2.0, which has a reputation for reproducibility and sound quality, it incorporates some of the features of the latest v3.0 and its own extensions.
