@@ -16,10 +16,8 @@
 * Maybe also work on Linux with [Wine](https://www.winehq.org/) installed, but not guaranteed to.
 
 ## Documents
-* How to use SNES SPC700 Player
-  * Now writing...
-* About improved SNESAPU.DLL
-  * Now writing...
+* [[How to use SNES SPC700 Player]]
+* [[About improved SNESAPU.DLL]]
 
 ## How to build
 ### spcplay.exe
@@ -58,4 +56,28 @@
   ```
 
 ## FAQ
-* Now writing...
+1. The sound stops suddenly while playing music.
+   * SNES SPC700 Player stops playing to protect your ears and equipment in the event of an unexpected loud volume.
+   * If you want to disable this behavior, lower the volume in the settings, or edit spcplay.ini.
+     ```
+     OPTION   0 : 4353
+         ⬇️
+     OPTION   0 : 2147488001
+     (Add 2147483648 to the original value)
+     ```
+1. Window is too small on high-resolution display.
+   * You can increase the window scale by 1.5 or 2 times by editing spcplay.ini.
+     ```
+     SCALE    0 : 100
+         ⬇️
+     SCALE    0 : 150
+         or
+     SCALE    0 : 200
+     ```
+1. The characters (font) are broken.
+   * You can change the font by editing spcplay.ini, please try specifying a name for the evenly spaced font.
+     ```
+     FONTNAME 3 : 
+         ⬇️
+     FONTNAME 3 : Lucida Console
+     ```
