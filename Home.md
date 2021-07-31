@@ -20,7 +20,7 @@
 * [[About improved SNESAPU.DLL]]
 
 ## How to build
-### spcplay.exe
+### spcplay.exe (SNES SPC700 Player)
 * Build commands:  
   ⚠️Required software: dcc32 (Delphi6 UP2 RTL3)
   ```
@@ -28,7 +28,7 @@
   dcc32.exe spcplay.dpr
   ```
 
-### snesapu.dll (SNES SPC700 emulator)
+### snesapu.dll (SNES SPC700 Emulator)
 * Forks from [Alpha-II Productions](https://www.alpha-ii.com/)  
 * Build commands:  
   ⚠️Required softwares: VC++ (VC++6 SP6), nasm (Netwide Assembler)
