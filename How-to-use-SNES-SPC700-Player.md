@@ -58,6 +58,13 @@
 |`-` (Numeric keypad)|Volume down|
 |`+` (Numeric keypad)|Volume up|
 
+## Mouse shortcuts
+
+|Button|Operation|
+|------|---------|
+|`Right` button|Use another functions|
+|`4th` / `5th` button|Change information indicator|
+
 ## Graphic indicator
 
 ![SNES SPC700 Player](https://dgrfactory.jp/img/spcplaye.png)
