@@ -2,8 +2,8 @@
 
 |Key|Operation|
 |---|---------|
-|`Left`/`Right`|Change information indicator|
-|`Up`/`Down`|Select file in playlist|
+|`Up` / `Down`|Select file in playlist|
+|`Left` / `Right`|Change information indicator|
 |`Shift`|Use another functions|
 |`Enter`|Play selected file in playlist|
 |`Ctrl+Enter`|Randomly select from playlist|
@@ -38,8 +38,8 @@
 |`Delete`|Delete selected file in playlist|
 |`Ctrl+Delete`|Clear all files in playlist|
 |`Pause/Break`|Change DEC / HEX|
-|`F1`~`F8`|Channel mask|
-|`Ctrl+F1`~`Ctrl+F8`|Channel solo|
+|`F1` ~ `F8`|Channel mask|
+|`Ctrl+F1` ~ `Ctrl+F8`|Channel solo|
 |`F9`|Toggle channel mask for all channels|
 |`Ctrl+F9`|Reset channel mask for all channels|
 |`ESC`|Minimize window|
@@ -104,18 +104,18 @@ Use right click on mouse, or space key.
 |102|Version mismatch|Please use same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|111|Cannot read SPCPLAY.EXE|Please perform storage error checking.|
-|112|Cannot read SPCPLAY.EXE|Please perform storage error checking.|
-|113|Cannot read SPCPLAY.EXE|Please perform storage error checking.|
-|114|Cannot read SPCPLAY.EXE|Please perform storage error checking.|
+|111|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
+|112|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
+|113|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
+|114|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
 |119|SPCPLAY.EXE is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121|Cannot read SNESAPU.DLL|Please perform storage error checking.|
-|122|Cannot read SNESAPU.DLL|Please perform storage error checking.|
-|123|Cannot read SNESAPU.DLL|Please perform storage error checking.|
-|124|Cannot read SNESAPU.DLL|Please perform storage error checking.|
+|121|Cannot read SNESAPU.DLL|Please execute storage error checking.|
+|122|Cannot read SNESAPU.DLL|Please execute storage error checking.|
+|123|Cannot read SNESAPU.DLL|Please execute storage error checking.|
+|124|Cannot read SNESAPU.DLL|Please execute storage error checking.|
 |129|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201|Cannot read SPC file|Please select a file again.|
-|202|Cannot read SPC file|Please perform storage error checking.|
+|202|Cannot read SPC file|Please execute storage error checking.|
 |203|SPC format error|Please select a different file.|
 |251|Cannot write file|Please check storage write permissions.|
 |252|Cannot write file|Please check storage write permissions.|
