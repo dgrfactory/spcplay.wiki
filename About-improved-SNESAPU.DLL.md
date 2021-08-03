@@ -7,7 +7,7 @@ Script700 allows you to play these special SPCs by mimicking the main CPU instru
 [KUROHANE Works](https://kurohane.net) has made a summary page for the list of known Script700.  
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
-For coding Script700, we provide an extension plugin for VSCode.  
+For coding Script700, provided an extension plugin for VSCode.  
 This plug-in provides functions such as instruction highlighting.  
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
 
