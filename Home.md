@@ -23,7 +23,7 @@
 ### spcplay.exe (SNES SPC700 Player)
 * Build commands:  
   * ⚠️Required software: dcc32 (Delphi6 UP2 RTL3)  
-    I don't know how to do anything else build tools. Do it at your own risk.
+    I don't know how to do anything else build tools, please do it at your own risk.
     ```
     rc.exe /l 0x411 /fo spcplay.res /d "NDEBUG" spcplay.rc
     dcc32.exe spcplay.dpr
@@ -33,7 +33,7 @@
 * Forks from [Alpha-II Productions](https://www.alpha-ii.com/)  
 * Build commands:  
   * ⚠️Required softwares: VC++ (VC++6 SP6), [nasm](https://www.nasm.us/) (Netwide Assembler)  
-    I don't know how to do anything else build tools. Do it at your own risk.
+    I don't know how to do anything else build tools, please do it at your own risk.
     ```
     nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\SPC700.obj SPC700.asm
     nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\DSP.obj DSP.asm
@@ -52,7 +52,7 @@
 ### spccmd.exe (optional tool)
 * Build commands:  
   * ⚠️Required software: dcc32 (Delphi6 UP2 RTL3)  
-    I don't know how to do anything else build tools. Do it at your own risk.
+    I don't know how to do anything else build tools, please do it at your own risk.
     ```
     rc.exe /l 0x411 /fo spccmd.res /d "NDEBUG" spccmd.rc
     dcc32.exe spccmd.dpr
