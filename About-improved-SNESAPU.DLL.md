@@ -1,14 +1,20 @@
 ## Features
 
-SNESAPU published here is based on version 2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
+The SNESAPU published here is based on version 2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
 Some features are ported from version 3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
 
-* Supported 8-point sinc interporation.
-* Added low-pass filter used in the actual APU.
+Includes:
+* 8-point sinc interporation.
+* Low-pass filter used in the actual APU.
 * Same noise generation algorithm as in the actual APU.
-* Various additional options. (Force noise, and disable surround, pitch modulation, pitch bend, FIR, envelope, noise)
-* Supported Script700/TimerTrick compatible.
-* Supported data transfer to actual APU using external equipment.
+* Various options. (Force noise, and disable surround, pitch modulation, pitch bend, FIR, envelope, noise)
+* Script700/TimerTrick compatible.
+* Data transfer to actual APU using external equipment.
+* Switching context.
+
+Excludes:
+* Mixing routines with integer and MMX. (Using floating-point only)
+* API to retrieve BRR-decoded waveforms.
 
 ## How to emulate
 
