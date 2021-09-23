@@ -1,9 +1,8 @@
-## About
+## Features
 
 SNESAPU published here is based on version 2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
 Some features are ported from version 3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
 
-Features:
 * Supported 8-point sinc interporation.
 * Added low-pass filter used in the actual APU.
 * Same noise generation algorithm as in the actual APU.
