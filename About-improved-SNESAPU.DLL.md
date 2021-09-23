@@ -1,3 +1,25 @@
+## About
+
+SNESAPU published here is based on version 2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
+Some features are ported from version 3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
+
+Features:
+* Supported 8-point sinc interporation.
+* Added low-pass filter used in the actual APU.
+* Same noise generation algorithm as in the actual APU.
+* Various additional options. (Force noise, and disable surround, pitch modulation, pitch bend, FIR, envelope, noise)
+* Supported Script700/TimerTrick compatible.
+* Supported data transfer to actual APU using external equipment.
+
+## How to emulate
+
+To emulate SPC700 and DSP, call the SNESAPU APIs in the following order:
+1. `void SetAPUOpt(u32 mixType, u32 numChn, u32 bits, u32 rate, u32 inter, u32 opts);`
+2. `void LoadSPCFile(void *pFile);`
+3. `void* EmuAPU(void *pBuf, u32 len, u8 type);`
+
+See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h) for a description of each API.
+
 ## Compatible Script700 support
 
 The **Script700** is an auxiliary script of SPC700 used in Japan.  
@@ -6,6 +28,9 @@ Script700 allows you to play these special SPCs by mimicking the main CPU instru
 
 [KUROHANE Works](https://kurohane.net) has made a summary page for the list of known Script700.  
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
+
+For using Script 700, save Script 700 code to a file with same name as the SPC file, and change extension to '700'.  
+For example, if you want to apply Script700 to 'sample.spc', write the code in 'sample.700'.
 
 For coding Script700, provided an extension plugin for VSCode.  
 This plug-in provides functions such as instruction highlighting.  
@@ -19,9 +44,8 @@ See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_
 
 To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU APIs in the following order:
 1. `void LoadSPCFile(void *pFile);`
-   * *pFile*: Pointer of 66048 byte SPC file buffer
 2. `u32 TransmitSPC(u32 addr);`
-   * *addr*: Data address of parallel port (ex. 0x378)
+   * *addr*: Data address of parallel port. (ex. 0x378)
    * **Result**: 0=Success, not 0=Failed
 
 |Result|Cause|
@@ -35,6 +59,6 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU API
 
 ## SPC module support on G.I.M.I.C
 
-In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.net) which operates a retro music chip and outputs high quality sound.  
-This device with [GMC-SPC2 module](https://gimic.net/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without the need for make electronic circuitry.  
+In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
+This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without the need for make electronic circuitry.  
 The improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.
