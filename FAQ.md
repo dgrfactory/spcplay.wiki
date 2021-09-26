@@ -1,0 +1,43 @@
+## Sound stops suddenly while playing music.
+
+* The **SNES SPC700 Player** stops playing to protect your ears and equipment in the event of an unexpected loud volume.
+* If you want to disable this behavior, lower the volume in the settings, or edit spcplay.ini.
+  ```
+  OPTION   0 : 4353
+      ⬇️
+  OPTION   0 : 2147488001
+  (Add 2147483648 to the original value)
+  ```
+
+## Window is too small on high-resolution display.
+
+* You can increase the window scale by 1.5 or 2 times by editing spcplay.ini.
+  ```
+  SCALE    0 : 100
+      ⬇️
+  SCALE    0 : 150
+      or
+  SCALE    0 : 200
+  ```
+
+## Text displayed in indicator is corrupt.
+
+* You can change the font by editing spcplay.ini, please try specifying a name for the evenly spaced font.
+  ```
+  FONTNAME 3 : 
+      ⬇️
+  FONTNAME 3 : Lucida Console
+  ```
+
+## Menu bar does not displayed in English.
+
+* Try editing spcplay.ini to force it to display in English.
+  ```
+  LANGUAGE 1 : 0
+      ⬇️
+  LANGUAGE 1 : 2
+  ```
+
+## Is there a way to save music as a .wav file?
+
+* See also: [[How to convert to .wav file|How-to-use-SNES-SPC700-Player#how-to-convert-to-wav-file]]
