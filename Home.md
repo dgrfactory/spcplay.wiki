@@ -5,23 +5,25 @@
 ## Overview
 
 * The **SNES SPC700 Player** is a software for playing Super NES (SNES) music files (SPC) on your PC.
-* Based on [SNESAPU.DLL](http://www.alpha-ii.com/) v2.0, which has a reputation for reproducibility and sound quality, it incorporates some of the features of the latest v3.0 and its own extensions.
-* Simple and compact design.
+* Based on [SNESAPU.DLL](http://www.alpha-ii.com/) v2.0 which has a reputation for sound quality, includes some features of v3.0 and proprietary enhancements, and fixes many bugs.
+* This software has a lot of features for playing SPC, but is understated visual, therefore suitable for background playback.
 
 ## Features
 
-* High quority, 32-bits floating-point mixing.
+* High quority sound, 32-bits floating-point mixing, and crackle-noise canceller.
 * Liner, cubic, gaussian, and sinc interporation.
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
-* Mute, and force noise per channel.
+* Mute, and force noise each channel.
 * Same low-pass filter as in actual.
 * BASS boost.
-* Force disable DSP options. (surround, echo, pitch modulation, pitch bend, FIR, envelope, and noise)
+* Force disable DSP options (surround, echo, pitch modulation, pitch bend, FIR, envelope, and noise).
 * Graphic indicator, SPC700 and DSP registers viewer.
-* Fast seek, A-B repeat.
+* Fast seek (especially rewind).
+* A variety of repeat methods (single, multi, random, shuffle, A-B repeat).
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
 * No need to install a another runtime or framework.
 * Not save in system registry, so simply delete application's files to uninstall.
+* Simple and compact design.
 
 ## Download binary
 
@@ -39,3 +41,8 @@
 * [[About improved SNESAPU.DLL]]
 * [[How to build]]
 * [[FAQ]]
+
+## Partners
+
+* [KUROHANE Works](https://kurohane.net)
+* [G.I.M.I.C Project](https://gimic.jp)
