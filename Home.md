@@ -19,9 +19,9 @@
 * Force disable DSP options (surround, echo, pitch modulation, pitch bend, FIR, envelope, and noise).
 * Graphic indicator, SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
-* A variety of repeat methods (single, multi, random, shuffle, A-B repeat).
+* A variety of repeat methods (single, loop all, random, shuffle, A-B repeat).
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
-* No need to install a another runtime or framework.
+* No need to install a another runtime and framework.
 * Not save in system registry, so simply delete application's files to uninstall.
 * Simple and compact design.
 
