@@ -1,7 +1,7 @@
 ## Sound stops suddenly while playing music.
 
 * The **SNES SPC700 Player** stops playing to protect your ears and equipment in the event of an unexpected loud volume.
-* If you want to disable this behavior, lower the volume in the settings, or edit spcplay.ini.
+* If you want to disable this behavior, lower the volume in the settings, or edit the SPCPLAY.INI.
   ```
   OPTION   0 : 4353
       ⬇️
@@ -11,7 +11,7 @@
 
 ## Window is too small on high-resolution display.
 
-* You can increase the window scale by 1.5 or 2 times by editing spcplay.ini.
+* You can increase the window scale by 1.5 or 2 times by editing the SPCPLAY.INI.
   ```
   SCALE    0 : 100
       ⬇️
@@ -22,7 +22,7 @@
 
 ## Text displayed in indicator is corrupt.
 
-* You can change the font by editing spcplay.ini, please try specifying a name for the evenly spaced font.
+* You can change the font by editing the SPCPLAY.INI, please try specifying a name for the evenly spaced font.
   ```
   FONTNAME 3 : 
       ⬇️
@@ -31,7 +31,7 @@
 
 ## Menu bar does not displayed in English.
 
-* Try editing spcplay.ini to force it to display in English.
+* Try editing the SPCPLAY.INI to force it to display in English.
   ```
   LANGUAGE 1 : 0
       ⬇️
