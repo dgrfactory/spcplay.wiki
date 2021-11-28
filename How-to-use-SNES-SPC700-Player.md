@@ -74,26 +74,27 @@ Mixer
 * Orange bar: Echo volume (Left / Right)
 * Cyan bar: Echo delay
 * Red bar: Echo feedback
-* Blue bar: Output (Left / Right)
+* Blue bar: Output level (Left / Right)
 
 Channels
-* Flags (ENP): Echo ON / Noise ON / Pitch modulation ON
+* Flags (EPN): Echo ON / Pitch modulation ON / Noise ON
 * Green bar: Channel volume (Left / Right)
 * Orange bar: Pitch
-* Red bar: Envelope
-* Blue bar: Output (Left / Right)
+* Red bar: Envelope height
+* Blue bar: Output level (Left / Right)
 
 ## How to change settings without closing menu
 
-Use right click on mouse, or space key.
+1. Highlight the items you want to select.
+2. Click right button on mouse, or push space key.
 
 ## How to convert to .wav file
 
 1. Open any SPC file.
-2. Stop playing.
-3. Click "SAVE" button.
+2. Click the "STOP" button, so stop playing.
+3. Click the "SAVE" button.
 4. Select "WAVE sound (*.wav)" from "Files of type" pulldown.
-5. Input any file name, and click "Save" button.
+5. Input any file name, and click the "Save" button.
 6. Click "OK" button in confirmation dialog.
 
 ## Error codes
