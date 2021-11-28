@@ -7,8 +7,11 @@ Includes:
 * 8-point sinc interporation.
 * Low-pass filter used in the actual APU.
 * Same noise generation algorithm as in the actual APU.
-* Various options. (Force noise, and disable surround, pitch modulation, pitch bend, FIR, envelope, noise)
-* Script700/TimerTrick compatible.
+* Additional DSP options.
+  * BASS boost.
+  * Surround canceller.
+  * Disable pitch modulation, pitch bend, FIR, envelope, and noise.
+* [Script700](#compatible-script700-support)/TimerTrick compatible.
 * Data transfer to actual APU using external equipment.
 * Switching context.
 
@@ -28,7 +31,7 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h
 ## Compatible Script700 support
 
 The **Script700** is an auxiliary script of SPC700 used in Japan.  
-Some songs (ex. puyopuyo, Furai no shiren) are not played simply by saving the SPC, because the SFC main CPU transfers additional data in real time.  
+Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving the SPC, because the SFC main CPU transfers additional data in real time.  
 Script700 allows you to play these special SPCs by mimicking the main CPU instructions.
 
 [KUROHANE Works](https://kurohane.net) has made a summary page for the list of known Script700.  
@@ -65,5 +68,7 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU API
 ## SPC module support on G.I.M.I.C
 
 In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
-This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without the need for make electronic circuitry.  
-The improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.
+This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without the need for make electronic circuitry.
+
+The improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
+The transfer time is about 1.7 seconds because the unique boot code increases the transfer capacity 3 times.
