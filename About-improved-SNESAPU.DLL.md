@@ -52,9 +52,11 @@ See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_
 
 To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU APIs in the following order:
 1. `void LoadSPCFile(void *pFile);`
-2. `u32 TransmitSPC(u32 addr);`
+2. `s32 TransmitSPC(u32 addr);`
    * *addr*: Data address of parallel port. (ex. 0x378)
-   * **Result**: 0=Success, not 0=Failed
+   * **Result**:
+     * 0 = Successful transfer
+     * not 0 = Failed, see below for the meaning of the numbers.
 
 |Result|Cause|
 |------|-----|
