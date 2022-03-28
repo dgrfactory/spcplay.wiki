@@ -37,7 +37,7 @@
 |`Shift+Insert`|Insert file to playlist|
 |`Delete`|Delete selected file in playlist|
 |`Ctrl+Delete`|Clear all files in playlist|
-|`Pause/Break`|Change DEC / HEX|
+|`Pause/Break`|Change DEC / HEX (source number only)|
 |`F1` ~ `F8`|Channel mask|
 |`Ctrl+F1` ~ `Ctrl+F8`|Channel solo|
 |`F9`|Toggle channel mask for all channels|
@@ -96,6 +96,17 @@ Channels
 4. Select "WAVE sound (*.wav)" from "Files of type" pulldown.
 5. Input any file name, and click the "Save" button.
 6. Click "OK" button in confirmation dialog.
+
+## What will change if turn on/off "SNES Echo/FIR Mathod" in "Expansion Flags"?
+
+ON (Default in v2.19.0 or later):
+* Echo processing is closer to the actual machine.
+* FIR filter is processed in 16-bit.
+* Writes the result of echo processing to 64KB RAM.
+
+OFF:
+* FIR filter is processed in 17-bit for higher sound quality.
+* Prevents the sound from cracking when the volume becomes too loud during echo processing.
 
 ## Error codes
 
