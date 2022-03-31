@@ -97,7 +97,7 @@ Channels
 5. Input any file name, and click the "Save" button.
 6. Click "OK" button in confirmation dialog.
 
-## What will change if turn on/off "SNES Echo/FIR Mathod" in "Expansion Flags"?
+## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
 ON (Default in v2.19.0 or later):
 * Echo processing is closer to the actual machine.
