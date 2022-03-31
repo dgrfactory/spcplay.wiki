@@ -37,7 +37,3 @@
       ⬇️
   LANGUAGE 1 : 2
   ```
-
-## Is there a way to save music as a .wav file?
-
-* See also: [[How to convert to .wav file|How-to-use-SNES-SPC700-Player#how-to-convert-to-wav-file]]
