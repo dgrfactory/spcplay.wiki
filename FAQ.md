@@ -38,7 +38,7 @@
   LANGUAGE 1 : 2
   ```
 
-## Sound breaks on songs that use loud echoes.
+## Sound is broken when loud echoes are used.
 
 If you are using v2.19.0 or later:
 
