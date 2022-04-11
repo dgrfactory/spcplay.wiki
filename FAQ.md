@@ -47,3 +47,13 @@ If you are using v2.19.0 or later:
 * If turning OFF this flag solves problem, the same problem may occur when playing a song on the actual device.
 * If problem does not occur on the actual device, it may be a bug in this software.  
   I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
+
+## My homebrew SPC is not playing properly.
+
+If you are using v2.19.0 or later:
+
+* First, try setting the following flags to OFF.  
+  "Settings" -> "Expansion Flags" -> "SNES Echo/FIR Method"
+* If turning OFF this flag solves problem, the same problem may occur when playing a song on the actual device.  
+  Probably not enough memory capacity of the SPC700, not your PC.
+* Try reducing the sequence data or echo delay by experimenting.
