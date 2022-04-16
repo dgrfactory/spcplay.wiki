@@ -85,7 +85,7 @@ Channels
 
 ## How to change settings without closing menu
 
-1. Highlight the items you want to select.
+1. Highlight any items you want to select.
 2. Click right button on mouse, or push space key.
 
 ## How to convert to .wav file
@@ -102,11 +102,11 @@ Channels
 ON (Default in v2.19.0 or later):
 * Echo processing is closer to the actual machine.
 * FIR filter is processed in 16-bit.
-* Writes the result of echo processing to 64KB RAM.
+* Writes result of echo processing to 64KB RAM.
 
 OFF:
 * FIR filter is processed in 17-bit for higher sound quality.
-* Prevents the sound from cracking when the volume becomes too loud during echo processing.
+* Prevents sound from cracking when volume becomes too loud during echo processing.
 
 ## Error codes
 
@@ -131,7 +131,7 @@ OFF:
 |203|SPC format error|Please select a different file.|
 |251|Cannot write file|Please check storage write permissions.|
 |252|Cannot write file|Please check storage write permissions.|
-|302|Sound device is not ready|Please check the sound device is connected properly.|
+|302|Sound device is not ready|Please check sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
 |306|Sound device driver is broken|Please restart computer or reinstall sound driver.|
 |307|Unable to allocate memory|Please restart computer.|
