@@ -5,8 +5,8 @@ Some features are ported from version 3.0, however, in order to reduce maintenan
 
 Includes:
 * 8-point sinc interporation.
-* Low-pass filter used in the actual APU.
-* Same noise generation algorithm as in the actual APU.
+* Low-pass filter used in the actual device.
+* Same noise generation algorithm as in the actual device.
 * Additional DSP options.
   * BASS boost.
   * Surround canceller.
@@ -31,23 +31,23 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h
 ## Compatible Script700 support
 
 The **Script700** is an auxiliary script of SPC700 used in Japan.  
-Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving the SPC, because the SFC main CPU transfers additional data in real time.  
-Script700 allows you to play these special SPCs by mimicking the main CPU instructions.
+Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving a SPC, because SFC main CPU transfers additional data in real time.  
+Script700 allows you to play these special SPCs by mimicking main CPU instructions.
 
 [KUROHANE Works](https://kurohane.net) has made a summary page for the list of known Script700.  
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
-For using Script 700, save Script 700 code to a file with same name as the SPC file, and change extension to '700'.  
-For example, if you want to apply Script700 to 'sample.spc', write the code in 'sample.700'.
+For using Script700, save Script700 code to a file with same name as the SPC file, and change extension to '700'.  
+For example, if you want to apply Script700 to 'sample.spc', write a code in 'sample.700'.
 
 For coding Script700, provided an extension plugin for VSCode.  
 This plug-in provides functions such as instruction highlighting.  
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
 
-## APU communication support using the parallel (LPT) port
+## APU communication support using parallel (LPT) port
 
-Improved SNESAPU.DLL supports data transfer to SHVC-SOUND using the parallel port.  
-Refer to the following pages for the electronic circuits for transfer.  
+Improved SNESAPU.DLL supports data transfer to SHVC-SOUND using parallel port.  
+Refer to the following pages for electronic circuits for transfer.  
 See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_apu_en.php)
 
 To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU APIs in the following order:
@@ -56,7 +56,7 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU API
    * *addr*: Data address of parallel port. (ex. 0x378)
    * **Result**:
      * 0 = Successful transfer
-     * not 0 = Failed, see below for the meaning of the numbers.
+     * not 0 = Failed, see below for the meaning of numbers.
 
 |Result|Cause|
 |------|-----|
@@ -70,7 +70,7 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU API
 ## SPC module support on G.I.M.I.C
 
 In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
-This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without the need for make electronic circuitry.
+This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without need for make electronic circuitry.
 
 The improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
-The transfer time is about 1.7 seconds because the unique boot code increases the transfer capacity 3 times.
+Transfer time of this function is about 1.7 seconds, because unique boot code increases transfer capacity 3 times.
