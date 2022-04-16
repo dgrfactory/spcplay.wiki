@@ -1,17 +1,17 @@
 ## Sound stops suddenly while playing music, but indicator appears to be working.
 
-* The **SNES SPC700 Player** stops playing to protect your ears and equipment in the event of an unexpected loud volume.
-* If you want to disable this behavior, lower the volume in the settings, or edit the SPCPLAY.INI.
+* The **SNES SPC700 Player** stops playing to protect your ears and equipment in a event of an unexpected loud volume.
+* If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
   ```
   OPTION   0 : 4353
       ⬇️
   OPTION   0 : 2147488001
-  (Add 2147483648 to the original value)
+  (Add 2147483648 to original value)
   ```
 
 ## Window is too small on high-resolution display, want to larger more.
 
-* You can increase the window scale by 1.5 or 2 times by editing the SPCPLAY.INI.
+* You can increase window scale by 1.5 or 2 times by editing SPCPLAY.INI.
   ```
   SCALE    0 : 100
       ⬇️
@@ -22,7 +22,7 @@
 
 ## Text displayed in indicator is corrupt, want to change to another font.
 
-* You can change the font by editing the SPCPLAY.INI, please try specifying a name for the evenly spaced font.
+* You can change a font by editing SPCPLAY.INI, please try specifying a name for an evenly spaced font.
   ```
   FONTNAME 3 : 
       ⬇️
@@ -31,7 +31,7 @@
 
 ## Menu bar does not displayed in English.
 
-* Try editing the SPCPLAY.INI to force it to display in English.
+* Try editing SPCPLAY.INI to force it to display in English.
   ```
   LANGUAGE 1 : 0
       ⬇️
@@ -45,7 +45,7 @@ If you are using v2.19.0 or later:
 * First, try setting the following flags to OFF.  
   "Settings" -> "Expansion Flags" -> "SNES Echo/FIR Method"
 * If turning OFF this flag solves problem, the same problem may occur when playing a song on the actual device.
-* If problem does not occur on the actual device, it may be a bug in this software.  
+* If this problem does not occur on the actual device, or if the song is from a game that has already been released, it may be a bug in this software.  
   I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
 ## My homebrew SPC is not playing properly.
@@ -56,4 +56,11 @@ If you are using v2.19.0 or later:
   "Settings" -> "Expansion Flags" -> "SNES Echo/FIR Method"
 * If turning OFF this flag solves problem, the same problem may occur when playing a song on the actual device.  
   Probably not enough memory capacity of the SPC700, not your PC.
-* Try reducing the sequence data or echo delay by experimenting.
+* Try reducing echo delay, changing echo address, or changing position of BRR data.
+
+Why can other players play fine?
+
+* DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.
+* However, most emulators support larger bits and sampling rates for high-quality sound reproduction.
+* To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.
+* SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.
