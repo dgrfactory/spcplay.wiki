@@ -1,7 +1,7 @@
 ## Features
 
-The SNESAPU published here is based on version 2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
-Some features are ported from version 3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
+The SNESAPU published here is based on v2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
+Some features are ported from v3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
 
 Includes:
 * 8-point sinc interporation.
@@ -21,7 +21,7 @@ Excludes:
 
 ## How to emulate
 
-To emulate SPC700 and DSP, call the SNESAPU APIs in the following order:
+To emulate SPC700 and DSP, call SNESAPU APIs in the following order:
 1. `void SetAPUOpt(u32 mixType, u32 numChn, u32 bits, u32 rate, u32 inter, u32 opts);`
 2. `void LoadSPCFile(void *pFile);`
 3. `void* EmuAPU(void *pBuf, u32 len, u8 type);`
@@ -34,10 +34,10 @@ The **Script700** is an auxiliary script of SPC700 used in Japan.
 Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving a SPC, because SFC main CPU transfers additional data in real time.  
 Script700 allows you to play these special SPCs by mimicking main CPU instructions.
 
-[KUROHANE Works](https://kurohane.net) has made a summary page for the list of known Script700.  
+[KUROHANE Works](https://kurohane.net) has made a summary page for list of known Script700.  
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
-For using Script700, save Script700 code to a file with same name as the SPC file, and change extension to '700'.  
+For using Script700, save Script700 code to a file with same name as SPC file, and change extension to '700'.  
 For example, if you want to apply Script700 to 'sample.spc', write a code in 'sample.700'.
 
 For coding Script700, provided an extension plugin for VSCode.  
@@ -50,13 +50,13 @@ Improved SNESAPU.DLL supports data transfer to SHVC-SOUND using parallel port.
 Refer to the following pages for electronic circuits for transfer.  
 See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_apu_en.php)
 
-To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU APIs in the following order:
+To transfer data, install "GiveIO" or "InpOut32" first, and call SNESAPU APIs in the following order:
 1. `void LoadSPCFile(void *pFile);`
 2. `s32 TransmitSPC(u32 addr);`
    * *addr*: Data address of parallel port. (ex. 0x378)
    * **Result**:
      * 0 = Successful transfer
-     * not 0 = Failed, see below for the meaning of numbers.
+     * not 0 = Failed, see below for meaning of numbers.
 
 |Result|Cause|
 |------|-----|
@@ -72,5 +72,5 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call the SNESAPU API
 In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
 This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without need for make electronic circuitry.
 
-The improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
+This improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
 Transfer time of this function is about 1.7 seconds, because unique boot code increases transfer capacity 3 times.
