@@ -2,41 +2,41 @@
 
 |Key|Operation|
 |---|---------|
-|`Up` / `Down`|Select file in playlist|
-|`Left` / `Right`|Change information indicator|
+|`Up` / `Down`|Select file in the playlist|
+|`Left` / `Right`|Change the information indicator|
 |`Shift`|Use another functions|
-|`Enter`|Play selected file in playlist|
-|`Ctrl+Enter`|Randomly select from playlist|
+|`Enter`|Play selected a file in the playlist|
+|`Ctrl+Enter`|Randomly select file from the playlist|
 |`Ctrl+O`|Open any file|
-|`Ctrl+S`|Save playlist to storage|
+|`Ctrl+S`|Save the playlist to storage|
 |`Ctrl+P`|Play / Pause|
 |`Ctrl+R`|Restart|
 |`Ctrl+T`|Stop|
-|`Ctrl+Z`|Play previous file in playlist|
-|`Ctrl+X`|Play opened/selected file|
+|`Ctrl+Z`|Play previous file in the playlist|
+|`Ctrl+X`|Play opened/selected a file|
 |`Ctrl+C`|Pause|
 |`Ctrl+V`|Stop|
-|`Ctrl+B`|Play next file in playlist|
-|`Ctrl+Up`|Move selected files up in playlist|
-|`Ctrl+Down`|Move selected files down in playlist|
-|`Ctrl+Left`|Speed down|
-|`Ctrl+Right`|Speed up|
-|`Ctrl+,(<)`|Set loop start position|
-|`Ctrl+.(>)`|Set loop end position|
-|`Ctrl+/`|Reset loop position|
-|`Shift+Enter`|Randomly select from playlist|
-|`Shift+Up`|Play previous file in playlist|
-|`Shift+Down`|Play next file in playlist|
-|`Shift+Left`|Seek backward|
-|`Shift+Right`|Seek forward|
-|`Alt+Up`|Move selected files up in playlist|
-|`Alt+Down`|Move selected files down in playlist|
-|`Alt+Left`|Volume down|
-|`Alt+Right`|Volume up|
-|`Insert`|Append file to playlist|
-|`Shift+Insert`|Insert file to playlist|
-|`Delete`|Delete selected file in playlist|
-|`Ctrl+Delete`|Clear all files in playlist|
+|`Ctrl+B`|Play next file in the playlist|
+|`Ctrl+Up`|Move selected a file to up in the playlist|
+|`Ctrl+Down`|Move selected a file to down in the playlist|
+|`Ctrl+Left`|Speed to down|
+|`Ctrl+Right`|Speed to up|
+|`Ctrl+,(<)`|Set the loop start position|
+|`Ctrl+.(>)`|Set the loop end position|
+|`Ctrl+/`|Reset the loop position|
+|`Shift+Enter`|Randomly select from the playlist|
+|`Shift+Up`|Play previous file in the playlist|
+|`Shift+Down`|Play next file in the playlist|
+|`Shift+Left`|Seek to backward|
+|`Shift+Right`|Seek to forward|
+|`Alt+Up`|Move selected a file to up in the playlist|
+|`Alt+Down`|Move selected a file to down in the playlist|
+|`Alt+Left`|Volume to down|
+|`Alt+Right`|Volume to up|
+|`Insert`|Append a file to the playlist|
+|`Shift+Insert`|Insert a file to the playlist|
+|`Delete`|Delete selected a file in the playlist|
+|`Ctrl+Delete`|Clear all files in the playlist|
 |`Pause/Break`|Change DEC / HEX (source number only)|
 |`F1` ~ `F8`|Channel mask|
 |`Ctrl+F1` ~ `Ctrl+F8`|Channel solo|
@@ -44,26 +44,26 @@
 |`Ctrl+F9`|Reset channel mask for all channels|
 |`ESC`|Minimize window|
 |`0` (Numeric keypad)|Stop|
-|`1` (Numeric keypad)|Slow down|
-|`2` (Numeric keypad)|Play next file in playlist|
-|`3` (Numeric keypad)|Speed up|
-|`4` (Numeric keypad)|Seek backward|
+|`1` (Numeric keypad)|Speed to down|
+|`2` (Numeric keypad)|Play next file in the playlist|
+|`3` (Numeric keypad)|Speed to up|
+|`4` (Numeric keypad)|Seek to backward|
 |`5` (Numeric keypad)|Play / Pause|
-|`6` (Numeric keypad)|Seek forward|
-|`7` (Numeric keypad)|Decrease strength of stereo separator|
-|`8` (Numeric keypad)|Play previous file in playlist|
-|`9` (Numeric keypad)|Increase strength of stereo separator|
-|`/` (Numeric keypad)|Decrease strength of echo feedback|
-|`*` (Numeric keypad)|Increase strength of echo feedback|
-|`-` (Numeric keypad)|Volume down|
-|`+` (Numeric keypad)|Volume up|
+|`6` (Numeric keypad)|Seek to forward|
+|`7` (Numeric keypad)|Decrease strength of the stereo separator|
+|`8` (Numeric keypad)|Play previous file in the playlist|
+|`9` (Numeric keypad)|Increase strength of the stereo separator|
+|`/` (Numeric keypad)|Decrease strength of the echo feedback|
+|`*` (Numeric keypad)|Increase strength of the echo feedback|
+|`-` (Numeric keypad)|Volume to down|
+|`+` (Numeric keypad)|Volume to up|
 
 ## Mouse shortcuts
 
 |Button|Operation|
 |------|---------|
 |`Right` button|Use another functions|
-|`4th` / `5th` button|Change information indicator|
+|`4th` / `5th` button|Change the information indicator|
 
 ## Graphic indicator
 
@@ -101,20 +101,20 @@ Channels
 
 ON (Default in v2.19.0 or later):
 * Echo processing is closer to the actual machine.
-* FIR filter is processed in 16-bit.
-* Writes result of echo processing to 64KB RAM.
+* The FIR filter is processed in 16-bit.
+* Writes the result of echo processing to the 64KB RAM.
 
 OFF:
-* FIR filter is processed in 17-bit for higher sound quality.
-* Prevents sound from cracking when volume becomes too loud during echo processing.
+* The FIR filter is processed in 17-bit for higher sound quality.
+* Prevents the sound from cracking when volume becomes too loud during the echo processing.
 
 ## Error codes
 
 |Code|Cause|Solution|
 |----|-----|--------|
 |101|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|102|Version mismatch|Please use same version of SPCPLAY.EXE and SNESAPU.DLL.|
-|103|Version mismatch|Please use same version of SPCPLAY.EXE and SNESAPU.DLL.|
+|102|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
+|103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |111|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
 |112|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
@@ -131,10 +131,10 @@ OFF:
 |203|SPC format error|Please select a different file.|
 |251|Cannot write file|Please check storage write permissions.|
 |252|Cannot write file|Please check storage write permissions.|
-|302|Sound device is not ready|Please check sound device is connected properly.|
+|302|Sound device is not ready|Please check a sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
-|306|Sound device driver is broken|Please restart computer or reinstall sound driver.|
-|307|Unable to allocate memory|Please restart computer.|
-|310|Unable to use direct transfer mode|Please restart computer.|
-|332|Unable to use selected channels, bit, or sampling rate|Please change output settings.|
-|335|Unable to async mode|Please restart computer or reinstall sound driver.|
+|306|Sound device driver is broken|Please restart your computer or reinstall the sound driver.|
+|307|Unable to allocate memory|Please restart your computer.|
+|310|Unable to use direct transfer mode|Please restart your computer.|
+|332|Unable to use selected channels, bit, or sampling rate|Please change the output settings.|
+|335|Unable to async mode|Please restart your computer or reinstall the sound driver.|
