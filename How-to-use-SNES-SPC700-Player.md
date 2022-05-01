@@ -103,10 +103,12 @@ ON (Default in v2.19.0 or later):
 * Echo processing is closer to the actual machine.
 * The FIR filter is processed in 16-bit.
 * Writes the result of echo processing to the 64KB RAM.
+* If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ON.
 
 OFF:
 * The FIR filter is processed in 17-bit for higher sound quality.
 * Prevents the sound from cracking when volume becomes too loud during the echo processing.
+* If you are not concerned about reproducing the same sound as the actual device, and want higher sound quality, recommended to turn OFF.
 
 ## Error codes
 
