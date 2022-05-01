@@ -31,14 +31,14 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h
 ## Compatible Script700 support
 
 The **Script700** is an auxiliary script of SPC700 used in Japan.  
-Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving a SPC, because SFC main CPU transfers additional data in real time.  
+Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving an SPC, because SFC main CPU transfers additional data in real time.  
 The Script700 allows you to play these special SPCs by mimicking main CPU instructions.
 
 For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to '700'.  
 For example, if you want to apply the Script700 to 'sample.spc', write a code in 'sample.700'.  
 If you want to apply the Script700 for all SPC files in a folder at once, write script in the '65816.700' file instead.
 
-For example, here is the script to correctly play the spc of PuyoPuyo.  
+For example, here is the script to correctly play an SPC of PuyoPuyo.  
 If you write this in the '65816.700' file, you will be able to play it without hacking all SPC files.
 ```
 	m	0	w0
