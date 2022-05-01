@@ -38,7 +38,22 @@ Script700 allows you to play these special SPCs by mimicking main CPU instructio
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
 For using Script700, save Script700 code to a file with same name as the SPC file, and change extension to '700'.  
-For example, if you want to apply Script700 to 'sample.spc', write a code in 'sample.700'.
+For example, if you want to apply Script700 to 'sample.spc', write a code in 'sample.700'.  
+If you want to apply script700 for all SPCs in a folder at once, write script in the '65816.700' file instead.
+
+For example, here is the script to correctly play the spc of PuyoPuyo.  
+If you write this in the '65816.700' file, you will be able to play it without hacking all SPC files.
+```
+	m	0	w0
+:001
+	w	16384
+	a	#1	w0
+	m	w0	0
+
+	bra	001
+
+	e
+```
 
 For coding Script700, provided an extension plugin for VSCode.  
 This plug-in provides functions such as instruction highlighting.  
