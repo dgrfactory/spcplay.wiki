@@ -3,7 +3,7 @@
 The SNESAPU published here is based on v2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
 Some features are ported from v3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
 
-While there are several emulators that can faithfully reproduce the actual device, SNESAPU is not a perfect emulation because slightly old design.  
+While there are several emulators that can faithfully reproduce the actual device, SNESAPU is not perfect because slightly old design.  
 Instead, it offers high sound quality and numerous features that will delight those who enjoy SPC as a soundtrack.
 
 Includes:
