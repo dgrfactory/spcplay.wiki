@@ -32,14 +32,11 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h
 
 The **Script700** is an auxiliary script of SPC700 used in Japan.  
 Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving a SPC, because SFC main CPU transfers additional data in real time.  
-Script700 allows you to play these special SPCs by mimicking main CPU instructions.
+The Script700 allows you to play these special SPCs by mimicking main CPU instructions.
 
-[KUROHANE Works](https://kurohane.net) has made a summary page for the list of known Script700.  
-See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
-
-For using Script700, save Script700 code to a file with same name as the SPC file, and change extension to '700'.  
-For example, if you want to apply Script700 to 'sample.spc', write a code in 'sample.700'.  
-If you want to apply script700 for all SPCs in a folder at once, write script in the '65816.700' file instead.
+For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to '700'.  
+For example, if you want to apply the Script700 to 'sample.spc', write a code in 'sample.700'.  
+If you want to apply the Script700 for all SPC files in a folder at once, write script in the '65816.700' file instead.
 
 For example, here is the script to correctly play the spc of PuyoPuyo.  
 If you write this in the '65816.700' file, you will be able to play it without hacking all SPC files.
@@ -55,9 +52,16 @@ If you write this in the '65816.700' file, you will be able to play it without h
 	e
 ```
 
-For coding Script700, provided an extension plugin for VSCode.  
+There are many scripts that can be adapted to each game.  
+[KUROHANE Works](https://kurohane.net) has made a summary page for the list of known the Script700.  
+See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
+
+For coding the Script700, provided an extension plugin for VSCode.  
 This plug-in provides functions such as instruction highlighting.  
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
+
+To use the Script700 with SNESAPU alone, use the following API:  
+`s32 SetScript700(void *pSource);`
 
 ## APU communication support using parallel (LPT) port
 
@@ -85,7 +89,8 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 ## SPC module support on G.I.M.I.C
 
 In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
-This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output SFC music without need for make electronic circuitry.
+This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SFC music without need for make electronic circuitry.  
+In addition, it supports optical output and can extract sound from SNES without degradation.
 
 This improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
 Transfer time of this function is about 1.7 seconds, because unique boot code increases transfer capacity 3 times.
