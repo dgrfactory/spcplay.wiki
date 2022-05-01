@@ -3,6 +3,9 @@
 The SNESAPU published here is based on v2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
 Some features are ported from v3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
 
+While there are several emulators that can faithfully reproduce the actual device, SNESAPU is not a perfect emulation because slightly old design.  
+Instead, it offers high sound quality and numerous features that will delight those who enjoy SPC as a soundtrack.
+
 Includes:
 * 8-point sinc interporation.
 * Low-pass filter used in the actual device.
@@ -10,6 +13,7 @@ Includes:
 * Additional DSP options.
   * BASS boost.
   * Surround canceller.
+  * Synchronize envelope speed with play speed.
   * Disable pitch modulation, pitch bend, FIR, envelope, and noise.
 * [Script700](#compatible-script700-support)/TimerTrick compatible.
 * Data transfer to actual APU using external equipment.
@@ -34,12 +38,12 @@ The **Script700** is an auxiliary script of SPC700 used in Japan.
 Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving an SPC, because SFC main CPU transfers additional data in real time.  
 The Script700 allows you to play these special SPCs by mimicking main CPU instructions.
 
-For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to '700'.  
-For example, if you want to apply the Script700 to 'sample.spc', write a code in 'sample.700'.  
-If you want to apply the Script700 for all SPC files in a folder at once, write script in the '65816.700' file instead.
+For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to "700".  
+For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
+If you want to apply the Script700 for all SPC files in a folder at once, write script in the "65816.700" file instead.
 
 For example, here is the script to correctly play an SPC of PuyoPuyo.  
-If you write this in the '65816.700' file, you will be able to play it without hacking all SPC files.
+If you write this in the "65816.700" file, you will be able to play it without hacking all SPC files.
 ```
 	m	0	w0
 :001
