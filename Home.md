@@ -46,3 +46,7 @@
 
 * [KUROHANE Works](https://kurohane.net)
 * [G.I.M.I.C Project](https://gimic.jp)
+
+## 3rd-party tools
+
+* [SNES SPC700 Player Memory Viewer](https://github.com/gocha/spcmem)
