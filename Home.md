@@ -34,7 +34,7 @@
 * x86 Windows 2000, XP, Vista, 7, 8, 8.1, 10
 * x64 Windows Vista, 7, 8, 8.1, 10
 
-### ⚠️ NOTES
+⚠️NOTES
 * Maybe also work on Linux with [Wine](https://www.winehq.org/) installed, but not guaranteed to.
 
 ## Documents
