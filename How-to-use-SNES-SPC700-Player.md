@@ -88,7 +88,7 @@ Channels
 1. Highlight any items you want to select.
 2. Click right button on mouse, or push space key.
 
-## How to convert to .wav file
+## How to save music as a .wav file
 
 1. Open any SPC file.
 2. Click the "STOP" button, so stop playing.
