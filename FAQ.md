@@ -65,15 +65,24 @@ Why can other players play fine?
 * To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.
 * SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.
 
-## Want to save music as a wav file.
+## I want to save music as a wav file.
 
 * Please see ["How to save music as a .wav file"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-save-music-as-a-wav-file) section.
 
-## Numeric fonts changed after updating to v2.19.2 or later, want to change it back.
+## Numeric fonts changed after updating to v2.19.2 or later, I want to change it back.
 
 * Try editing SPCPLAY.INI to revert to the previous font.
   ```
   BMPFONT  0 : 0
       ⬇️
   BMPFONT  0 : 1
+  ```
+
+## I want to prevent the leading blank time from being adjusted on its own when some channels are output.
+
+* Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
+  ```
+  WAVBLANK 0 : 500
+      ⬇️
+  WAVBLANK 0 : -1
   ```
