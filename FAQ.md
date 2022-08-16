@@ -86,3 +86,18 @@ Why can other players play fine?
       ⬇️
   WAVBLANK 0 : -1
   ```
+
+## I scanned the package using VirusTotal, so some malwares were detected.
+
+Malware may be detected in slight vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
+Around the beginning of 2010, there was an outbreak of malware named "Induc" targeting Delphi.  
+Therefore, anti-virus softwares from some security vendors may detect it as malware just because it was built with Delphi.
+
+Unfortunately, since SNES SPC700 Player is built with Delphi, it is difficult to completely eliminate false-positives.  
+If you are probably worried about what VirusTotal has detected, I recommend using other players, or [build it yourself](https://github.com/dgrfactory/spcplay/wiki/How-to-build) from code.  
+Here are some other players what use my improved SNESAPU.
+
+* Kuroneko SPC - https://kurohane.net/seisanbutu.html
+* Music Player - https://debu0510.ifdef.jp/softr/souko.html
+* KbMedia Player - https://kobarin.sakura.ne.jp/
+* hoot - http://dmpsoft.s17.xrea.com/
