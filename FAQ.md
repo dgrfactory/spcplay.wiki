@@ -1,42 +1,42 @@
 ## Sound stops suddenly while playing music, but indicator appears to be working.
 
-* The **SNES SPC700 Player** stops playing to protect your ears and equipment in a event of an unexpected loud volume.
-* If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
-  ```
-  OPTION   0 : 4353
-      ⬇️
-  OPTION   0 : 2147488001
-  (Add 2147483648 to original value)
-  ```
+The **SNES SPC700 Player** stops playing to protect your ears and equipment in a event of an unexpected loud volume.  
+If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
+```
+OPTION   0 : 4353
+    ⬇️
+OPTION   0 : 2147488001
+(Add 2147483648 to original value)
+```
 
 ## Window is too small on high-resolution display, want to larger more.
 
-* You can increase window scale by 1.5 or 2 times by editing SPCPLAY.INI.
-  ```
-  SCALE    0 : 100
-      ⬇️
-  SCALE    0 : 150
-      or
-  SCALE    0 : 200
-  ```
+You can increase window scale by 1.5 or 2 times by editing SPCPLAY.INI.
+```
+SCALE    0 : 100
+    ⬇️
+SCALE    0 : 150
+    or
+SCALE    0 : 200
+```
 
 ## Text displayed in indicator is corrupt, want to change to another font.
 
-* You can change a font by editing SPCPLAY.INI, please try specifying a name for an evenly spaced font.
-  ```
-  FONTNAME 3 : 
-      ⬇️
-  FONTNAME 3 : Lucida Console
-  ```
+You can change a font by editing SPCPLAY.INI, please try specifying a name for an evenly spaced font.
+```
+FONTNAME 3 : 
+    ⬇️
+FONTNAME 3 : Lucida Console
+```
 
 ## Menu bar does not displayed in English.
 
-* Try editing SPCPLAY.INI to force it to display in English.
-  ```
-  LANGUAGE 1 : 0
-      ⬇️
-  LANGUAGE 1 : 2
-  ```
+Try editing SPCPLAY.INI to force it to display in English.
+```
+LANGUAGE 1 : 0
+    ⬇️
+LANGUAGE 1 : 2
+```
 
 ## Sound is broken when loud echoes are used, returns to normal when sound is reduced.
 
@@ -60,32 +60,32 @@ If you are using v2.19.0 or later:
 
 Why can other players play fine?
 
-* DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.
-* However, most emulators support larger bits and sampling rates for high-quality sound reproduction.
-* To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.
-* SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.
+* DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
+  However, most emulators support larger bits and sampling rates for high-quality sound reproduction.  
+  To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.  
+  SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.
 
 ## I want to save music as a wav file.
 
-* Please see ["How to save music as a .wav file"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-save-music-as-a-wav-file) section.
+Please see ["How to save music as a .wav file"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-save-music-as-a-wav-file) section.
 
 ## Numeric fonts changed after updating to v2.19.2 or later, I want to change it back.
 
-* Try editing SPCPLAY.INI to revert to the previous font.
-  ```
-  BMPFONT  0 : 0
-      ⬇️
-  BMPFONT  0 : 1
-  ```
+Try editing SPCPLAY.INI to revert to the previous font.
+```
+BMPFONT  0 : 0
+    ⬇️
+BMPFONT  0 : 1
+```
 
 ## I want to prevent the leading blank time from being adjusted on its own when some channels are output.
 
-* Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
-  ```
-  WAVBLANK 0 : 500
-      ⬇️
-  WAVBLANK 0 : -1
-  ```
+Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
+```
+WAVBLANK 0 : 500
+    ⬇️
+WAVBLANK 0 : -1
+```
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
