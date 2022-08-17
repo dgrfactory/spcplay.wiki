@@ -94,8 +94,7 @@ Around the beginning of 2010, there was an outbreak of malware named "Induc" tar
 Therefore, anti-virus softwares from some security vendors may detect it as malware just because it was built with Delphi.
 
 Unfortunately, since SNES SPC700 Player is built with Delphi 6, it is difficult to completely eliminate false-positives.  
-If you are probably worried about what VirusTotal has detected, I recommend using other players, or [build it yourself](https://github.com/dgrfactory/spcplay/wiki/How-to-build) from code.  
-Here are some other players what can use my improved SNESAPU.DLL.
+If you are probably worried about what VirusTotal has detected, I recommend using other players what can use my improved SNESAPU.DLL.
 
 * Kuroneko SPC - https://kurohane.net/seisanbutu.html
 * Music Player - https://debu0510.ifdef.jp/softr/souko.html
