@@ -100,3 +100,12 @@ If you are probably worried about what VirusTotal has detected, I recommend usin
 * Music Player - https://debu0510.ifdef.jp/softr/souko.html
 * KbMedia Player - https://kobarin.sakura.ne.jp/
 * hoot - http://dmpsoft.s17.xrea.com/
+
+My recommendation is "Kuroneko SPC".  
+It supports all SNESAPU proprietary extension options, and has been adapted to English recently.  
+Since the initial state is display in Japanese, please operate as follows:
+
+1. Download ["Kuroneko SPC"](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
+2. Open "Lang" folder.
+3. Copy "english.ini" file to same folder as "KuronekoSPC.exe".
+4. Rename "english.ini" to "Lang.ini".
