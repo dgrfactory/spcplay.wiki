@@ -1,27 +1,22 @@
 ## Features
 
-The SNESAPU published here is based on v2.0 of [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations.  
-Some features are ported from v3.0, however, in order to reduce maintenance costs and simplify, the functionality has been reduced compared to the official.
+The SNESAPU published here is based on v2.0 by [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations, some features are ported from v3.0.  
+Some emulators can perfectly reproduce the actual device, SNESAPU is not perfect because slightly old design.  
+Instead, it provides high-quality sound output and a number of features that will especially please those who enjoy the SPC as a soundtrack.
 
-While there are several emulators that can faithfully reproduce the actual device, SNESAPU is not perfect because slightly old design.  
-Instead, it offers high sound quality and numerous features that will delight those who enjoy SPC as a soundtrack.
-
-Includes:
+Main customized parts:
 * 8-point sinc interporation.
-* Low-pass filter used in the actual device.
-* Same noise generation algorithm as in the actual device.
-* Additional DSP options.
-  * BASS boost.
-  * Surround canceller.
-  * Synchronize envelope speed with play speed.
-  * Disable pitch modulation, pitch bend, FIR, envelope, and noise.
+  * Features ported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
+* Low-pass filter as in the actual device.
+  * A low-pass filter with the same cutoff frequency as the actual device gives it an analog feel.
+* Same noise generator as in the actual device.
+  * Before just a random value, now changed to the same algorithm as the actual device.
 * [Script700](#compatible-script700-support)/TimerTrick compatible.
+  * Play PuyoPuyo's SPC without patching. See below.
 * Data transfer to actual APU using external equipment.
+  * Use parallel ports and additional hardware to play SPC using actual device. See below.
 * Switching context.
-
-Excludes:
-* Mixing routines with integer and MMX. (Using floating-point only)
-* API to retrieve BRR-decoded waveforms.
+  * It can makes it look as if multiple SPCs are being processed simultaneously.
 
 ## How to emulate
 
@@ -35,8 +30,8 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h
 ## Compatible Script700 support
 
 The **Script700** is an auxiliary script of SPC700 used in Japan.  
-Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving an SPC, because SFC main CPU transfers additional data in real time.  
-The Script700 allows you to play these special SPCs by mimicking main CPU instructions.
+Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving an SPC, because SNES main CPU transfers additional data in real time.  
+If used the Script700, these special SPCs can be reproduced by mimicking main CPU instructions.
 
 For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to "700".  
 For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
@@ -93,7 +88,7 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 ## SPC module support on G.I.M.I.C
 
 In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
-This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SFC music without need for make electronic circuitry.  
+This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SNES music without need for make electronic circuitry.  
 In addition, it supports optical output and can extract sound from SNES without degradation.
 
 This improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
