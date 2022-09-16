@@ -12,9 +12,9 @@ Main customized parts:
 * Same noise generator as in the actual device.
   * Before just a random value, now changed to the same algorithm as the actual device.
 * [Script700](#compatible-script700-support)/TimerTrick compatible.
-  * Play PuyoPuyo's SPC without patching. See below.
+  * Can play PuyoPuyo's SPC without patching. See below.
 * Data transfer to actual APU using external equipment.
-  * Use parallel ports and additional hardware to play SPC using actual device. See below.
+  * Use parallel port or additional hardware to can play SPC using actual device. See below.
 * Switching context.
   * It can makes it look as if multiple SPCs are being processed simultaneously.
 
