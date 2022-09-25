@@ -1,3 +1,20 @@
+## Basic operations
+
+How to play:
+* Click the "OPEN" button to select any SPC file.
+* Or, drag and drop any SPC file into the label area (left side of the window).
+
+How to stop:
+* Click the "PAUSE" button to pause, or the "STOP" button to stop completely.
+* Click the "PLAY" button to resume.
+
+How to append to playlist:
+* Click the "APPEND" button to append the currently opened file to the playlist.
+* Or, drag and drop any SPC file into the playlist area (right side of the window).
+
+How to endless playback:
+* Select the "Disable/Endless" item in the "Settings" - "Play Time" menu.
+
 ## Keyboard shortcuts
 
 |Key|Operation|
@@ -69,14 +86,14 @@
 
 ![SNES SPC700 Player](https://dgrfactory.jp/img/spcplaye.png)
 
-Mixer
+Mixer:
 * Green bar: Master volume (Left / Right)
 * Orange bar: Echo volume (Left / Right)
 * Cyan bar: Echo delay
 * Red bar: Echo feedback
 * Blue bar: Output level (Left / Right)
 
-Channels
+Channels:
 * Flags (EPN): Echo ON / Pitch modulation ON / Noise ON
 * Green bar: Channel volume (Left / Right)
 * Orange bar: Pitch
@@ -100,7 +117,7 @@ Channels
 ## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
 ON (Default in v2.19.0 or later):
-* Echo processing is closer to the actual machine.
+* Echo processing is closer to the actual device.
 * The FIR filter is processed in 16-bit.
 * Writes the result of echo processing to the 64KB RAM.
 * If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ON.
