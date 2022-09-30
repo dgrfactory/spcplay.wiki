@@ -93,7 +93,7 @@ Malware may be detected in some vendors by [VirusTotal](https://www.virustotal.c
 Anti-virus softwares from some security vendors may detect it as malware just because it was built with Delphi.
 
 When malware is detected by major vendors, I report it to vendors routinely.  
-I have submitted file to Microsoft and Avast, and received "false positive" responses from both.
+I have submitted file to Microsoft and Avast, and received "not detected" responses from both.
 
 If you are worried about, I recommend using other players what can use my improved SNESAPU.DLL.
 
