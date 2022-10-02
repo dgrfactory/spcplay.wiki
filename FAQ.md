@@ -98,8 +98,8 @@ I have submitted file to Microsoft and Avast, and received "not detected" respon
 If you are worried about, I recommend using other players what can use my improved SNESAPU.DLL.
 
 * Kuroneko SPC - https://kurohane.net/seisanbutu.html
-* Music Player - https://debu0510.ifdef.jp/softr/souko.html
 * KbMedia Player - https://kobarin.sakura.ne.jp/
+* Music Player - https://debu0510.ifdef.jp/softr/souko.html
 * hoot - http://dmpsoft.s17.xrea.com/
 
 My recommendation is "Kuroneko SPC".  
