@@ -1,16 +1,26 @@
 ## Basic operations
 
-How to play:
-* Click the "OPEN" button to select any SPC file.
-* Or, drag and drop any SPC file into the label area (left side of the window).
+How to play any SPC file:
+* Click the "OPEN" button to select any SPC file.  
+  OR  
+  Drag and drop any SPC file into the label area (left side of the window).
 
 How to stop:
 * Click the "PAUSE" button to pause, or the "STOP" button to stop completely.
 * Click the "PLAY" button to resume.
 
-How to append to playlist:
-* Click the "APPEND" button to append the currently opened file to the playlist.
-* Or, drag and drop any SPC file into the playlist area (right side of the window).
+How to append file to the playlist:
+* Click the "APPEND" button to append the currently opened file to the playlist.  
+  OR  
+  Drag and drop any SPC file into the playlist area (right side of the window).
+
+How to remove file from the playlist:
+* Select a file from the playlist, and click the "REMOVE" button.
+* Click the "CLEAR" button to all clear from the playlist.
+* In both cases, the actual file is not deleted.
+
+How to play from the playlist:
+* Select a file from the playlist, and push Enter key or double-click an item.
 
 How to endless playback:
 * Select the "Disable/Endless" item in the "Settings" - "Play Time" menu.
@@ -113,6 +123,17 @@ Channels:
 4. Select "WAVE sound (*.wav)" from "Files of type" pulldown.
 5. Input any file name, and click the "Save" button.
 6. Click "OK" button in confirmation dialog.
+
+## How to output as high quality sound as possible
+
+The default settings are adjusted to sound as similar to the actual device as possible.  
+By changing the following settings, the sound will not be the same as the actual device, but it will be higher quality.
+
+* Select "32-Bit (float)" in the "Settings" - "Bit" menu.
+* Select "Sinc Function" in the "Settings" - "Interpolation" menu.
+* Set "SNES Low-Pass Filter" flag to ON in the "Settings" - "Expansion Flags" menu.
+* Set "SNES Echo/FIR Method" flag to OFF in the "Settings" - "Expansion Flags" menu.
+* Set "Disable Surround" flag to ON in the "Settings" - "Expansion Flags" menu.
 
 ## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
