@@ -92,4 +92,5 @@ This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%
 In addition, it supports optical output and can extract sound from SNES without degradation.
 
 This improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
-Transfer time of this function is about 1.7 seconds, because unique boot code increases transfer capacity 3 times.
+Transfer time of is about 1.7 seconds, because unique boot code increases transfer capacity 3 times.  
+Since the memory used for echo is cleared to 0 in advance, loud noise is not generated at the start of playing.
