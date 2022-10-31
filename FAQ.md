@@ -78,7 +78,7 @@ BMPFONT  0 : 0
 BMPFONT  0 : 1
 ```
 
-## I want to prevent the leading blank time from being adjusted on its own when some channels are output.
+## I want to prevent the leading blank time from being adjusted when some channels are output.
 
 Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
 ```
@@ -86,6 +86,9 @@ WAVBLANK 0 : 500
     ⬇️
 WAVBLANK 0 : -1
 ```
+
+Note:
+* Since v2.19.4, when some channels are muted, this setting is ignored and always behaves the same as -1.
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
