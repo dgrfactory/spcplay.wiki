@@ -2,11 +2,20 @@
 
 The **SNES SPC700 Player** stops playing to protect your ears and equipment in a event of an unexpected loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
+
+v2.19.4 or older:
 ```
 OPTION   0 : 4353
     ⬇️
 OPTION   0 : 2147488001
 (Add 2147483648 to original value)
+```
+
+v2.19.5 or newer:
+```
+EARSAFE  0 : 1
+    ⬇️
+EARSAFE  0 : 0
 ```
 
 ## Window is too small on high-resolution display, want to larger more.
@@ -58,12 +67,15 @@ If you are using v2.19.0 or later:
   Probably not enough memory capacity of the SPC700, not your PC.
 * Try reducing echo delay, changing echo address, or changing position of BRR data.
 
-Why can other players play fine?
+### Why can other players play fine?
 
-* DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
-  However, most emulators support larger bits and sampling rates for high-quality sound reproduction.  
-  To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.  
-  SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.
+DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
+However, most emulators support larger bits and sampling rates for high-quality sound reproduction.  
+To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.
+
+SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.  
+Therefore, it can corrupt sequence and waveform data when using a lot of memory for echoes.  
+If "SNES Echo/FIR Method" option is turned off, DSP data will not be written to 64KB RAM.
 
 ## I want to save music as a wav file.
 
@@ -113,3 +125,20 @@ Since the initial state is display in Japanese, please operate as follows:
 2. Open "Lang" folder.
 3. Copy "english.ini" file to same folder as "KuronekoSPC.exe".
 4. Rename "english.ini" to "Lang.ini".
+
+## The player takes a little time to change the speed, seek, etc. while playing.
+
+By default, the sound buffer is set to about 600ms.  
+Therefore, it takes 600ms from the time some change is made to the time it is actually applied.
+
+This behavior is useful for sound loss when the PC is overloaded, but may be inconvenient for some purposes.  
+If you want faster response, change the sound buffer to a smaller size by editing SPCPLAY.INI.
+
+```
+BUFNUM   2 : 22
+    ⬇️
+BUFNUM   2 : 4
+```
+
+Note:
+* If the number is too small, sound will be cut off.
