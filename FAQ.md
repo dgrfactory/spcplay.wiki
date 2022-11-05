@@ -18,7 +18,7 @@ EARSAFE  0 : 1
 EARSAFE  0 : 0
 ```
 
-## Window is too small on high-resolution display, want to larger more.
+## Window is too small on high-resolution display, I want to larger more.
 
 You can increase window scale by 1.5 or 2 times by editing SPCPLAY.INI.
 ```
@@ -29,7 +29,7 @@ SCALE    0 : 150
 SCALE    0 : 200
 ```
 
-## Text displayed in indicator is corrupt, want to change to another font.
+## Text displayed in indicator is corrupt, I want to change to another font.
 
 You can change a font by editing SPCPLAY.INI, please try specifying a name for an evenly spaced font.
 ```
