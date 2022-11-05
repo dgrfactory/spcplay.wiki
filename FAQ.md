@@ -128,8 +128,8 @@ Since the initial state is display in Japanese, please operate as follows:
 
 ## The player takes a little time to change the speed, seek, etc. while playing.
 
-By default, the sound buffer is set to about 600ms.  
-Therefore, it takes 600ms from the time some change is made to the time it is actually applied.
+By default, the sound buffer is set to about 500ms.  
+Therefore, it takes 500ms from the time some change is made to the time it is actually applied.
 
 This behavior is useful for sound loss when the PC is overloaded, but may be inconvenient for some purposes.  
 If you want faster response, change the sound buffer to a smaller size by editing SPCPLAY.INI.
@@ -142,3 +142,4 @@ BUFNUM   2 : 4
 
 Note:
 * If the number is too small, sound will be cut off.
+* If you are concerned about sound skipping, increase this value gradually.
