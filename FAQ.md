@@ -3,7 +3,7 @@
 The **SNES SPC700 Player** stops playing to protect your ears and equipment in a event of an unexpected loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
-v2.19.4 or older:
+v2.19.4 or earlier:
 ```
 OPTION   0 : 4353
     ⬇️
@@ -11,7 +11,7 @@ OPTION   0 : 2147488001
 (Add 2147483648 to original value)
 ```
 
-v2.19.5 or newer:
+v2.19.5 or later:
 ```
 EARSAFE  0 : 1
     ⬇️
@@ -28,6 +28,9 @@ SCALE    0 : 150
     or
 SCALE    0 : 200
 ```
+
+Note:
+* If `SCALE` set to 150, the display may be slightly corrupted.
 
 ## Text displayed in indicator is corrupt, I want to change to another font.
 
@@ -140,6 +143,6 @@ BUFNUM   2 : 22
 BUFNUM   2 : 4
 ```
 
-Note:
+Notes:
 * If the number is too small, sound will be cut off.
 * If you are concerned about sound skipping, increase this value gradually.
