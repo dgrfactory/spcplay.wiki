@@ -6,7 +6,7 @@
 
 * The **SNES SPC700 Player** is a software for playing Super NES (SNES) music files (SPC) on your PC.
 * Based on [[SNESAPU.DLL|About improved SNESAPU.DLL]] v2.0 which has a reputation for sound quality, includes some features of v3.0 and proprietary enhancements, and fixes many bugs.
-* This software has a lot of features for playing SPC, but is understated visual, therefore suitable for background playback.
+* This player has a number of features specific to SPC, see "Features" section for details.
 
 ## Features
 
@@ -19,7 +19,7 @@
 * Force disable DSP options (surround, echo, pitch modulation, pitch bend, FIR, envelope, and noise).
 * Graphic indicator, SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
-* A variety of repeat methods (single, loop all, random, shuffle, A-B repeat).
+* Various repeat methods (single, loop all, random, shuffle, A-B repeat).
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
 * No need to install a another runtime and framework.
 * Not save in system registry, so simply delete application's files to uninstall.
@@ -34,7 +34,7 @@
 * x86 Windows 2000, XP, Vista, 7, 8, 8.1, 10
 * x64 Windows Vista, 7, 8, 8.1, 10
 
-⚠️NOTES
+Notes:
 * Not yet tested on Windows 11.
 * Maybe also work on Linux with [Wine](https://www.winehq.org/) installed, but not guaranteed to.
 
