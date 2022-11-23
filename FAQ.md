@@ -93,6 +93,12 @@ BMPFONT  0 : 0
 BMPFONT  0 : 1
 ```
 
+|Value|Font type|
+|---|---|
+|`0`|Latest font (same as `2`)|
+|`1`|Font like 7-segment display|
+|`2`|Font like analog (presents by OffGao6502)|
+
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
 Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
@@ -134,7 +140,7 @@ Since the initial state is display in Japanese, please operate as follows:
 By default, the sound buffer is set to about 500ms.  
 Therefore, it takes 500ms from the time some change is made to the time it is actually applied.
 
-This behavior is useful for sound loss when the PC is overloaded, but may be inconvenient for some purposes.  
+This behavior is effective in preventing sound loss when the PC is overloaded, but may be inconvenient for some purposes.  
 If you want faster response, change the sound buffer to a smaller size by editing SPCPLAY.INI.
 
 ```
@@ -144,5 +150,5 @@ BUFNUM   2 : 4
 ```
 
 Notes:
-* If the number is too small, sound will be cut off.
-* If you are concerned about sound skipping, increase this value gradually.
+* If the number is too small, sound will be cut off.  
+  If you are concerned about sound skipping, increase this value gradually.
