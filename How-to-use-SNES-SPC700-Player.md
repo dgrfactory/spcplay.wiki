@@ -2,7 +2,7 @@
 
 How to play any SPC file:
 * Click the "OPEN" button to select any SPC file.  
-  OR  
+  &nbsp; OR  
   Drag and drop any SPC file into the label area (left side of the window).
 
 How to stop:
@@ -11,7 +11,7 @@ How to stop:
 
 How to append file to the playlist:
 * Click the "APPEND" button to append the currently opened file to the playlist.  
-  OR  
+  &nbsp; OR  
   Drag and drop any SPC file into the playlist area (right side of the window).
 
 How to remove file from the playlist:
@@ -152,29 +152,21 @@ OFF:
 
 |Code|Cause|Solution|
 |----|-----|--------|
-|101|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|102|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
+|101|SNESAPU.DLL is broken or not DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|102|Some APIs are unavailable|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
-|104|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |111|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
-|112|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
-|113|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
-|114|Cannot read SPCPLAY.EXE|Please execute storage error checking.|
-|119|SPCPLAY.EXE is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121|Cannot read SNESAPU.DLL|Please execute storage error checking.|
-|122|Cannot read SNESAPU.DLL|Please execute storage error checking.|
-|123|Cannot read SNESAPU.DLL|Please execute storage error checking.|
-|124|Cannot read SNESAPU.DLL|Please execute storage error checking.|
-|129|SNESAPU.DLL is broken|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|201|Cannot read SPC file|Please select a file again.|
-|202|Cannot read SPC file|Please execute storage error checking.|
+|112-119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|121|SNESAPU.DLL not exist|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
+|122-129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|201, 202|Cannot read SPC file|Please select a file again.|
 |203|SPC format error|Please select a different file.|
-|251|Cannot write file|Please check storage write permissions.|
-|252|Cannot write file|Please check storage write permissions.|
+|251, 252|Cannot write file|Please check storage write permissions.|
 |302|Sound device is not ready|Please check a sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
 |306|Sound device driver is broken|Please restart your computer or reinstall the sound driver.|
 |307|Unable to allocate memory|Please restart your computer.|
 |310|Unable to use direct transfer mode|Please restart your computer.|
-|332|Unable to use selected channels, bit, or sampling rate|Please change the output settings.|
+|332|Selected channel, bit, or sampling rate is unsupported|Please change the output settings.|
 |335|Unable to async mode|Please restart your computer or reinstall the sound driver.|
