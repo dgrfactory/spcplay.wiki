@@ -32,7 +32,7 @@
 ## Supported OS
 
 * x86 Windows 2000, XP, Vista, 7, 8, 8.1, 10
-* x64 Windows Vista, 7, 8, 8.1, 10
+* x64 Windows Vista, 7, 8, 8.1, 10, 11
 
 Notes:
 * Not yet tested on Windows 11.
