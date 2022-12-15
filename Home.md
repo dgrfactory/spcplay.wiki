@@ -35,7 +35,6 @@
 * x64 Windows Vista, 7, 8, 8.1, 10, 11
 
 Notes:
-* Not yet tested on Windows 11.
 * Maybe also work on Linux with [Wine](https://www.winehq.org/) installed, but not guaranteed to.
 
 ## Documents
