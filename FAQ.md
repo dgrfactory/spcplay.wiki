@@ -20,7 +20,7 @@ EARSAFE  0 : 0
 
 ## Window is too small on high-resolution display, I want to larger more.
 
-You can increase window scale by 1.5 or 2 times by editing SPCPLAY.INI.
+You can increase window scale to 150% or 200% by editing SPCPLAY.INI.
 ```
 SCALE    0 : 100
     ⬇️
@@ -30,7 +30,8 @@ SCALE    0 : 200
 ```
 
 Note:
-* If `SCALE` set to 150, the display may be slightly corrupted.
+* If `SCALE` set to 150, the display may be slightly corrupted.  
+  If you don't mind, 200 is recommended.
 
 ## Text displayed in indicator is corrupt, I want to change to another font.
 
@@ -74,13 +75,13 @@ If you are using v2.19.0 or later:
 
 DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
 However, most emulators support larger bits and sampling rates for high-quality sound reproduction.  
-To achieve this, memory is allocated separately from 64KB RAM, where DSP data is stored.
+To achieve this, sound buffer is allocated separately from 64KB RAM, where DSP data is stored.
 
 SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.  
 Therefore, it can corrupt sequence and waveform data when using a lot of memory for echoes.  
 If "SNES Echo/FIR Method" option is turned off, DSP data will not be written to 64KB RAM.
 
-## I want to save music as a wav file.
+## I want to save music as a waveform (.wav) file.
 
 Please see ["How to save music as a .wav file"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-save-music-as-a-wav-file) section.
 
