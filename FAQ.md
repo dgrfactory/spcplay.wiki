@@ -30,8 +30,7 @@ SCALE    0 : 200
 ```
 
 Note:
-* If `SCALE` set to 150, the display may be slightly corrupted.  
-  If you don't mind, 200 is recommended.
+* If `SCALE` set to 150, the display may be slightly corrupted.
 
 ## Text displayed in indicator is corrupt, I want to change to another font.
 
