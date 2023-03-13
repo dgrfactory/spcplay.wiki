@@ -12,9 +12,9 @@ Main customized parts:
 * Same noise generator as in the actual device.
   * Before just a random value, now changed to the same algorithm as the actual device.
 * [Script700](#compatible-script700-support)/TimerTrick compatible.
-  * Can play PuyoPuyo's SPC without patching. See below.
+  * Can play PuyoPuyo's SPC without patching.
 * Data transfer to actual APU using external equipment.
-  * Use parallel port or additional hardware to can play SPC using actual device. See below.
+  * Use [parallel port](#apu-communication-support-using-parallel-lpt-port) or [additional hardware](#spc-module-support-on-gimic) to can play SPC using actual device.
 * Switching context.
   * It can makes it look as if multiple SPCs are being processed simultaneously.
 
@@ -40,15 +40,12 @@ If you want to apply the Script700 for all SPC files in a folder at once, write 
 For example, here is the script to correctly play an SPC of PuyoPuyo.  
 If you write this in the "65816.700" file, you will be able to play it without hacking all SPC files.
 ```
-	m	0	w0
-:001
-	w	16384
-	a	#1	w0
-	m	w0	0
-
-	bra	001
-
-	e
+	m	0	w0	;Copy value of port[0] to work[0]
+:001	w	16384		;Wait for 16384 clock
+	a	#1	w0	;Increment work[0]
+	m	w0	0	;Copy value of work[0] to port[0]
+	bra	001		;Jump to :001
+	e			;End of script
 ```
 
 There are many scripts that can be adapted to each game.  
