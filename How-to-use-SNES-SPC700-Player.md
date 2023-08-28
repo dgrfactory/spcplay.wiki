@@ -131,21 +131,27 @@ By changing the following settings, the sound will not be the same as the actual
 
 * Select "32-Bit (float)" in the "Settings" - "Bit" menu.
 * Select "Sinc Function" in the "Settings" - "Interpolation" menu.
-* Set "SNES Low-Pass Filter" flag to ON in the "Settings" - "Expansion Flags" menu.
+* Set "SNES Low-Pass Filter" flag to OFF in the "Settings" - "Expansion Flags" menu.
+  * If high-pitched noise bothers you, turn it back ON.
 * Set "SNES Echo/FIR Method" flag to OFF in the "Settings" - "Expansion Flags" menu.
+  * If you don't like sounds that are far from the actual thing, turn it back ON.
 * Set "Disable Surround" flag to ON in the "Settings" - "Expansion Flags" menu.
+* Leave the "Settings" - "Sampling Rate" at "32,000 Hz".
+  * Selecting any other sampling rate will not contribute much to the sound quality.
 
 ## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
 ON (Default in v2.19.0 or later):
 * Echo processing is closer to the actual device.
-* The FIR filter is processed in 16-bit.
+* The FIR filter is processed in 16-bit, and enabled overdrive effect.
 * Writes the result of echo processing to the 64KB RAM.
 * If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ON.
+* Do not select other than "32,000 Hz" in the "Settings" - "Sampling Rate" menu, because sound may not output correctly.
 
 OFF:
 * The FIR filter is processed in 17-bit for higher sound quality.
 * Prevents the sound from cracking when volume becomes too loud during the echo processing.
+* Overdrive effect with FIR does not work.
 * If you are not concerned about reproducing the same sound as the actual device, and want higher sound quality, recommended to turn OFF.
 
 ## Error codes
