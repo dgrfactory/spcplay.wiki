@@ -131,10 +131,10 @@ By changing the following settings, the sound will not be the same as the actual
 
 * Select "32-Bit (float)" in the "Settings" - "Bit" menu.
 * Select "Sinc Function" in the "Settings" - "Interpolation" menu.
-* Set "SNES Low-Pass Filter" flag to OFF in the "Settings" - "Expansion Flags" menu.
-  * If high-pitched noise bothers you, turn it back ON.
+* Set "SNES Low-Pass Filter" flag to ON in the "Settings" - "Expansion Flags" menu.
+  * Since v2.19.0, default is ON. If you don't want to remove the treble, turn it OFF.
 * Set "SNES Echo/FIR Method" flag to OFF in the "Settings" - "Expansion Flags" menu.
-  * If you don't like sounds that are far from the actual thing, turn it back ON.
+  * If you don't like sounds that are far from the actual thing, turn it ON.
 * Set "Disable Surround" flag to ON in the "Settings" - "Expansion Flags" menu.
 * Leave the "Settings" - "Sampling Rate" at "32,000 Hz".
   * Selecting any other sampling rate will not contribute much to the sound quality.
