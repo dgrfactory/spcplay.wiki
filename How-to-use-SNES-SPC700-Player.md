@@ -127,10 +127,12 @@ Channels:
 ## How to output as high quality sound as possible
 
 The default settings are adjusted to sound as similar to the actual device as possible.  
-By changing the following settings, the sound will not be the same as the actual device, but it will be higher quality.
+By changing the following settings, the sound will not be the same as the actual device, but it will be higher quality.  
+Try the following to suit your taste.
 
 * Select "32-Bit (float)" in the "Settings" - "Bit" menu.
 * Select "Sinc Function" in the "Settings" - "Interpolation" menu.
+* Select "75%" in the "Settings" - "Echo Feedback" menu.
 * Set "SNES Low-Pass Filter" flag to ON in the "Settings" - "Expansion Flags" menu.
   * Since v2.19.0, default is ON. If you don't want to remove the treble, turn it OFF.
 * Set "SNES Echo/FIR Method" flag to OFF in the "Settings" - "Expansion Flags" menu.
