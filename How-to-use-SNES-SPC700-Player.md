@@ -138,8 +138,12 @@ Try the following to suit your taste.
 * Set "SNES Echo/FIR Method" flag to OFF in the "Settings" - "Expansion Flags" menu.
   * If you don't like sounds that are far from the actual thing, turn it ON.
 * Set "Disable Surround" flag to ON in the "Settings" - "Expansion Flags" menu.
+
+Note:
+
 * Leave the "Settings" - "Sampling Rate" at "32,000 Hz".
-  * Selecting any other sampling rate will not contribute much to the sound quality.
+  * Selecting a sampling rate above 32,000 Hz will not affect the sound quality much.  
+    In some cases, reproducibility may even be severely degraded.
 
 ## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
