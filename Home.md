@@ -14,20 +14,21 @@
 * Liner, cubic, gaussian, and sinc interporation.
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
 * Mute, and force noise each channel.
-* Same low-pass filter as in actual.
-* BASS boost.
-* Force disable DSP options (surround, echo, pitch modulation, pitch bend, FIR, envelope, and noise).
-* Graphic indicator, SPC700 and DSP registers viewer.
+* Same low-pass filter as in actual device.
+* Small DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
+* Force disable DSP options (surround, echo, FIR, pitch modulation/bend/limit, envelope, and noise).
+* Simple graphic indicator, and SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
 * No need to install a another runtime and framework.
 * Not save in system registry, so simply delete application's files to uninstall.
-* Simple and compact design.
+* Simple and compact design condensed into one window.
 
 ## Download binary
 
-* Please visit [release page](https://github.com/dgrfactory/spcplay/releases).
+* Latest stable release: [release page (latest)](https://github.com/dgrfactory/spcplay/releases/latest)
+* All releases (with BETA): [release page](https://github.com/dgrfactory/spcplay/releases)
 
 ## Supported OS
 
