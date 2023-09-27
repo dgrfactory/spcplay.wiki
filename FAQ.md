@@ -144,7 +144,7 @@ This behavior is effective in preventing sound loss when the PC is overloaded, b
 If you want faster response, change the sound buffer to a smaller size by editing SPCPLAY.INI.
 
 ```
-BUFNUM   2 : 22
+BUFNUM   2 : 23
     ⬇️
 BUFNUM   2 : 4
 ```
