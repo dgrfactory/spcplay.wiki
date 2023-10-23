@@ -25,7 +25,7 @@ To emulate the SPC700 and DSP, call APIs of the SNESAPU in the following order:
 2. `void LoadSPCFile(void *pFile);`
 3. `void* EmuAPU(void *pBuf, u32 len, u8 type);`
 
-See [APU.h](https://github.com/dgrfactory/spcplay/blob/develop/snesapu.dll/APU.h) for a description of each API.
+See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h) for a description of each API.
 
 ## Compatible Script700 support
 
