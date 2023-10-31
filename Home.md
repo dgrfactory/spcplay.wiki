@@ -11,7 +11,7 @@
 ## Features
 
 * High quority sound, 32-bits floating-point mixing, and crackle-noise canceller.
-* Liner, cubic, gaussian, and sinc interporation.
+* Linear, 4point-Cubic, 4point-Gaussian, and 8point-Sinc interporation.
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
 * Mute, and force noise each channel.
 * Same low-pass filter as in actual device.
@@ -20,6 +20,7 @@
 * Simple graphic indicator, and SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
+* **[v2.20.1 or later]** (Slightly unreliable) BPM analyzer.
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
 * No need to install a another runtime and framework.
 * Not save in system registry, so simply delete application's files to uninstall.
