@@ -1,4 +1,7 @@
-## spcplay.exe (SNES SPC700 Player)
+## SPCPLAY.EXE
+
+Required software for build:
+* Borland Delphi 6 UP2 RTL3
 
 Build commands:
 ```
@@ -6,15 +9,15 @@ rc.exe /l 0x411 /fo spcplay.res /d "NDEBUG" spcplay.rc
 dcc32.exe spcplay.dpr
 ```
 
-Remarks:
-* Required build tool:
-  * dcc32 (Delphi6 UP2 RTL3)
-* I don't know how to do anything else build tools, please do it at your own risk.
+## SNESAPU.DLL
 
-## snesapu.dll (SNES SPC700 Emulator)
+Required software for build:
+  * Microsoft Visual C++ 6 Service Pack 6
+  * [Netwide Assembler](https://www.nasm.us/) 2.10
 
 Build commands:
 ```
+mkdir .\Release
 nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\SPC700.obj SPC700.asm
 nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\DSP.obj DSP.asm
 nasm.exe -D WIN32 -D STDCALL -O2 -w-macro-params -f win32 -o .\Release\APU.obj APU.asm
@@ -30,21 +33,13 @@ copy /y thirdparty\* .
 link.exe @option\snesapu-3rd-link.txt
 ```
 
-Remarks:
-* Required build tool:
-  * VC++ (VC++6 SP6)
-  * [nasm](https://www.nasm.us/) (Netwide Assembler)
-* I don't know how to do anything else build tools, please do it at your own risk.
+## SPCCMD.EXE
 
-## spccmd.exe (optional tool)
+Required software for build:
+* Borland Delphi 6 UP2 RTL3
 
 Build commands:
 ```
 rc.exe /l 0x411 /fo spccmd.res /d "NDEBUG" spccmd.rc
 dcc32.exe spccmd.dpr
 ```
-
-Remarks:
-* Required build tool:
-  * dcc32 (Delphi6 UP2 RTL3)
-* I don't know how to do anything else build tools, please do it at your own risk.
