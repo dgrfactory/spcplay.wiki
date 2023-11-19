@@ -113,7 +113,14 @@ Note:
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
-Malware may be detected in some vendors by [VirusTotal](https://www.virustotal.com), but this is likely a false-positive due to heuristic scanning.  
+**[UPDATE]** Since v2.20.1 (build 8262)  
+The compiler for building SPCPLAY.EXE has been changed from Delphi to [Free Pascal](https://www.freepascal.org/), resulting in a lower false positive rate for [VirusTotal](https://www.virustotal.com/).  
+However, the number of detections will not be completely zero.  
+I will continue to take measures to ensure that you can use this application with peace of mind.
+
+### Previous information
+
+Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
 Anti-virus softwares from some security vendors may detect it as malware just because it was built with Delphi.
 
 When malware is detected by major vendors, I report it to vendors routinely.  
