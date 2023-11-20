@@ -33,10 +33,11 @@
 
 ## Supported OS
 
-* x86 Windows 2000, XP, Vista, 7, 8, 8.1, 10
+* x86 Windows XP, Vista, 7, 8, 8.1, 10
 * x64 Windows Vista, 7, 8, 8.1, 10, 11
 
 Note:
+* Unsupported for Windows 2000 since v2.20.1 ​because changed the compiler.
 * Maybe also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but NOT guaranteed to.  
   Sorry, use at your own risk in those OSs.
 
