@@ -165,7 +165,7 @@ Notes:
 ## I want to create a wav file for each channel for all channels.
 
 Please use SPCCMD.EXE (CUI tool).  
-For example, by creating a .bat file with the following content and running it, you can create `output-1 ~ 8.wav` from the `input.spc` file.
+For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
 
 ```batch
 FOR /f "DELIMS=" %%A IN ('spccmd -gm --ch') DO SET MUTE=%%A
