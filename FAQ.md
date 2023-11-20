@@ -101,6 +101,11 @@ BMPFONT  0 : 1
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
+**[UPDATE]** Since v2.19.4  
+When some channels are muted, leading blank time is not adjusted regardless of the setting.
+
+### Previous information
+
 Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
 ```
 WAVBLANK 0 : 500
@@ -108,13 +113,10 @@ WAVBLANK 0 : 500
 WAVBLANK 0 : -1
 ```
 
-Note:
-* Since v2.19.4, when some channels are muted, this setting is ignored and always behaves the same as -1.
-
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
 **[UPDATE]** Since v2.20.1 (build 8262)  
-The compiler for building SPCPLAY.EXE has been changed from Delphi to [Free Pascal](https://www.freepascal.org/), resulting in a lower false positive rate for [VirusTotal](https://www.virustotal.com/).  
+The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/), resulting in a lower false positive rate for [VirusTotal](https://www.virustotal.com/).  
 However, the number of detections will not be completely zero.  
 I will continue to take measures to ensure that you can use this application with peace of mind.
 
@@ -159,3 +161,17 @@ BUFNUM   2 : 4
 Notes:
 * If the number is too small, sound will be cut off.  
   If you are concerned about sound skipping, increase this value gradually.
+
+## I want to create a wav file for each channel for all channels.
+
+Please use SPCCMD.EXE (CUI tool).  
+For example, by creating a .bat file with the following content and running it, you can create `output-1 ~ 8.wav` from the `input.spc` file.
+
+```batch
+FOR /f "DELIMS=" %%A IN ('spccmd -gm --ch') DO SET MUTE=%%A
+FOR %%I IN (1 2 3 4 5 6 7 8) DO (
+  spccmd -sm %%I --rev --quiet
+  spccmd -cw input.spc output-%%I.wav
+)
+spccmd -sm %MUTE% --quiet
+```
