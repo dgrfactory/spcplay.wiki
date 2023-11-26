@@ -1,6 +1,6 @@
 ## Sound stops suddenly while playing music, but indicator appears to be working.
 
-The **SNES SPC700 Player** stops playing to protect your ears and equipment in a event of an unexpected loud volume.  
+The **SNES SPC700 Player** will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
 v2.19.4 or earlier:
