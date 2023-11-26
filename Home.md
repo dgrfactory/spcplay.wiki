@@ -22,7 +22,7 @@
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
 * **[v2.20.1 or later]** (Slightly unreliable) BPM analyzer.
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
-* No need to install a another runtime and framework.
+* No need to install another runtime or framework.
 * Not save in system registry, so simply delete application's files to uninstall.
 * Simple and compact design condensed into one window.
 
