@@ -61,7 +61,7 @@ To use the Script700 with SNESAPU alone, use the following API:
 
 ## APU communication support using parallel (LPT) port
 
-This Improved SNESAPU.DLL supports data transfer to a SHVC-SOUND using parallel port.  
+This Improved SNESAPU.DLL supports data transfer to SHVC-SOUND using parallel port.  
 Refer to the following pages for electronic circuits for transfer.  
 See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_apu_en.php)
 
