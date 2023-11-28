@@ -115,10 +115,10 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
-**[UPDATE]** Since v2.20.1 (build 8262)  
-The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/), resulting in a lower false positive rate for [VirusTotal](https://www.virustotal.com/).  
-However, the number of detections will not be completely zero.  
-I will continue to take measures to ensure that you can use this application with peace of mind.
+**[UPDATE]** Since v2.20.1  
+The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
+As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.  
+However, there is good news. Free Pascal is free and easily available, and you can [build](https://github.com/dgrfactory/spcplay/wiki/How-to-build) SPCPLAY.EXE yourself from code.
 
 ### Previous information
 
