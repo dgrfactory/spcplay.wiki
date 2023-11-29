@@ -21,7 +21,7 @@ Required software for build:
 Build commands:
 ```
 windres.exe -l 0x411 -D "NDEBUG" -i spcplay.rc -o spcplay.res
-fpc.exe -CX -dFREEPASCAL -Mdelphi -O3 -Pi386 -Twin32 -vewin -XsX -ospcplay.exe spcplay.dpr
+fpc.exe -dFREEPASCAL -Mdelphi -Pi386 -Twin32 -vewin -ospcplay.exe spcplay.dpr
 strip.exe -s -x spcplay.exe
 ```
 
