@@ -1,6 +1,6 @@
 ## SPCPLAY.EXE
 
-### Using Boland Delphi
+### Using Borland Delphi
 
 Required software for build:
 * Borland Delphi 6 UP2 RTL3
