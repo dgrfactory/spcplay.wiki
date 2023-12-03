@@ -13,8 +13,6 @@ dcc32.exe spcplay.dpr
 
 ### Using Free Pascal (since v2.20.1)
 
-⚠️Currently in preparation. Please wait until the stable release of v2.20.1.
-
 Required software for build:
 * [Free Pascal](https://www.freepascal.org/) 3.2.2 (Intel x86/i386)
 
