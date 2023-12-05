@@ -20,7 +20,7 @@
 * Simple graphic indicator, and SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
-* **[v2.20.1 or later]** (Slightly unreliable) BPM analyzer.
+* Slightly unreliable BPM analyzer (range 60 ~ 200).
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
 * No need to install another runtime and framework packages, works standalone.
 * Not save in system registry, so simply delete application's files to uninstall.
