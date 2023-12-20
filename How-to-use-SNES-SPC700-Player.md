@@ -1,28 +1,34 @@
 ## Basic operations
 
-How to play any SPC file:
+### How to play any SPC file
+
 * Click the "OPEN" button to select any SPC file.  
   &nbsp; OR  
   Drag and drop any SPC file into the label area (left side of the window).
 
-How to stop:
+### How to stop
+
 * Click the "PAUSE" button to pause, or the "STOP" button to stop completely.
 * Click the "PLAY" button to resume.
 
-How to append file to the playlist:
+### How to append file to the playlist
+
 * Click the "APPEND" button to append the currently opened file to the playlist.  
   &nbsp; OR  
   Drag and drop any SPC file into the playlist area (right side of the window).
 
-How to remove file from the playlist:
+### How to remove file from the playlist
+
 * Select a file from the playlist, and click the "REMOVE" button.
 * Click the "CLEAR" button to all clear from the playlist.
 * In both cases, the actual file is not deleted.
 
-How to play from the playlist:
+### How to play from the playlist
+
 * Select a file from the playlist, and push Enter key or double-click an item.
 
-How to endless playback:
+### How to endless playback
+
 * Select the "Disable/Endless" item in the "Settings" - "Play Time" menu.
 
 ## Keyboard shortcuts
@@ -96,14 +102,16 @@ How to endless playback:
 
 ![SNES SPC700 Player](https://dgrfactory.jp/img/spcplaye.png)
 
-Mixer:
+### Mixer
+
 * Green bar: Master volume (Left / Right)
 * Orange bar: Echo volume (Left / Right)
 * Cyan bar: Echo delay
 * Red bar: Echo feedback
 * Blue bar: Output level (Left / Right)
 
-Channels:
+### Channels
+
 * Flags (EPN): Echo ON / Pitch modulation ON / Noise ON
 * Green bar: Channel volume (Left / Right)
 * Orange bar: Pitch
