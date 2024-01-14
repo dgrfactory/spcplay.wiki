@@ -46,14 +46,3 @@ copy /y thirdparty\* .
   : (nasm, rc, cl)
 link.exe @option\snesapu-3rd-link.txt
 ```
-
-## SPCCMD.EXE
-
-Required software for build:
-* Borland Delphi 6 UP2 RTL3
-
-Build commands:
-```
-brcc32.exe -l 0x411 -d "NDEBUG" -fo spccmd.res spccmd.rc
-dcc32.exe spccmd.dpr
-```
