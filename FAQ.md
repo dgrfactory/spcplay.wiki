@@ -175,3 +175,19 @@ FOR %%I IN (1 2 3 4 5 6 7 8) DO (
 )
 spccmd -sm %MUTE% --quiet
 ```
+
+## I want to display in dark theme.
+
+Since v2.20.3  
+Try editing SPCPLAY.INI to change theme.
+```
+THEME    0 : 0
+    ⬇️
+THEME    0 : 1
+```
+
+![SNES SPC700 Player - Dark Theme](https://dgrfactory.jp/img/spcplay-004.png)
+
+Note:
+* Dark theme is enabled on Windows 10/11.  
+  Other operating systems may work, but are not guaranteed to work.
