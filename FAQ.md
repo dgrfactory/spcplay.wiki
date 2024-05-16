@@ -29,7 +29,7 @@ SCALE    0 : 150
 SCALE    0 : 200
 ```
 
-Note:
+Notes:
 * If `SCALE` set to 150, the display may be slightly corrupted.
 
 ## Text displayed in indicator is corrupt, I want to change to another font.
@@ -101,7 +101,7 @@ BMPFONT  0 : 1
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
-**[UPDATE]** Since v2.19.4  
+**[UPDATE]** Since v2.19.4:  
 When some channels are muted, leading blank time is not adjusted regardless of the setting.
 
 ### Previous information
@@ -115,7 +115,7 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
-**[UPDATE]** Since v2.20.1  
+**[UPDATE]** Since v2.20.1:  
 The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
 As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.  
 However, there is good news. Free Pascal is free and easily available, and you can [build](https://github.com/dgrfactory/spcplay/wiki/How-to-build) SPCPLAY.EXE yourself from code.
@@ -178,7 +178,7 @@ spccmd -sm %MUTE% --quiet
 
 ## I want to display in dark theme.
 
-Since v2.20.3  
+Since v2.20.3:  
 Try editing SPCPLAY.INI to change theme.
 ```
 THEME    0 : 0
@@ -188,6 +188,8 @@ THEME    0 : 1
 
 ![SNES SPC700 Player - Dark Theme](https://dgrfactory.jp/img/spcplay-004.png)
 
-Note:
-* Dark theme is enabled on Windows 10/11.  
+Notes:
+* Dark theme can be enabled on Windows 10/11.  
   Other operating systems may work, but are not guaranteed to work.
+* Uses a non-public API in Windows to achieve the dark theme.  
+  If SNES SPC700 Player no longer starts after changing, please restore the settings.
