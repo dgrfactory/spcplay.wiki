@@ -152,7 +152,7 @@ Try the following to suit your taste.
   * If you don't like sounds that are far from the actual thing, turn it ON.
 * Set "Disable Surround" flag to ON in the "Settings" - "Expansion Flags" menu.
 
-Note:
+Notes:
 
 * Leave the "Settings" - "Sampling Rate" at "32,000 Hz".
   * Selecting a sampling rate above 32,000 Hz will not affect the sound quality much.  
