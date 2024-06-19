@@ -1,3 +1,16 @@
+## Replace Variables
+
+The following variable strings are included in codes:
+
+|Variable String|Replacement String|Example|
+|---|---|---|
+|`$CAP_FILE_VER`|File version|`2.0.0.0`|
+|`$CAP_PRODUCT_VER`|Product version|`2.0.0`|
+|`$YEAR`|Current year|`2024`|
+
+These variables are not automatically replaced, so please replace them yourself.  
+I recommend copying the files and replacing them automatically with a batch file.
+
 ## SPCPLAY.EXE
 
 ### Using Borland Delphi
@@ -45,4 +58,31 @@ For 3rd-party players:
 copy /y thirdparty\* .
   : (nasm, rc, cl)
 link.exe @option\snesapu-3rd-link.txt
+```
+
+### If ERROR 104 occurs when started SPCPLAY
+
+ERROR 104 is a memory map error.  
+In this state, the address to a certain variable is invalid, which could lead to a buffer overflow.  
+Depending on the environment or builder state, you may need to adjust memory map.
+
+How to fix:
+1. Open "SNESAPU.inc" in "snesapu" folder with a text editor.
+2. Change DSP_ALIGN to `0`, `64`, `128`, or `192` as per the comments, and re-build.
+   ```asm
+   ;Align Adjustment ----------------------
+   ;   Note: Please refer to the map file output during build and adjust the numbers,
+   ;     so that the lower 8-bits of the start address of '_mix' are '00'.
+   ;    If it is not, the output audio will be noisy because occurred memory-leak.
+   ;    The value specified here is 0, 64, 128, or 192.
+   DSP_ALIGN   EQU 64                                              ;DSP Object Locate Alignment
+                   ⬆️
+   ```
+3. Change this value to other until the ERROR 104 does not occur.
+
+"SNESAPU.map" file output to the "Release" folder after built will give you a hint.  
+If the address of `_mix` ends with `00`, it will be successful.
+```
+ 0002:00123300       _mix                       10130300     DSP.obj
+            ⬆️                                        ⬆️
 ```
