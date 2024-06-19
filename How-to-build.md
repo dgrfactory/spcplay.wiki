@@ -62,13 +62,13 @@ link.exe @option\snesapu-3rd-link.txt
 
 ### If ERROR 104 occurs when started SPCPLAY
 
-ERROR 104 is a memory map error.  
-In this state, the address to a certain variable is invalid, which could lead to a buffer overflow.  
+ERROR 104 is a memory map error, SPCPLAY has stopped the operation of SNESAPU for safety reasons.  
+In this state, the address to a certain variable is invalid, which could lead to memory-leak and buffer-overflow.  
 Depending on the environment or builder state, you may need to adjust memory map.
 
 How to fix:
 1. Open "SNESAPU.inc" in "snesapu" folder with a text editor.
-2. Change DSP_ALIGN to `0`, `64`, `128`, or `192` as per the comments, and re-build.
+2. Change DSP_ALIGN to `0`, `64`, `128`, or `192` as per the comments, and rebuild.
    ```asm
    ;Align Adjustment ----------------------
    ;   Note: Please refer to the map file output during build and adjust the numbers,
@@ -80,8 +80,9 @@ How to fix:
    ```
 3. Change this value to other until the ERROR 104 does not occur.
 
-"SNESAPU.map" file output to the "Release" folder after built will give you a hint.  
-If the address of `_mix` ends with `00`, it will be successful.
+The builder may generate a map file.  
+If "SNESAPU.map" file output to the "Release" folder after built, this will give you a hint.  
+If the address of "_mix" ends with `00`, it will be successful.
 ```
  0002:00123300       _mix                       10130300     DSP.obj
             ⬆️                                        ⬆️
