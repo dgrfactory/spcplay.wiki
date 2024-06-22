@@ -13,6 +13,10 @@ I recommend copying the files and replacing them automatically with a batch file
 
 ## SPCPLAY.EXE
 
+There are several ways to build SPCPLAY.
+* [Using Borland Delphi](#using-borland-delphi)
+* [Using Free Pascal](#using-free-pascal-since-v2201)
+
 ### Using Borland Delphi
 
 Required software for build:
@@ -75,8 +79,8 @@ How to fix:
    ;     so that the lower 8-bits of the start address of '_mix' are '00'.
    ;    If it is not, the output audio will be noisy because occurred memory-leak.
    ;    The value specified here is 0, 64, 128, or 192.
-   DSP_ALIGN   EQU 64                                              ;DSP Object Locate Alignment
-                   ⬆️
+   DSP_ALIGN   EQU 0                                               ;DSP Object Locate Alignment
+                  ⬆️
    ```
 3. Change this value to other until the ERROR 104 does not occur.
 
