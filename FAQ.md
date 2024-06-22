@@ -164,7 +164,7 @@ Notes:
 
 ## I want to create a wav file for each channel for all channels.
 
-Please use SPCCMD.EXE (CUI tool).  
+Try use SPCCMD.EXE (CUI tool). SPCCMD is included in the [v2.20.0 package](https://github.com/dgrfactory/spcplay/releases/tag/2.20.0.8227).  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
 
 ```batch
