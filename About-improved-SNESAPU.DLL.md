@@ -38,10 +38,10 @@ For example, if you want to apply the Script700 to "sample.spc", write a code in
 If you want to apply the Script700 for all SPC files in a folder at once, write script in the "65816.700" file instead.
 
 For example, here is the script to correctly play an SPC of PuyoPuyo.  
-If you write this in the "65816.700" file, you will be able to play it without hacking all SPC files.
+If you write this in the "65816.700" file, you will be able to play it without patching all SPC files.
 ```
 	m	0	w0	;Read value from port[0], copy to work[0]
-:001	w	16384		;Wait 16384 clocks
+:001	w	16661		;Wait 16661 clocks
 	a	#1	w0	;Increment work[0]
 	m	w0	0	;Write value from work[0] to port[0]
 	bra	001		;Jump to :001
@@ -53,7 +53,7 @@ There are many scripts that can be adapted to each game.
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
 For coding the Script700, provided an extension plugin for VSCode.  
-This plug-in provides functions such as instruction highlighting.  
+This extension provides functions such as instruction highlighting.  
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
 
 To use the Script700 with SNESAPU alone, use the following API:  
@@ -79,8 +79,8 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 |-2|Not supported EPP/ECP mode.|
 |-3|No space available for boot loader.|
 |1 ~ 9|Failed reset SHVC-SOUND.|
-|10 ~ 19<br>-10 ~ -19|Failed transfer memory loader.|
-|20 ~ 29<br>-20 ~ -29|Failed transfer SPC buffer.|
+|10 ~ 19, -10 ~ -19|Failed transfer memory loader.|
+|20 ~ 29, -20 ~ -29|Failed transfer SPC buffer.|
 
 ## SPC module support on G.I.M.I.C
 
