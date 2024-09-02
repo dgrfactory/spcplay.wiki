@@ -4,7 +4,15 @@ The SNESAPU published here is based on v2.0 by [Alpha-II Productions](https://ww
 Some emulators can perfectly reproduce the actual device, but the SNESAPU is not perfect because slightly old design.  
 Instead, it provides high-quality sound output and a number of features that will especially please those who enjoy the SPC as a soundtrack.
 
-Main customized parts:
+Inherits parts:
+* 32-bit floating point DSP processing.
+  * SNESAPU's DSP delivers sound quality that exceeds that of the actual device.
+* Prevents noise caused by continuous volume changes.
+  * "Spirit of the Night" of "Secret of Mana" songs will come out beautiful especially.
+* Extensive DSP customization options.
+  * Change speed/pitch, channel mute, disable echo/surround/FIR/pitch modulation, etc.
+
+Customized/updated parts:
 * 8-point sinc interporation.
   * Features ported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
 * Low-pass filter as in the actual device.
@@ -23,7 +31,9 @@ Main customized parts:
 To emulate the SPC700 and DSP, call APIs of the SNESAPU in the following order:
 1. `void SetAPUOpt(u32 mixType, u32 numChn, u32 bits, u32 rate, u32 inter, u32 opts);`
 2. `void LoadSPCFile(void *pFile);`
+   * Note: *pFile* specifies the contents of the SPC file, not file name.
 3. `void* EmuAPU(void *pBuf, u32 len, u8 type);`
+   * To get more waveform data, call *EmuAPU* repeatedly.
 
 See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h) for a description of each API.
 
@@ -85,6 +95,8 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 ## SPC module support on G.I.M.I.C
 
 In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
+\* *Unfortunately, production has ended.*
+
 This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SNES music without need for make electronic circuitry.  
 In addition, it supports optical output and can extract sound from SNES without degradation.
 
