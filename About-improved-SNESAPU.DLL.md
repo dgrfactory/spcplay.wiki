@@ -23,8 +23,6 @@ Customized/updated parts:
   * Can play PuyoPuyo's SPC without patching.
 * Data transfer to actual APU using external equipment.
   * Use [parallel port](#apu-communication-support-using-parallel-lpt-port) or [additional hardware](#spc-module-support-on-gimic) to can play SPC using actual device.
-* Switching context.
-  * It can makes it look as if multiple SPCs are being processed simultaneously.
 
 ## How to emulate
 
@@ -35,7 +33,14 @@ To emulate the SPC700 and DSP, call APIs of the SNESAPU in the following order:
 3. `void* EmuAPU(void *pBuf, u32 len, u8 type);`
    * To get more waveform data, call *EmuAPU* repeatedly.
 
-See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h) for a description of each API.
+Depending on your preferences, make additional calls to the following APIs:
+* `void SetAPUSmpClk(u32 speed);`
+* `void SetDSPAmp(u32 amp);`
+* `void SetDSPEFBCT(s32 leak);`
+* `void SetDSPPitch(u32 base);`
+* `void SetDSPStereo(u32 sep);`
+
+See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h), [DSP.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/DSP.h), and [SPC700.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/SPC700.h) for a description of each API.
 
 ## Compatible Script700 support
 
@@ -67,7 +72,7 @@ This extension provides functions such as instruction highlighting.
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
 
 To use the Script700 with SNESAPU alone, use the following API:  
-`s32 SetScript700(void *pSource);`
+* `s32 SetScript700(void *pSource);`
 
 ## APU communication support using parallel (LPT) port
 
@@ -77,6 +82,7 @@ See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_
 
 To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNESAPU in the following order:
 1. `void LoadSPCFile(void *pFile);`
+   * Note: *pFile* specifies the contents of the SPC file, not file name.
 2. `s32 TransmitSPC(u32 addr);`
    * *addr*: Data address of parallel port. (ex. 0x378)
    * **Result**:
