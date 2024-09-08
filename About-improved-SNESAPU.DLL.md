@@ -15,12 +15,10 @@ Inherits parts:
 Customized/updated parts:
 * 8-point sinc interporation.
   * Features ported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
-* Low-pass filter as in the actual device.
-  * A low-pass filter with the same cutoff frequency as the actual device gives it an analog feel.
-* Same noise generator as in the actual device.
-  * Before just a random value, now changed to the same algorithm as the actual device.
-* [Script700](#compatible-script700-support)/TimerTrick compatible.
-  * Can play PuyoPuyo's SPC without patching.
+* Low-pass filter with the same cut-off frequency, and noise generator as in the actual device.
+  * It improves compatibility with the actual machine, and creates an analog feel output.
+* [Script700](#compatible-script700-support) compatible function.
+  * For example, can play SPC files of PuyoPuyo series without applying the patch.
 * Data transfer to actual APU using external equipment.
   * Use [parallel port](#apu-communication-support-using-parallel-lpt-port) or [additional hardware](#spc-module-support-on-gimic) to can play SPC using actual device.
 
@@ -52,7 +50,7 @@ For using the Script700 in the SNES SPC700 Player, save a code of the Script700 
 For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
 If you want to apply the Script700 for all SPC files in a folder at once, write script in the "65816.700" file instead.
 
-For example, here is the script to correctly play an SPC of PuyoPuyo.  
+For example, here is the script to correctly play an SPC of PuyoPuyo series.  
 If you write this in the "65816.700" file, you will be able to play it without patching all SPC files.
 ```
 	m	0	w0	;Read value from port[0], copy to work[0]
@@ -73,6 +71,7 @@ See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName
 
 To use the Script700 with SNESAPU alone, use the following API:  
 * `s32 SetScript700(void *pSource);`
+   * Note: *pSource* specifies the contents of the Script700 file, not file name.
 
 ## APU communication support using parallel (LPT) port
 
