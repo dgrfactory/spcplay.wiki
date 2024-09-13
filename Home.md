@@ -18,8 +18,8 @@ Classic Theme on Windows 10
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
 * Mute, and force noise each channel.
 * Same low-pass filter as in actual device.
-* Small DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
-* Force disable DSP options (surround, echo, FIR, pitch modulation/bend/limit, envelope, and noise).
+* Some DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
+* Force disable DSP options (surround, main/echo, FIR, pitch modulation/bend/limit, envelope, and noise).
 * Simple graphic indicator, and SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
