@@ -184,7 +184,7 @@ OFF:
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, change the folders name to simple alphanumeric characters.|
 |112-119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121|SNESAPU.DLL not exist|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
+|121|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
 |122-129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, change the file name to simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
