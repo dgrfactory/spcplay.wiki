@@ -73,12 +73,12 @@ If you are using v2.19.0 or later:
 ### Why can other players play fine?
 
 DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
-However, most emulators support larger bits and sampling rates for high-quality sound reproduction.  
-To achieve this, sound buffer is allocated separately from 64KB RAM, where DSP data is stored.
+However, some emulators support larger bits and sampling rates for high-quality sound reproduction.  
+To achieve this, sound buffer is allocated separately from 64KB APU RAM, where DSP data is stored.
 
-SNESAPU mimics behavior of DSP overwriting to 64KB RAM just like the actual device, though not perfect.  
-Therefore, it can corrupt sequence and waveform data when using a lot of memory for echoes.  
-If "SNES Echo/FIR Method" option is turned off, DSP data will not be written to 64KB RAM.
+SNESAPU similarly allocates memory for echo separate from the APU RAM.  
+SNESAPU mimics behavior of DSP overwriting to APU RAM just like the actual device when "SNES Echo/FIR Method" option is turned ON.  
+However, the values ​​written to the APU RAM are not used for echo, so the sound quality does not deteriorate.
 
 ## I want to save music as a waveform (.wav) file.
 
@@ -161,6 +161,7 @@ BUFNUM   2 : 4
 Notes:
 * If the number is too small, sound will be cut off.  
   If you are concerned about sound skipping, increase this value gradually.
+* Do not set this 3 or below.
 
 ## I want to create a wav file for each channel for all channels.
 
