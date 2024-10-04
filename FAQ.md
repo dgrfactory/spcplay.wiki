@@ -54,9 +54,9 @@ LANGUAGE 1 : 2
 
 If you are using v2.19.0 or later:
 
-* First, try setting the following flags to OFF.  
-  "Settings" -> "Expansion Flags" -> "SNES Echo/FIR Method"
-* If turning OFF this flag solves problem, the same problem may occur when playing a song on the actual device.
+* First, try setting the following flags to 🟥OFF.  
+  "Settings" ▶️ "Expansion Flags" ▶️ "SNES Echo/FIR Method"
+* If turning 🟥OFF this flag solves problem, the same problem may occur when playing a song on the actual device.
 * If this problem does not occur on the actual device, or if the song is from a game that has already been released, it may be a bug in this software.  
   I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
@@ -64,9 +64,9 @@ If you are using v2.19.0 or later:
 
 If you are using v2.19.0 or later:
 
-* First, try setting the following flags to OFF.  
-  "Settings" -> "Expansion Flags" -> "SNES Echo/FIR Method"
-* If turning OFF this flag solves problem, the same problem may occur when playing a song on the actual device.  
+* First, try setting the following flags to 🟥OFF.  
+  "Settings" ▶️ "Expansion Flags" ▶️ "SNES Echo/FIR Method"
+* If turning 🟥OFF this flag solves problem, the same problem may occur when playing a song on the actual device.  
   Probably not enough memory capacity of the SPC700, not your PC.
 * Try reducing echo delay, changing echo address, or changing position of BRR data.
 
@@ -77,8 +77,25 @@ However, some emulators support larger bits and sampling rates for high-quality 
 To achieve this, sound buffer is allocated separately from 64KB APU RAM, where DSP data is stored.
 
 SNESAPU similarly allocates memory for echo separate from the APU RAM.  
-SNESAPU mimics behavior of DSP overwriting to APU RAM just like the actual device when "SNES Echo/FIR Method" option is turned ON.  
+SNESAPU mimics behavior of DSP overwriting to APU RAM just like the actual device when "SNES Echo/FIR Method" option is turned ✅ON.  
 However, the values ​​written to the APU RAM are not used for echo, so the sound quality does not deteriorate.
+
+### How can I get the output closest to the actual device?
+
+Please set the following in the "Settings" menu:
+
+* Channels : 2 Channels (Stereo)
+* Bit : 16-Bit
+* Sampling Rate : 32,000 Hz
+* Interpolation : SNES Gaussian Table
+* Pitch : Normal
+* Stereo Separator : 50%
+* Feedback Mixer (Echo Feedback) : 0%
+* Expansion Flags
+  * SNES Low-Pass Filter : ✅ON
+  * SNES Echo/FIR Method : ✅ON
+  * Old ADPCM Decoder : 🟥OFF
+  * Disable *** : All 🟥OFF
 
 ## I want to save music as a waveform (.wav) file.
 
