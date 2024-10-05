@@ -168,7 +168,7 @@ Try the following to suit your taste in the "Settings" menu:
   * Adjusting the left/right balance of the echo.
 * Expansion Flags
   * SNES Low-Pass Filter : ✅ON
-    * Since v2.19.0, default is ✅ON. If you don't want to remove the treble, turn it 🟥OFF.
+    * If you don't want to remove the treble, turn it 🟥OFF.
   * SNES Echo/FIR Method : 🟥OFF
     * If you don't like sounds that are far from the actual thing, turn it ✅ON.
   * Disable Surround : ✅ON
@@ -176,11 +176,11 @@ Try the following to suit your taste in the "Settings" menu:
 
 ## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
-ON (Default in v2.19.0 or later):
+ON:
 * Echo processing is closer to the actual device.
 * The FIR filter is processed in 16-bit, and enabled overdrive effect.
 * Writes the result of echo processing to the 64KB RAM.
-* [v2.20.0 or later] Audio data is created at 32kHz and then upsampled.
+* Audio data is created at 32kHz and then upsampled.
 * If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ✅ON.
 
 OFF:
