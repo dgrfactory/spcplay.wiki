@@ -137,26 +137,42 @@
 5. Input any file name, and click the "Save" button.
 6. Click "OK" button in confirmation dialog.
 
-## How to output as high quality sound as possible
+## How to output as close as possible to the actual device
 
 The default settings are adjusted to sound as similar to the actual device as possible.  
+Please set the following in the "Settings" menu:
+
+* Channels : 2 Channels (Stereo)
+* Bit : 16-Bit
+* Sampling Rate : 32,000 Hz
+* Interpolation : SNES Gaussian Table
+* Pitch : Normal
+* Stereo Separator : 50%
+* Feedback Mixer (Echo Feedback) : 0%
+* Expansion Flags
+  * SNES Low-Pass Filter : ✅ON
+  * SNES Echo/FIR Method : ✅ON
+  * Old ADPCM Decoder : 🟥OFF
+  * Disable *** : All 🟥OFF
+
+## How to output as high quality sound as possible
+
 By changing the following settings, the sound will not be the same as the actual device, but it will be higher quality.  
-Try the following to suit your taste.
+Try the following to suit your taste in the "Settings" menu:
 
-* Select "32-Bit (float)" in the "Settings" - "Bit" menu.
-* Select "Sinc Function" in the "Settings" - "Interpolation" menu.
-* Select "75%" in the "Settings" - "Echo Feedback" menu.
-* Set "SNES Low-Pass Filter" flag to ON in the "Settings" - "Expansion Flags" menu.
-  * Since v2.19.0, default is ON. If you don't want to remove the treble, turn it OFF.
-* Set "SNES Echo/FIR Method" flag to OFF in the "Settings" - "Expansion Flags" menu.
-  * If you don't like sounds that are far from the actual thing, turn it ON.
-* Set "Disable Surround" flag to ON in the "Settings" - "Expansion Flags" menu.
-
-Notes:
-
-* Leave the "Settings" - "Sampling Rate" at "32,000 Hz".
-  * Selecting a sampling rate above 32,000 Hz will not affect the sound quality much.  
-    In some cases, reproducibility may even be severely degraded.
+* Bit : 32-Bit (float)
+* Sampling Rate : 96,000 Hz
+* Interpolation : Sinc Function
+  * Restores the original waveform as closely as possible.
+* Feedback Mixer (Echo Feedback) : 75%
+  * Adjusting the left/right balance of the echo.
+* Expansion Flags
+  * SNES Low-Pass Filter : ✅ON
+    * Since v2.19.0, default is ✅ON. If you don't want to remove the treble, turn it 🟥OFF.
+  * SNES Echo/FIR Method : 🟥OFF
+    * If you don't like sounds that are far from the actual thing, turn it ✅ON.
+  * Disable Surround : ✅ON
+    * Better to disable SHVC-SOUND's simple surround and adjust effect on your own sound device.
 
 ## Difference between ON/OFF for "SNES Echo/FIR Mathod" flag
 
@@ -165,14 +181,14 @@ ON (Default in v2.19.0 or later):
 * The FIR filter is processed in 16-bit, and enabled overdrive effect.
 * Writes the result of echo processing to the 64KB RAM.
 * [v2.20.0 or later] Audio data is created at 32kHz and then upsampled.
-* If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ON.
+* If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ✅ON.
 
 OFF:
 * The FIR filter is processed in 17-bit for higher sound quality.
 * Prevents the sound from cracking when volume becomes too loud during the echo processing.
 * Overdrive effect with FIR does not work.
 * Upsampled immediately after BRR restoration.
-* If you are not concerned about reproducing the same sound as the actual device, and want higher sound quality, recommended to turn OFF.
+* If you are not concerned about reproducing the same sound as the actual device, and want higher sound quality, recommended to turn 🟥OFF.
 
 ## Error codes
 
