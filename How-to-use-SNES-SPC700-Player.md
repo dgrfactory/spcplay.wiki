@@ -161,7 +161,7 @@ By changing the following settings, the sound will not be the same as the actual
 Try the following to suit your taste in the "Settings" menu:
 
 * Bit : 32-Bit (float)
-* Sampling Rate : 96,000 Hz
+  * Output results of SNESAPU's DSP processing without degradation.
 * Interpolation : Sinc Function
   * Restores the original waveform as closely as possible.
 * Feedback Mixer (Echo Feedback) : 75%
