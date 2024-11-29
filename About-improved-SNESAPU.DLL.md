@@ -27,7 +27,7 @@ Customized/updated parts:
 To emulate the SPC700 and DSP, call APIs of the SNESAPU in the following order:
 1. `void SetAPUOpt(u32 mixType, u32 numChn, u32 bits, u32 rate, u32 inter, u32 opts);`
 2. `void LoadSPCFile(void *pFile);`
-   * Note: *pFile* specifies the contents of the SPC file, not file name.
+   * *pFile* specifies the contents of the SPC file, not file name.
 3. `void* EmuAPU(void *pBuf, u32 len, u8 type);`
    * To get more waveform data, call *EmuAPU* repeatedly.
 
@@ -71,7 +71,7 @@ See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName
 
 To use the Script700 with SNESAPU alone, use the following API:  
 * `s32 SetScript700(void *pSource);`
-   * Note: *pSource* specifies the contents of the Script700 file, not file name.
+   * *pSource* specifies the contents of the Script700 file, not file name.
 
 ## APU communication support using parallel (LPT) port
 
@@ -81,9 +81,9 @@ See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_
 
 To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNESAPU in the following order:
 1. `void LoadSPCFile(void *pFile);`
-   * Note: *pFile* specifies the contents of the SPC file, not file name.
+   * *pFile* specifies the contents of the SPC file, not file name.
 2. `s32 TransmitSPC(u32 addr);`
-   * *addr*: Data address of parallel port. (ex. 0x378)
+   * *addr* specifies the data address of parallel port. (ex. 0x378)
    * **Result**:
      * 0 = Successful transfer
      * not 0 = Failed, see below for the meaning of the numbers.
