@@ -35,8 +35,8 @@
 
 |Key|Operation|
 |---|---------|
-|`Up` / `Down`|Select file in the playlist|
-|`Left` / `Right`|Change the information indicator|
+|`⬆️` / `⬇️`|Select file in the playlist|
+|`⬅️` / `➡️`|Change the information indicator|
 |`Shift`|Use another functions|
 |`Enter`|Play selected a file in the playlist|
 |`Ctrl+Enter`|Randomly select file from the playlist|
@@ -50,22 +50,22 @@
 |`Ctrl+C`|Pause|
 |`Ctrl+V`|Stop|
 |`Ctrl+B`|Play next file in the playlist|
-|`Ctrl+Up`|Move selected a file to up in the playlist|
-|`Ctrl+Down`|Move selected a file to down in the playlist|
-|`Ctrl+Left`|Speed to down|
-|`Ctrl+Right`|Speed to up|
+|`Ctrl+⬆️`|Move selected a file to up in the playlist|
+|`Ctrl+⬇️`|Move selected a file to down in the playlist|
+|`Ctrl+⬅️`|Speed to down|
+|`Ctrl+➡️`|Speed to up|
 |`Ctrl+,(<)`|Set the loop start position|
 |`Ctrl+.(>)`|Set the loop end position|
 |`Ctrl+/`|Reset the loop position|
 |`Shift+Enter`|Randomly select from the playlist|
-|`Shift+Up`|Play previous file in the playlist|
-|`Shift+Down`|Play next file in the playlist|
-|`Shift+Left`|Seek to backward|
-|`Shift+Right`|Seek to forward|
-|`Alt+Up`|Move selected a file to up in the playlist|
-|`Alt+Down`|Move selected a file to down in the playlist|
-|`Alt+Left`|Volume to down|
-|`Alt+Right`|Volume to up|
+|`Shift+⬆️`|Play previous file in the playlist|
+|`Shift+⬇️`|Play next file in the playlist|
+|`Shift+⬅️`|Seek to backward|
+|`Shift+➡️`|Seek to forward|
+|`Alt+⬆️`|Move selected a file to up in the playlist|
+|`Alt+⬇️`|Move selected a file to down in the playlist|
+|`Alt+⬅️`|Volume to down|
+|`Alt+➡️`|Volume to up|
 |`Insert`|Append a file to the playlist|
 |`Shift+Insert`|Insert a file to the playlist|
 |`Delete`|Delete selected a file in the playlist|
@@ -95,7 +95,7 @@
 
 |Button|Operation|
 |------|---------|
-|`Right` button|Use another functions|
+|`Right` button|Use another functions (same as `SHIFT` key)|
 |`4th` / `5th` button|Change the information indicator|
 
 ## Graphic indicator
@@ -104,7 +104,7 @@
 
 ### Mixer Bars
 
-* (1) Green bar: Master volume (Left / Right)
+* (1) Green bar: Main volume (Left / Right)
 * (2) Orange bar: Echo volume (Left / Right)
 * (3) Cyan bar: Echo delay
 * (4) Red bar: Echo feedback
@@ -199,9 +199,9 @@ Try the following to suit your taste in the "Settings" menu:
 |103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, change the folders name to simple alphanumeric characters.|
-|112-119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|112 ~ 119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |121|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
-|122-129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|122 ~ 129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, change the file name to simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
 |251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, change the file name to simple alphanumeric characters.|
