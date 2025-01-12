@@ -198,13 +198,13 @@ Try the following to suit your taste in the "Settings" menu:
 |102|Some APIs are unavailable|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, change the folders name to simple alphanumeric characters.|
+|111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename the folder so that the path is simple alphanumeric characters.|
 |112 ~ 119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |121|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
 |122 ~ 129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, change the file name to simple alphanumeric characters.|
+|201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename the file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
-|251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, change the file name to simple alphanumeric characters.|
+|251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, rename the file or folder so that the path is simple alphanumeric characters.|
 |302|Sound device is not ready|Please check a sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
 |306|Sound device driver is broken|Please restart your computer or reinstall the sound driver.|
