@@ -7,13 +7,13 @@ Classic Theme on Windows 10
 
 ## Overview
 
-* The **SNES SPC700 Player** is a software for playing Super NES (SNES) music files (SPC) on your PC.
+* The **"SNES SPC700 Player"** is a Windows application for playing Super NES (SNES) music files (SPC) on your PC.
 * Based on [[SNESAPU.DLL|About improved SNESAPU.DLL]] v2.0 which has a reputation for sound quality, includes some features of v3.0 and proprietary enhancements, and fixes many bugs.
 * This player has a number of features specific to SPC, see ["Features"](#features) section for details.
 
 ## Features
 
-* High quority sound, 32-bits floating-point mixing, and crackle-noise canceller.
+* High quality sound: 32-bits floating-point mixing, max 96kHz, and crackle-noise canceller.
 * Linear, 4point-Cubic, 4point-Gaussian, and 8point-Sinc interporation.
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
 * Mute, and force noise each channel.
