@@ -42,7 +42,7 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h), 
 
 ## Compatible Script700 support
 
-The **Script700** is an auxiliary script of SPC700 used in Japan.  
+The **Script700** is an assistance script of SPC700 used in Japan.  
 Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving an SPC, because SNES main CPU transfers additional data in real time.  
 If used the Script700, these special SPCs can be reproduced by mimicking main CPU instructions.
 
@@ -50,7 +50,7 @@ For using the Script700 in the SNES SPC700 Player, save a code of the Script700 
 For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
 If you want to apply the Script700 for all SPC files in a folder at once, write script in the "65816.700" file instead.
 
-For example, here is the script to correctly play an SPC of PuyoPuyo series.  
+Now, here is the script to correctly play an SPC of PuyoPuyo series.  
 If you write this in the "65816.700" file, you will be able to play it without patching all SPC files.
 ```
 	m	0	w0	;Read value from port[0], copy to work[0]
@@ -75,7 +75,9 @@ To use the Script700 with SNESAPU alone, use the following API:
 
 ## APU communication support using parallel (LPT) port
 
-This Improved SNESAPU.DLL supports data transfer to SHVC-SOUND using parallel port.  
+\*\* *Now obsolete method, parallel port is not equipped on most modern computers, but you can try it if you have the materials.* \*\*
+
+This improved SNESAPU.DLL supports data transfer to SHVC-SOUND using parallel port.  
 Refer to the following pages for electronic circuits for transfer.  
 See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_apu_en.php)
 
@@ -99,10 +101,11 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 
 ## SPC module support on G.I.M.I.C
 
-In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.  
-\* *Unfortunately, production has ended.*
+\*\* *Sadly, G.I.M.I.C production has ended in 2024 summer.* \*\*
 
-This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SNES music without need for make electronic circuitry.  
+In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.
+
+This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SNES music.  
 In addition, it supports optical output and can extract sound from SNES without degradation.
 
 This improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
