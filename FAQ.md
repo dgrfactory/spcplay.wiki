@@ -3,7 +3,7 @@
 The **SNES SPC700 Player** will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
-v2.19.4 or earlier:
+*v2.19.4 or earlier:*
 ```
 OPTION   0 : 4353
     ⬇️
@@ -11,7 +11,7 @@ OPTION   0 : 2147488001
 (Add 2147483648 to original value)
 ```
 
-v2.19.5 or later:
+*v2.19.5 or later:*
 ```
 EARSAFE  0 : 1
     ⬇️
@@ -52,20 +52,20 @@ LANGUAGE 1 : 2
 
 ## Sound is broken when loud echoes are used, returns to normal when sound is reduced.
 
-1. Try set to 🟥OFF in the "Settings" ▶️ "Expansion Flags" ▶️ "SNES Echo/FIR Method".
-1. Try set to ✅ON in the "Settings" ▶️ "Expansion Flags" ▶️ "Disable FIR Filter".
-1. Try set to ✅ON in the "Settings" ▶️ "Expansion Flags" ▶️ "Disable Echo".
+1. Try set to 🟥OFF in the "Settings" - "Expansion Flags" - "SNES Echo/FIR Method".
+1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable FIR Filter".
+1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable Echo".
 
 If this problem does not occur on the actual device, or if the song is from a game that has already been released, it may be a bug in this software.  
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
 ## My homebrew SPC is not playing properly.
 
-1. Try set to 🟥OFF in the "Settings" ▶️ "Expansion Flags" ▶️ "SNES Echo/FIR Method".
+1. Try set to 🟥OFF in the "Settings" - "Expansion Flags" - "SNES Echo/FIR Method".
    * If solves problem, the same problem may occur when playing a song on the actual device.  
      Probably not enough memory capacity of the SPC700, not your PC.
    * Try reducing echo delay, changing echo address, or changing position of BRR data.
-1. Try all set to 🟥OFF in the "Settings" ▶️ "Expansion Flags".
+1. Try all set to 🟥OFF in the "Settings" - "Expansion Flags".
 
 If this problem does not occur on the actual device, or if the song is from a game that has already been released, it may be a bug in this software.  
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
@@ -99,7 +99,7 @@ BMPFONT  0 : 1
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
-**[UPDATE]** Since v2.19.4:  
+**[UPDATE]** *Since v2.19.4:*  
 When some channels are muted, leading blank time is not adjusted regardless of the setting.
 
 ### Previous information
@@ -113,7 +113,7 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
-**[UPDATE]** Since v2.20.1:  
+**[UPDATE]** *Since v2.20.1:*  
 The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
 As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.  
 However, there is good news. Free Pascal is free and easily available, and you can [build](https://github.com/dgrfactory/spcplay/wiki/How-to-build) SPCPLAY.EXE yourself from code.
@@ -177,7 +177,7 @@ spccmd -sm %MUTE% --quiet
 
 ## I want to display in dark theme.
 
-Since v2.20.3:  
+*Since v2.20.3:*  
 Try editing SPCPLAY.INI to change theme.
 ```
 THEME    0 : 0
