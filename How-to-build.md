@@ -7,7 +7,7 @@ The following variable strings are included in codes:
 |`$CAP_FILE_VER`|File version|`2.0.0.0`|
 |`$CAP_PRODUCT_VER`|Product version|`2.0.0`|
 |`$YEAR`|Current year|`2024`|
-|`$DSP_ALIGN`|Since 2.20.5:<br>Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
+|`$DSP_ALIGN`|*Since v2.20.5:*<br>Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
 
 These variables are not automatically replaced, so please replace them yourself.  
 I recommend copying the files and replacing them automatically with a batch file.
