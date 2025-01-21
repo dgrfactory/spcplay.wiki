@@ -16,9 +16,13 @@ I recommend copying the files and replacing them automatically with a batch file
 
 There are several ways to build SPCPLAY.
 * [Using Borland Delphi](#using-borland-delphi)
-* [Using Free Pascal](#using-free-pascal-since-v2201)
+* [Using Free Pascal](#using-free-pascal) (recommended)
 
 ### Using Borland Delphi
+
+\* *Since v2.20.6:  
+Older Delphi versions do not support UTF-8, so deprecated.  
+Before building, you need to convert the source code to ANSI.*
 
 Required software for build:
 * Borland Delphi 6 UP2 RTL3
@@ -29,7 +33,9 @@ brcc32.exe -l 0x411 -d "NDEBUG" -fo spcplay.res spcplay.rc
 dcc32.exe spcplay.dpr
 ```
 
-### Using Free Pascal (since v2.20.1)
+### Using Free Pascal
+
+\* *Building using Free Pascal is supported since v2.20.1.*
 
 Required software for build:
 * [Free Pascal](https://www.freepascal.org/) 3.2.2 (Intel x86/i386)
@@ -37,7 +43,7 @@ Required software for build:
 Build commands:
 ```
 windres.exe -l 0x411 -D "NDEBUG" -i spcplay.rc -o spcplay.res
-fpc.exe -dFREEPASCAL -Mdelphi -Pi386 -Twin32 -vewin -ospcplay.exe spcplay.dpr
+fpc.exe -dFREEPASCAL -Pi386 -Twin32 -vewin -ospcplay.exe spcplay.dpr
 strip.exe -s -x spcplay.exe
 ```
 
