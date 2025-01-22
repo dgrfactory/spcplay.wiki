@@ -94,8 +94,8 @@ BMPFONT  0 : 1
 |Value|Font type|
 |---|---|
 |`0`|Latest font (same as `2`)|
-|`1`|Font like 7-segment display|
-|`2`|Font like analog (presents by OffGao6502)|
+|`1`|Font like 7-segment display<br>![7-segment font](https://dgrfactory.jp/img/spcplay-bmpfont-001.png)|
+|`2`|Font like analog (presents by OffGao6502)<br>![analog font](https://dgrfactory.jp/img/spcplay-bmpfont-002.png)|
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
