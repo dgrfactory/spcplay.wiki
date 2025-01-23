@@ -2,7 +2,7 @@
 
 Classic Theme on Windows 10  
 ![SNES SPC700 Player - Classic Theme](https://dgrfactory.jp/img/spcplay-002.png)  
-[[Dark Theme|FAQ#i-want-to-display-in-dark-theme]] on Windows 11 (Since v2.20.3)  
+*Since v2.20.3:* [[Dark Theme|FAQ#i-want-to-display-in-dark-theme]] on Windows 11  
 ![SNES SPC700 Player - Dark Theme](https://dgrfactory.jp/img/spcplay-004.png)
 
 ## Overview
