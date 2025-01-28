@@ -3,19 +3,19 @@
 The **SNES SPC700 Player** will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
+*v2.19.5 or later:*
+```
+EARSAFE  0 : 1
+    ⬇️
+EARSAFE  0 : 0
+```
+
 *v2.19.4 or earlier:*
 ```
 OPTION   0 : 4353
     ⬇️
 OPTION   0 : 2147488001
 (Add 2147483648 to original value)
-```
-
-*v2.19.5 or later:*
-```
-EARSAFE  0 : 1
-    ⬇️
-EARSAFE  0 : 0
 ```
 
 ## Window is too small on high-resolution display, I want to larger more.
@@ -29,8 +29,7 @@ SCALE    0 : 150
 SCALE    0 : 200
 ```
 
-Notes:
-* If `SCALE` set to 150, the display may be slightly corrupted.
+\* *If `SCALE` set to 150, the display may be slightly corrupted.*
 
 ## Text displayed in indicator is corrupt, I want to change to another font.
 
@@ -102,7 +101,7 @@ BMPFONT  0 : 1
 **[UPDATE]** *Since v2.19.4:*  
 When some channels are muted, leading blank time is not adjusted regardless of the setting.
 
-### Previous information
+---
 
 Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
 ```
@@ -113,12 +112,16 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
+**[UPDATE]** *2025-01-29:*  
+Fortunately, the number of false positives on VirusTotal is gradually decreasing.  
+I will continue to submit false positive reports to vendors, though not frequent.
+
 **[UPDATE]** *Since v2.20.1:*  
 The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
 As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.  
 However, there is good news. Free Pascal is free and easily available, and you can [build](https://github.com/dgrfactory/spcplay/wiki/How-to-build) SPCPLAY.EXE yourself from code.
 
-### Previous information
+---
 
 Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
 Anti-virus softwares from some security vendors may detect it as malware just because it was built with Delphi.
@@ -157,10 +160,8 @@ BUFNUM   2 : 22
 BUFNUM   2 : 4
 ```
 
-Notes:
-* If the number is too small, sound will be cut off.  
-  If you are concerned about sound skipping, increase this value gradually.
-* Do not set this 3 or below.
+\* *If the number is too small, sound will be cut off. If you are concerned about sound skipping, increase this value gradually.*  
+\* *Do not set this 3 or below. The system may become unstable.*
 
 ## I want to create a wav file for each channel for all channels.
 
@@ -188,8 +189,5 @@ THEME    0 : 1
 
 ![SNES SPC700 Player - Dark Theme](https://dgrfactory.jp/img/spcplay-004.png)
 
-Notes:
-* Dark theme can be enabled on Windows 10/11 (22H2 or later).  
-  Other operating systems or versions may work, but are not confirmed to work.
-* Uses some non-public APIs in Windows to achieve the dark theme.  
-  If SNES SPC700 Player can not start after changing, please restore the settings.
+\* *Dark theme can be enabled on Windows 10/11 (22H2 or later). Other operating systems or versions may work, but are not confirmed to work.*  
+\* *Uses some non-public APIs in Windows to achieve the dark theme. If SNES SPC700 Player can not start after changing, please restore the settings.*
