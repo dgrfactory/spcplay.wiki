@@ -134,13 +134,14 @@ If you are worried about, I recommend using other players what can use my improv
 * hoot - http://dmpsoft.s17.xrea.com/
 
 My recommendation is "Kuroneko SPC".  
-It supports all SNESAPU proprietary extension options, and has been adapted to English recently.  
+It supports all SNESAPU proprietary extension options, and has been adapted to English recently (without of a few).  
 Since the initial state is display in Japanese, please operate as follows:
 
 1. Download ["Kuroneko SPC"](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
-2. Open "Lang" folder.
-3. Copy "english.ini" file to same folder as "KuronekoSPC.exe".
-4. Rename "english.ini" to "Lang.ini".
+2. Download [Lang.ini from here](https://dgrfactory.jp/spcplay/Lang.ini) (Right click -> Save link as...), and save to same folder as "KuronekoSPC.exe".
+3. Run KuronekoSPC.exe, and make sure the display is in English.
+
+\* *Display in English is supported from version 220806 or later.*
 
 ## The player takes a little time to change the speed, seek, etc. while playing.
 
