@@ -112,10 +112,6 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
-**[UPDATE]** *2025-01-29:*  
-Fortunately, the number of false positives on VirusTotal is gradually decreasing.  
-I will continue to submit false positive reports to vendors, though not frequent.
-
 **[UPDATE]** *Since v2.20.1:*  
 The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
 As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.  
