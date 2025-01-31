@@ -31,18 +31,16 @@ Classic Theme on Windows 10
 
 ## Download binary
 
-* Latest stable release: [release page (latest)](https://github.com/dgrfactory/spcplay/releases/latest)
-* All releases (with BETA): [release page](https://github.com/dgrfactory/spcplay/releases)
+* [Latest stable version](https://github.com/dgrfactory/spcplay/releases/latest)
+* [All releases (with BETA)](https://github.com/dgrfactory/spcplay/releases)
 
 ## Supported OS
 
+*Latest stable version:*
 * x86 Windows XP, Vista, 7, 8, 8.1, 10
 * x64 Windows Vista, 7, 8, 8.1, 10, 11
 
-Notes:
-* Unsupported for Windows 2000 since v2.20.1 ​because changed the compiler.
-* Maybe also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but NOT guaranteed to.  
-  Sorry, use at your own risk in those OSs.
+\* *Maybe also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but NOT guaranteed to, use at your own risk.*
 
 ## Documents
 
