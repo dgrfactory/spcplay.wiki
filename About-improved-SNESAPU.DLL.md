@@ -14,13 +14,12 @@ Inherits parts:
 
 Customized/updated parts:
 * 8-point sinc interporation.
-  * Features ported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
+  * Backported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
 * Low-pass filter with the same cut-off frequency, and noise generator as in the actual device.
   * It improves compatibility with the actual machine, and creates an analog feel output.
 * [Script700](#compatible-script700-support) compatible function.
-  * For example, can play SPC files of PuyoPuyo series without applying the patch.
-* Data transfer to actual APU using external equipment.
-  * Use [parallel port](#apu-communication-support-using-parallel-lpt-port) or [additional hardware](#spc-module-support-on-gimic) to can play SPC using actual device.
+  * For example, can play SPC files of "PuyoPuyo" series without applying the patch.
+* Other, many new features and improvements.
 
 ## How to emulate
 
@@ -43,14 +42,14 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h), 
 ## Compatible Script700 support
 
 The **Script700** is an assistance script of SPC700 used in Japan.  
-Some songs (ex. PuyoPuyo series, RPG tsukuru 2, Furai no shiren, etc.) are not played simply by saving an SPC, because SNES main CPU transfers additional data in real time.  
+Some songs (ex. "PuyoPuyo" series, "RPG tsukuru 2", "Furai no shiren", etc.) are not played simply by saving an SPC, because SNES main CPU transfers additional data in real time.  
 If used the Script700, these special SPCs can be reproduced by mimicking main CPU instructions.
 
 For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to "700".  
 For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
 If you want to apply the Script700 for all SPC files in a folder at once, write script in the "65816.700" file instead.
 
-Now, here is the script to correctly play an SPC of PuyoPuyo series.  
+Now, here is the script to correctly play an SPC of "PuyoPuyo" series.  
 If you write this in the "65816.700" file, you will be able to play it without patching all SPC files.
 ```
 	m	0	w0	;Read value from port[0], copy to work[0]
