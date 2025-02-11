@@ -215,7 +215,7 @@ Try the following to suit your taste in the "Settings" menu:
 
 ## Command-Line options
 
-### Create a wav file
+### Create a .wav file
 
 *Since v2.20.7:*  
 This command saves the performance (waveform data) of an SPC file to an uncompressed wave (.wav) file.  
@@ -255,7 +255,7 @@ Advanced usage: Batch to create 8 .wav files, one for each channel
 ```batch
 start spcplay.exe
 timeout 1
-FOR %%I IN (1 2 3 4 5 6 7 8) DO start /w spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
+FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
 ### Breakpoint in SPC700 processing
@@ -365,7 +365,8 @@ spcplay.exe -port -t 0=$2A
 ### Basic operation commands
 
 *Since v2.20.7:*  
-This command performs basic external operations on the "SNES SPC700 Player".
+This command performs basic external operations on the "SNES SPC700 Player".  
+You can calling a function in one step by creating a shortcut or registering in a launcher.
 
 Notes:
 * You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
