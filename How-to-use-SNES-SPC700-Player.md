@@ -212,3 +212,128 @@ Try the following to suit your taste in the "Settings" menu:
 |310|Unable to use direct transfer mode|Please restart your computer.|
 |332|Selected channel, bit, or sampling rate is unsupported|Please change the output settings.|
 |335|Unable to async mode|Please restart your computer or reinstall the sound driver.|
+
+## Command-Line options
+
+### Create a wav file
+
+*Since v2.20.7:*
+
+* You must start the "SNES SPC700 Player" before executing this command.
+* SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
+  Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
+* SNESAPU cannot perform playback and output .wav file at the same time because it is a single instance design.
+
+Usage:
+```shell
+# Create a wav file
+spcplay.exe -wav [-o <.wav file path>] [[-s <channels: 1~8>]/[-m <channels: 1~8>]] <.spc file path>
+```
+
+Examples:
+```shell
+# Create sample.wav from sample.spc
+start /wait spcplay.exe -wav sample.spc
+# Create test.wav from sample.spc
+start /wait spcplay.exe -wav -o test.wav sample.spc
+# Create sample.wav from sample.spc with only channel 1
+start /wait spcplay.exe -wav -s 1 sample.spc
+# Create sample.wav from sample.spc with only channel 1 and 4
+start /wait spcplay.exe -wav -s 14 sample.spc
+# Create sample.wav from sample.spc without only channel 1
+start /wait spcplay.exe -wav -m 1 sample.spc
+# Create sample.wav from sample.spc without only channel 1 and 4
+start /wait spcplay.exe -wav -m 14 sample.spc
+```
+
+### Breakpoint in SPC700 processing
+
+*Since v2.20.7:*
+
+* You must start the "SNES SPC700 Player" and play a SPC before executing this command.
+
+Usages:
+```shell
+# Set breakpoint, pause at specified address
+spcplay.exe -bp [-s] <address: $0000~$FFFF> [soft/mixed/hard] ...
+# Unset breakpoint
+spcplay.exe -bp -u <address: $0000~$FFFF> ...
+# Pause at next opecode
+spcplay.exe -bp -n [soft/mixed/hard]
+# Resume / Stop at next breakpoint
+spcplay.exe -bp -r
+# All clear
+spcplay.exe -bp -c
+```
+
+Stop option|SPC700|Timer|DSP
+---|---|---|---
+`soft`|STOP||
+`mixed` (default)|STOP|STOP|
+`hard`|STOP|STOP|STOP
+
+Examples:
+```shell
+# Set a breakpoint at address 0x0F8C, and stop the process there location
+spcplay.exe -bp $0F8C
+# Set two breakpoints at addresses 0x0F8C and 27AA, and stop the process those locations
+spcplay.exe -bp -s $0F8C $27AA
+# Set a breakpoint at address 0x0F8C with stop SPC700, timer, and DSP
+spcplay.exe -bp $0F8C hard
+# Unset a breakpoint at address 0x0F8C
+spcplay.exe -bp -u $0F8C
+```
+
+### Cheat DSP registers
+
+*Since v2.20.7:*
+
+* You must start the "SNES SPC700 Player" and play a SPC before executing this command.
+
+Usages:
+```shell
+# Set cheat DSP
+spcplay.exe -dsp [-s] <address: $00~$7F>=<value: $00~$FF> ...
+# Unset cheat DSP
+spcplay.exe -dsp -u <address: $00~$7F> ...
+# All clear
+spcplay.exe -dsp -c
+```
+
+Examples:
+```shell
+# Fix channel 1 left volume to 0x60
+spcplay.exe -dsp $00=$60
+# Fix channel 1 left and right volume to 0x60
+spcplay.exe -dsp -s $00=$60 $01=$60
+# Cancel fix channel 1 left volume
+spcplay.exe -dsp -u $00
+```
+
+### Write to SPC700 ports
+
+*Since v2.20.7:*
+
+* You must start the "SNES SPC700 Player" and play a SPC before executing this command.
+
+Usages:
+```shell
+# Write port
+spcplay.exe -port [-s] <port: 0~3>=<value: $00~$FF> ...
+# Sleep
+spcplay.exe -port -w <time [ms]> ...
+# Write port and undo immediately
+spcplay.exe -port -t <port: 0~3>=<value: $00~$FF> ...
+```
+
+Examples:
+```shell
+# Write 0x2A to port 0
+spcplay.exe -port 0=$2A
+# Write 0x2A to port 0, and 0x7F to port 2
+spcplay.exe -port -s 0=$2A 2=$7F
+# Write 0x2A to port 0 immediately, and 0x00 to port 0 after left 1000ms
+spcplay.exe -port -s 0=$2A -w 1000 -s 0=$00
+# Write 0x2A to port 0 and undo immediately
+spcplay.exe -port -t 0=$2A
+```
