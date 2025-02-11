@@ -159,17 +159,17 @@ BUFNUM   2 : 4
 \* *If the number is too small, sound will be cut off. If you are concerned about sound skipping, increase this value gradually.*  
 \* *Do not set this 3 or below. The system may become unstable.*
 
-## I want to create a wav file for each channel for all channels.
+## I want to create 8 .wav files easily, one for each channel.
 
 **[UPDATE]** *Since v2.20.7:*  
 
-To create a .wav file, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
+To create multiple .wav files at once, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
 
 ```batch
 start spcplay.exe
 timeout 1
-FOR %%I IN (1 2 3 4 5 6 7 8) DO start /w spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
+FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
 ---
