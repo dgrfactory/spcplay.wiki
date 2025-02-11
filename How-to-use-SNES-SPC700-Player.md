@@ -217,7 +217,9 @@ Try the following to suit your taste in the "Settings" menu:
 
 ### Create a wav file
 
-*Since v2.20.7:*
+*Since v2.20.7:*  
+This command saves the performance (waveform data) of an SPC file to an uncompressed wave (.wav) file.  
+You can save a separate .wav file for each channel.
 
 * You must start the "SNES SPC700 Player" before executing this command.
 * SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
@@ -248,9 +250,11 @@ start /wait spcplay.exe -wav -m 14 sample.spc
 
 ### Breakpoint in SPC700 processing
 
-*Since v2.20.7:*
+*Since v2.20.7:*  
+This command temporarily stops the opcode processing of SPC700 at a specific address.  
+You can pause the operation just before execute specific instruction by using a breakpoint, which is useful for debugging SPC.
 
-* You must start the "SNES SPC700 Player" and play a SPC before executing this command.
+* You must start the "SNES SPC700 Player" and play an SPC before executing this command.
 
 Usages:
 ```shell
@@ -286,9 +290,11 @@ spcplay.exe -bp -u $0F8C
 
 ### Cheat DSP registers
 
-*Since v2.20.7:*
+*Since v2.20.7:*  
+This command force changes the DSP register value to a different value.  
+You can check how the sound is output by changing the DSP register, which is useful for debugging SPC.
 
-* You must start the "SNES SPC700 Player" and play a SPC before executing this command.
+* You must start the "SNES SPC700 Player" and play an SPC before executing this command.
 
 Usages:
 ```shell
@@ -312,9 +318,11 @@ spcplay.exe -dsp -u $00
 
 ### Write to SPC700 ports
 
-*Since v2.20.7:*
+*Since v2.20.7:*  
+This command writes a specific value to an SPC700 port.  
+You can calling SPC driver functions, such as playing sound effects while playing music.
 
-* You must start the "SNES SPC700 Player" and play a SPC before executing this command.
+* You must start the "SNES SPC700 Player" and play an SPC before executing this command.
 
 Usages:
 ```shell
