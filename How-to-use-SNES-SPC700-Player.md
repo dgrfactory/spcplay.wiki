@@ -222,7 +222,7 @@ This command saves the performance (waveform data) of an SPC file to an uncompre
 You can save a separate .wav file for each channel.
 
 Notes:
-* You must start the "SNES SPC700 Player" before executing this command.
+* You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
 * Running from the command-line is a simple feature intended for debugging purposes.
 * If target .wav file already exists, it will be overwritten without displaying a confirmation message.
 * SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
@@ -249,6 +249,13 @@ start /wait spcplay.exe -wav -s 14 sample.spc
 start /wait spcplay.exe -wav -m 1 sample.spc
 # Create sample.wav from sample.spc without only channel 1 and 4
 start /wait spcplay.exe -wav -m 14 sample.spc
+```
+
+Advanced usage: Batch to create 8 .wav files, one for each channel
+```batch
+start spcplay.exe
+timeout 1
+FOR %%I IN (1 2 3 4 5 6 7 8) DO start /w spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
 ### Breakpoint in SPC700 processing
@@ -285,7 +292,7 @@ Examples:
 ```shell
 # Set a breakpoint at address 0x0F8C, and stop the process there location
 spcplay.exe -bp $0F8C
-# Set two breakpoints at addresses 0x0F8C and 27AA, and stop the process those locations
+# Set two breakpoints at addresses 0x0F8C and 0x27AA, and stop the process those locations
 spcplay.exe -bp -s $0F8C $27AA
 # Set a breakpoint at address 0x0F8C with stop SPC700, timer, and DSP
 spcplay.exe -bp $0F8C hard
