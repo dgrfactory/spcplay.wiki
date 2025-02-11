@@ -11,21 +11,21 @@
 * Click the "PAUSE" button to pause, or the "STOP" button to stop completely.
 * Click the "PLAY" button to resume.
 
-### How to append file to the playlist
+### How to append file to a playlist
 
-* Click the "APPEND" button to append the currently opened file to the playlist.  
+* Click the "APPEND" button to append the currently opened file to a playlist.  
   &nbsp; OR  
   Drag and drop any SPC file into the playlist area (right side of the window).
 
-### How to remove file from the playlist
+### How to remove file from a playlist
 
-* Select a file from the playlist, and click the "REMOVE" button.
-* Click the "CLEAR" button to all clear from the playlist.
+* Select a file from a playlist, and click the "REMOVE" button.
+* Click the "CLEAR" button to all clear from a playlist.
 * In both cases, the actual file is not deleted.
 
-### How to play from the playlist
+### How to play from a playlist
 
-* Select a file from the playlist, and push Enter key or double-click an item.
+* Select a file from a playlist, and push Enter key or double-click an item.
 
 ### How to endless playback
 
@@ -35,41 +35,41 @@
 
 |Key|Operation|
 |---|---------|
-|`⬆️` / `⬇️`|Select file in the playlist|
+|`⬆️` / `⬇️`|Select file in a playlist|
 |`⬅️` / `➡️`|Change the information indicator|
 |`Shift`|Use another functions|
-|`Enter`|Play selected a file in the playlist|
-|`Ctrl+Enter`|Randomly select file from the playlist|
+|`Enter`|Play selected a file in a playlist|
+|`Ctrl+Enter`|Randomly select file from a playlist|
 |`Ctrl+O`|Open any file|
-|`Ctrl+S`|Save the playlist to storage|
+|`Ctrl+S`|Save a playlist to storage|
 |`Ctrl+P`|Play / Pause|
 |`Ctrl+R`|Restart|
 |`Ctrl+T`|Stop|
-|`Ctrl+Z`|Play previous file in the playlist|
+|`Ctrl+Z`|Play previous file in a playlist|
 |`Ctrl+X`|Play opened/selected a file|
 |`Ctrl+C`|Pause|
 |`Ctrl+V`|Stop|
-|`Ctrl+B`|Play next file in the playlist|
-|`Ctrl+⬆️`|Move selected a file to up in the playlist|
-|`Ctrl+⬇️`|Move selected a file to down in the playlist|
+|`Ctrl+B`|Play next file in a playlist|
+|`Ctrl+⬆️`|Move selected a file to up in a playlist|
+|`Ctrl+⬇️`|Move selected a file to down in a playlist|
 |`Ctrl+⬅️`|Speed to down|
 |`Ctrl+➡️`|Speed to up|
 |`Ctrl+,(<)`|Set the loop start position|
 |`Ctrl+.(>)`|Set the loop end position|
 |`Ctrl+/`|Reset the loop position|
-|`Shift+Enter`|Randomly select from the playlist|
-|`Shift+⬆️`|Play previous file in the playlist|
-|`Shift+⬇️`|Play next file in the playlist|
+|`Shift+Enter`|Randomly select from a playlist|
+|`Shift+⬆️`|Play previous file in a playlist|
+|`Shift+⬇️`|Play next file in a playlist|
 |`Shift+⬅️`|Seek to backward|
 |`Shift+➡️`|Seek to forward|
-|`Alt+⬆️`|Move selected a file to up in the playlist|
-|`Alt+⬇️`|Move selected a file to down in the playlist|
+|`Alt+⬆️`|Move selected a file to up in a playlist|
+|`Alt+⬇️`|Move selected a file to down in a playlist|
 |`Alt+⬅️`|Volume to down|
 |`Alt+➡️`|Volume to up|
-|`Insert`|Append a file to the playlist|
-|`Shift+Insert`|Insert a file to the playlist|
-|`Delete`|Delete selected a file in the playlist|
-|`Ctrl+Delete`|Clear all files in the playlist|
+|`Insert`|Append a file to a playlist|
+|`Shift+Insert`|Insert a file to a playlist|
+|`Delete`|Delete selected a file in a playlist|
+|`Ctrl+Delete`|Clear all files in a playlist|
 |`Pause/Break`|Change DEC / HEX (source number only)|
 |`F1` ~ `F8`|Channel mask|
 |`Ctrl+F1` ~ `Ctrl+F8`|Channel solo|
@@ -78,13 +78,13 @@
 |`ESC`|Minimize window|
 |`0` (Numeric keypad)|Stop|
 |`1` (Numeric keypad)|Speed to down|
-|`2` (Numeric keypad)|Play next file in the playlist|
+|`2` (Numeric keypad)|Play next file in a playlist|
 |`3` (Numeric keypad)|Speed to up|
 |`4` (Numeric keypad)|Seek to backward|
 |`5` (Numeric keypad)|Play / Pause|
 |`6` (Numeric keypad)|Seek to forward|
 |`7` (Numeric keypad)|Decrease strength of the stereo separator|
-|`8` (Numeric keypad)|Play previous file in the playlist|
+|`8` (Numeric keypad)|Play previous file in a playlist|
 |`9` (Numeric keypad)|Increase strength of the stereo separator|
 |`/` (Numeric keypad)|Decrease strength of the echo feedback|
 |`*` (Numeric keypad)|Increase strength of the echo feedback|
@@ -198,13 +198,13 @@ Try the following to suit your taste in the "Settings" menu:
 |102|Some APIs are unavailable|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename the folder so that the path is simple alphanumeric characters.|
+|111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
 |112 ~ 119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |121|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
 |122 ~ 129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename the file or folder so that the path is simple alphanumeric characters.|
+|201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
-|251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, rename the file or folder so that the path is simple alphanumeric characters.|
+|251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
 |302|Sound device is not ready|Please check a sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
 |306|Sound device driver is broken|Please restart your computer or reinstall the sound driver.|
@@ -360,4 +360,33 @@ spcplay.exe -port -s 0=$2A 2=$7F
 spcplay.exe -port -s 0=$2A -w 1000 -s 0=$00
 # Write 0x2A to port 0 and undo immediately
 spcplay.exe -port -t 0=$2A
+```
+
+### Basic operation commands
+
+*Since v2.20.7:*  
+This command performs basic external operations on the "SNES SPC700 Player".
+
+Notes:
+* You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
+* Running from the command-line is a simple feature intended for debugging purposes.
+
+Usages:
+```shell
+# Play/Pause
+spcplay.exe -p
+# Restart
+spcplay.exe -r
+# Stop
+spcplay.exe -s
+# Exit
+spcplay.exe -q
+# Set volume to the lowest (5%)
+spcplay.exe -l
+# Play a next file selected in a playlist
+spcplay.exe -next
+# Play a previous file selected in a playlist
+spcplay.exe -prev
+# Play a file randomly in a playlist
+spcplay.exe -rand
 ```
