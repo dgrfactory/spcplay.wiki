@@ -42,8 +42,9 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h), 
 ## Compatible Script700 support
 
 The **Script700** is an assistance script of SPC700 used in Japan.  
-Some songs (ex. "PuyoPuyo" series, "RPG tsukuru 2", "Furai no shiren", etc.) are not played simply by saving an SPC, because SNES main CPU transfers additional data in real time.  
-If used the Script700, these special SPCs can be reproduced by mimicking main CPU instructions.
+Some songs (ex. "PuyoPuyo" series, "RPG tsukuru 2", "Furai no shiren", etc.) are not played simply by saving an SPC.  
+Because SNES main CPU transfers additional data in real time.  
+If used the Script700, these special SPCs can be played correctly by mimicking main CPU instructions.
 
 For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to "700".  
 For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
@@ -66,11 +67,110 @@ See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
 For coding the Script700, provided an extension plugin for VSCode.  
 This extension provides functions such as instruction highlighting.  
+Summary of Script700 syntax is provided below, but please see the extension's help for more details.  
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
 
 To use the Script700 with SNESAPU alone, use the following API:  
 * `s32 SetScript700(void *pSource);`
    * *pSource* specifies the contents of the Script700 file, not file name.
+
+### Script700 syntax
+
+Script700 has 3 zones with different roles, which are divided with the `e` command.
+
+```
+; --- Script command zone
+m   #0  0
+e
+
+; --- Extended command zone
+m   20
+e
+
+; --- Data area
+0007CBA380AD4E52
+79A3C4E7BB524042
+```
+
+**Script command zone:**  
+Each instruction in the script command zone executes the instruction in a different thread than SPC700.
+
+Commands:
+```
+:[LABEL]                      ; Label (use with 'bxx' command)
+w   [TIME]                    ; Wait (1/2048 kHz)
+m   [SRC]   [DEST]            ; DEST = SRC
+c   [CMP1]  [CMP2]            ; [CMP1] = CMP1, [CMP2] = CMP2
+a   [VAL]   [SRC/DEST]        ; DEST = SRC  +  VAL
+s   [VAL]   [SRC/DEST]        ; DEST = SRC  -  VAL
+u   [VAL]   [SRC/DEST]        ; DEST = SRC  *  VAL
+d   [VAL]   [SRC/DEST]        ; DEST = SRC  /  VAL (signed)
+n   [VAL]   +   [SRC/DEST]    ; DEST = SRC  +  VAL
+n   [VAL]   -   [SRC/DEST]    ; DEST = SRC  -  VAL
+n   [VAL]   *   [SRC/DEST]    ; DEST = SRC  *  VAL
+n   [VAL]   /   [SRC/DEST]    ; DEST = SRC  /  VAL (signed)
+n   [VAL]   \   [SRC/DEST]    ; DEST = SRC  /  VAL (unsigned)
+n   [VAL]   %   [SRC/DEST]    ; DEST = SRC MOD VAL (signed)
+n   [VAL]   $   [SRC/DEST]    ; DEST = SRC MOD VAL (unsigned)
+n   [VAL]   &   [SRC/DEST]    ; DEST = SRC AND VAL
+n   [VAL]   |   [SRC/DEST]    ; DEST = SRC OR  VAL
+n   [VAL]   ^   [SRC/DEST]    ; DEST = SRC XOR VAL
+n   [VAL]   <   [SRC/DEST]    ; DEST = SRC <<  VAL
+n   [VAL]   _   [SRC/DEST]    ; DEST = SRC >>  VAL (signed)
+n   [VAL]   >   [SRC/DEST]    ; DEST = SRC >>  VAL (unsigned)
+n   [SRC]   !   [DEST]        ; DEST = NOT SRC
+bra (#)[LABEL],w[WORK]        ; Unconditional jump
+beq (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] == [CMP2]
+bne (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] != [CMP2]
+bge (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] <= [CMP2] (signed)
+ble (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] >= [CMP2] (signed)
+bgt (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] <  [CMP2] (signed)
+blt (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] >  [CMP2] (signed)
+bcc (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] <= [CMP2] (unsigned)
+blo (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] >= [CMP2] (unsigned)
+bhi (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] <  [CMP2] (unsigned)
+bcs (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] >  [CMP2] (unsigned)
+r                             ; Jump to next to last 'bxx'
+r0                            ; Do not record the return destination of 'r' command
+r1                            ; Record the return destination of 'r' command
+f                             ; Flush SPC700 port writes
+f0                            ; Temporarily disable writing to the SPC700 port
+f1                            ; Resume writing to SPC700 port
+wi  [PORT]                    ; Wait until SPC700 reads a port
+wo  [PORT]                    ; Wait until SPC700 writes a port
+bp  [RAM]                     ; Breakpoint in SPC700 processing
+q                             ; Quit script
+nop                           ; Do nothing (not waiting)
+```
+
+Parameters:
+```
+#[NUM]                        ; Literal number
+i[PORT]                       ; SPC700 input port
+o[PORT]                       ; SPC700 output port
+w[WORK]                       ; User work memory
+r[RAM]                        ; Address of Main RAM (8-bit)
+rb[RAM]                       ; Address of Main RAM (8-bit)
+rw[RAM]                       ; Address of Main RAM (16-bit)
+rd[RAM]                       ; Address of Main RAM (32-bit)
+x[XRAM]                       ; Address of memory for swapping between main and IPL
+d[DATA]                       ; Address of data area (8-bit)
+db[DATA]                      ; Address of data area (8-bit)
+dw[DATA]                      ; Address of data area (16-bit)
+dd[DATA]                      ; Address of data area (32-bit)
+l[LABEL]                      ; Address of label
+```
+
+**Extended command zone:**  
+The extended command zone switches the processing for the DSP.
+
+Commands:
+```
+m   [SOUND],!                 ; Mute a specific tone
+c   [SOUND],!   [CHANGE]      ; Replace a specific sound
+d   [SOUND],!   [RATE]        ; Detune a specific tone
+v   [SOUND],!   [VOLUME]      ; Change the main/echo volume of a specific tone
+```
 
 ## APU communication support using parallel (LPT) port
 
