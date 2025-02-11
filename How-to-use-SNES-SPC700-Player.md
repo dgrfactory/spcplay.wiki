@@ -221,7 +221,10 @@ Try the following to suit your taste in the "Settings" menu:
 This command saves the performance (waveform data) of an SPC file to an uncompressed wave (.wav) file.  
 You can save a separate .wav file for each channel.
 
+Notes:
 * You must start the "SNES SPC700 Player" before executing this command.
+* Running from the command-line is a simple feature intended for debugging purposes.
+* If target .wav file already exists, it will be overwritten without displaying a confirmation message.
 * SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
   Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
 * SNESAPU cannot perform playback and output .wav file at the same time because it is a single instance design.
@@ -254,7 +257,9 @@ start /wait spcplay.exe -wav -m 14 sample.spc
 This command temporarily stops the opcode processing of SPC700 at a specific address.  
 You can pause the operation just before execute specific instruction by using a breakpoint, which is useful for debugging SPC.
 
+Notes:
 * You must start the "SNES SPC700 Player" and play an SPC before executing this command.
+* Running from the command-line is a simple feature intended for debugging purposes.
 
 Usages:
 ```shell
@@ -294,7 +299,9 @@ spcplay.exe -bp -u $0F8C
 This command force changes the DSP register value to a different value.  
 You can check how the sound is output by changing the DSP register, which is useful for debugging SPC.
 
+Notes:
 * You must start the "SNES SPC700 Player" and play an SPC before executing this command.
+* Running from the command-line is a simple feature intended for debugging purposes.
 
 Usages:
 ```shell
@@ -322,7 +329,9 @@ spcplay.exe -dsp -u $00
 This command writes a specific value to an SPC700 port.  
 You can calling SPC driver functions, such as playing sound effects while playing music.
 
+Notes:
 * You must start the "SNES SPC700 Player" and play an SPC before executing this command.
+* Running from the command-line is a simple feature intended for debugging purposes.
 
 Usages:
 ```shell
