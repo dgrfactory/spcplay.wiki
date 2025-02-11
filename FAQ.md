@@ -161,6 +161,21 @@ BUFNUM   2 : 4
 
 ## I want to create a wav file for each channel for all channels.
 
+**[UPDATE]** *Since v2.20.7:*  
+
+Try use [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]] for create a .wav file.  
+For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
+
+```batch
+start spcplay.exe
+timeout 1
+FOR %%I IN (1 2 3 4 5 6 7 8) DO start /w spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
+```
+
+---
+
+\* *The method below is **deprecated**, please update SPCPLAY.EXE to v2.20.7 or newer and use the command-line method of SPCPLAY instead.*
+
 Try use SPCCMD.EXE (CUI tool). SPCCMD is included in the [v2.20.0 package](https://github.com/dgrfactory/spcplay/releases/tag/2.20.0.8227).  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
 
