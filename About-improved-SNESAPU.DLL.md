@@ -79,15 +79,15 @@ To use the Script700 with SNESAPU alone, use the following API:
 Script700 has 3 zones with different roles, which are divided with the `e` command.
 
 ```
-; --- Script commands zone
+; --- Script commands zone ---
 m   #0  0
 e
 
-; --- Extended commands zone
+; --- Extended commands zone ---
 m   20
 e
 
-; --- Data area
+; --- Data area ---
 0007CBA380AD4E52
 79A3C4E7BB524042
 ```
@@ -130,7 +130,7 @@ bcc (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] <= [CMP2] (unsigned)
 blo (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] >= [CMP2] (unsigned)
 bhi (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] <  [CMP2] (unsigned)
 bcs (#)[LABEL],w[WORK]        ; Jump to label if [CMP1] >  [CMP2] (unsigned)
-r                             ; Jump to next to last 'bxx'
+r                             ; Jump to next to last called 'bxx'
 r0                            ; Do not record the return destination of 'r' command
 r1                            ; Record the return destination of 'r' command
 f                             ; Flush SPC700 port writes
@@ -140,20 +140,20 @@ wi  [PORT]                    ; Wait until SPC700 reads a port
 wo  [PORT]                    ; Wait until SPC700 writes a port
 bp  [RAM]                     ; Breakpoint in SPC700 processing
 q                             ; Quit script
-nop                           ; Do nothing (not waiting)
+nop                           ; Do nothing (not even waiting)
 ```
 
-Parameters:
+Parameters (`[TIME],[SRC],[DEST],[CMP1],[CMP2],[VAL]`):
 ```
-#[NUM]                        ; Literal number
+#[NUM]                        ; Literal number (32-bit)
 i[PORT]                       ; SPC700 input port
 o[PORT]                       ; SPC700 output port
-w[WORK]                       ; User work memory
+w[WORK]                       ; User work memory (32-bit)
 r[RAM]                        ; Address of Main RAM (8-bit)
 rb[RAM]                       ; Address of Main RAM (8-bit)
 rw[RAM]                       ; Address of Main RAM (16-bit)
 rd[RAM]                       ; Address of Main RAM (32-bit)
-x[XRAM]                       ; Address of memory for swapping between main and IPL
+x[XRAM]                       ; Address of memory for swapping between main and IPL (8-bit)
 d[DATA]                       ; Address of data area (8-bit)
 db[DATA]                      ; Address of data area (8-bit)
 dw[DATA]                      ; Address of data area (16-bit)
@@ -168,9 +168,21 @@ Each command in the "extended commands zone" switches the processing for the DSP
 Commands:
 ```
 m   [SOUND],!                 ; Mute a specific tone
-c   [SOUND],!   [CHANGE]      ; Replace a specific sound
+c   [SOUND],!   [CHANGE]      ; Replace a specific sound (SOUND <- CHANGE)
 d   [SOUND],!   [RATE]        ; Detune a specific tone
-v   [SOUND],!   [VOLUME]      ; Change the main/echo volume of a specific tone
+v   [SOUND],!   [VOLUME]      ; Change volume of a specific tone (x1 = 65536)
+```
+
+Parameters (`[SOUND],[CHANGE]`):
+```
+0~255                         ; Tone number
+vl                            ; Main left volume  (v command only)
+vr                            ; Main right volume (v command only)
+el                            ; Echo left volume  (v command only)
+er                            ; Echo right volume (v command only)
+l                             ; vl + el           (v command only)
+r                             ; vr + er           (v command only)
+lr                            ; l  + r            (v command only)
 ```
 
 ## APU communication support using parallel (LPT) port
