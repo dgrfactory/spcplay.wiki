@@ -79,11 +79,11 @@ To use the Script700 with SNESAPU alone, use the following API:
 Script700 has 3 zones with different roles, which are divided with the `e` command.
 
 ```
-; --- Script command zone
+; --- Script commands zone
 m   #0  0
 e
 
-; --- Extended command zone
+; --- Extended commands zone
 m   20
 e
 
@@ -92,8 +92,8 @@ e
 79A3C4E7BB524042
 ```
 
-**Script command zone:**  
-Each instruction in the script command zone executes the instruction in a different thread than SPC700.
+**Script commands zone:**  
+Each command in the "script commands zone" executes the instruction in a different thread than SPC700.
 
 Commands:
 ```
@@ -159,10 +159,11 @@ db[DATA]                      ; Address of data area (8-bit)
 dw[DATA]                      ; Address of data area (16-bit)
 dd[DATA]                      ; Address of data area (32-bit)
 l[LABEL]                      ; Address of label
+#?, i?, o?, w?, r?, ...       ; Process '?' part with value of [CMP1] or [CMP2]
 ```
 
-**Extended command zone:**  
-The extended command zone switches the processing for the DSP.
+**Extended commands zone:**  
+Each command in the "extended commands zone" switches the processing for the DSP.
 
 Commands:
 ```
