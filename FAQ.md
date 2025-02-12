@@ -142,7 +142,7 @@ Since the initial state is display in Japanese, please operate as follows:
 
 \* *Display in English is supported from version 220806 or later.*
 
-## The player takes a little time to change the speed, seek, etc. while playing.
+## This player takes a little time to change the speed, seek, etc. while playing.
 
 By default, the sound buffer is set to about 500ms.  
 Therefore, it takes 500ms from the time some change is made to the time it is actually applied.
@@ -159,11 +159,19 @@ BUFNUM   2 : 4
 \* *If the number is too small, sound will be cut off. If you are concerned about sound skipping, increase this value gradually.*  
 \* *Do not set this 3 or below. The system may become unstable.*
 
+Modern computers are so powerful that prioritizing latency is not a problem in most cases.  
+The following settings render at about 60Hz and provides balanced latency:
+
+```
+BUFNUM   2 : 8
+BUFTIME  2 : 17
+```
+
 ## I want to create 8 .wav files easily, one for each channel.
 
 **[UPDATE]** *Since v2.20.7:*  
 
-To create multiple .wav files at once, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
+To create multiple .wav files at once operation, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
 
 ```batch
@@ -174,7 +182,7 @@ FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%
 
 ---
 
-\* *The method below is **deprecated**, please update SPCPLAY.EXE to v2.20.7 or newer and use the command-line method of SPCPLAY instead.*
+\*\* *The method below is **deprecated**, please update SPCPLAY.EXE to v2.20.7 or newer and use the command-line method of SPCPLAY instead.* \*\*
 
 Try use SPCCMD.EXE (CUI tool). SPCCMD is included in the [v2.20.0 package](https://github.com/dgrfactory/spcplay/releases/tag/2.20.0.8227).  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
