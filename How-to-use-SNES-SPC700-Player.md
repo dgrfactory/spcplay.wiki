@@ -178,13 +178,13 @@ Try the following to suit your taste in the "Settings" menu:
 
 ✅ON:
 * Echo processing is closer to the actual device.
-* The FIR filter is processed in 16-bit, and enabled overdrive effect.
+* The FIR filter is emulated in 16-bit equivalent range, and enabled overdrive effect.
 * Writes the result of echo processing to the 64KB RAM.
 * Audio data is created at 32kHz and then upsampled.
 * If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ✅ON.
 
 🟥OFF:
-* The FIR filter is processed in 17-bit for higher sound quality.
+* The FIR filter is emulated in 17-bit equivalent range, and prevents sound distortion.
 * Prevents the sound from cracking when volume becomes too loud during the echo processing.
 * Overdrive effect with FIR does not work.
 * Upsampled immediately after BRR restoration.
