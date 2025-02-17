@@ -223,8 +223,8 @@ You can save a separate .wav file for each channel.
 
 Notes:
 * You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
-* Running from the command-line is a simple feature intended for debugging purposes.
-* If target .wav file already exists, it will be overwritten without displaying a confirmation message.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+* If target .wav file already exists, nothing is done. Use `-f` option to overwrite force.
 * SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
   Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
 * SNESAPU cannot perform playback and output .wav file at the same time because it is a single instance design.
@@ -232,7 +232,7 @@ Notes:
 Usage:
 ```shell
 # Create a wav file
-spcplay.exe -wav [-o <.wav file path>] [[-s <channels: 1~8>]/[-m <channels: 1~8>]] <.spc file path>
+spcplay.exe -wav [-o <.wav file path>] [[-s <channels: 1~8>]/[-m <channels: 1~8>]] [-f] <.spc file path>
 ```
 
 Examples:
@@ -266,7 +266,7 @@ You can pause the operation just before execute specific instruction by using a 
 
 Notes:
 * You must start the "SNES SPC700 Player" and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
 ```shell
@@ -308,7 +308,7 @@ You can check how the sound is output by changing the DSP register, which is use
 
 Notes:
 * You must start the "SNES SPC700 Player" and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
 ```shell
@@ -338,7 +338,7 @@ You can calling SPC driver functions, such as playing sound effects while playin
 
 Notes:
 * You must start the "SNES SPC700 Player" and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
 ```shell
@@ -370,7 +370,7 @@ You can calling a function in one step by creating a shortcut or registering in 
 
 Notes:
 * You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
-* Running from the command-line is a simple feature intended for debugging purposes.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
 ```shell
