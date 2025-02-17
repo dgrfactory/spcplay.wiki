@@ -209,4 +209,4 @@ THEME    0 : 1
 ![SNES SPC700 Player - Dark Theme](https://dgrfactory.jp/img/spcplay-004.png)
 
 \* *Dark theme can be enabled on Windows 10/11 (22H2 or later). Other operating systems or versions may work, but are not confirmed to work.*  
-\* *Uses some non-public APIs in Windows to achieve the dark theme. If SNES SPC700 Player can not start after changing, please restore the settings.*
+\* *Uses some non-public APIs in Windows to achieve the dark theme. If SNES SPC700 Player cannot start after changing, please restore the settings.*
