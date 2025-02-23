@@ -83,6 +83,11 @@ However, the values ​​written to the APU RAM are not used for echo, so the s
 
 ## Numeric fonts changed after updating to v2.19.2 or later, I want to change it back.
 
+**[UPDATE]** *Since v2.21.0:*  
+You can now select numeric font from the "Settings" - "Information Viewer" - "Numeric Font" menu.
+
+---
+
 Try editing SPCPLAY.INI to revert to the previous font.
 ```
 BMPFONT  0 : 0
@@ -92,9 +97,8 @@ BMPFONT  0 : 1
 
 |Value|Font type|
 |---|---|
-|`0`|Latest font (same as `2`)|
+|`0`|Font like analog (presents by OffGao6502)<br>![analog font](https://dgrfactory.jp/img/spcplay-bmpfont-002.png)|
 |`1`|Font like 7-segment display<br>![7-segment font](https://dgrfactory.jp/img/spcplay-bmpfont-001.png)|
-|`2`|Font like analog (presents by OffGao6502)<br>![analog font](https://dgrfactory.jp/img/spcplay-bmpfont-002.png)|
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
@@ -169,7 +173,7 @@ BUFTIME  2 : 17
 
 ## I want to create 8 .wav files easily, one for each channel.
 
-**[UPDATE]** *Since v2.20.7:*  
+**[UPDATE]** *Since v2.21.0:*  
 
 To create multiple .wav files at once operation, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
@@ -182,7 +186,7 @@ FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%
 
 ---
 
-\*\* *The method below is **deprecated**, please update SPCPLAY.EXE to v2.20.7 or newer and use the command-line method of SPCPLAY instead.* \*\*
+\*\* *The method below is **deprecated**, please update SPCPLAY.EXE to v2.21.0 or newer and use the command-line method of SPCPLAY instead.* \*\*
 
 Try use SPCCMD.EXE (CUI tool). SPCCMD is included in the [v2.20.0 package](https://github.com/dgrfactory/spcplay/releases/tag/2.20.0.8227).  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
