@@ -217,7 +217,7 @@ Try the following to suit your taste in the "Settings" menu:
 
 ### Create a .wav file
 
-*Since v2.20.7:*  
+*Since v2.21.0:*  
 This command saves the performance (waveform data) of an SPC file to an uncompressed wave (.wav) file.  
 You can save a separate .wav file for each channel.
 
@@ -232,7 +232,7 @@ Notes:
 Usage:
 ```shell
 # Create a wav file
-spcplay.exe -wav [-o <.wav file path>] [[-s <channels: 1~8>]/[-m <channels: 1~8>]] [-f] <.spc file path>
+spcplay.exe -wav [-o <.wav file path>] [[-s <channels: 1~8>]/[-m <channels: 1~8>]] [-v <volume %>] [-f] <.spc file path>
 ```
 
 Examples:
@@ -249,6 +249,8 @@ start /wait spcplay.exe -wav -s 14 sample.spc
 start /wait spcplay.exe -wav -m 1 sample.spc
 # Create sample.wav from sample.spc without only channel 1 and 4
 start /wait spcplay.exe -wav -m 14 sample.spc
+# Create sample.wav from sample.spc with volume 150%
+start /wait spcplay.exe -wav -v 150 sample.spc
 ```
 
 Advanced usage: Batch to create 8 .wav files, one for each channel
@@ -260,7 +262,7 @@ FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%
 
 ### Breakpoint in SPC700 processing
 
-*Since v2.20.7:*  
+*Since v2.21.0:*  
 This command temporarily stops the opcode processing of SPC700 at a specific address.  
 You can pause the operation just before execute specific instruction by using a breakpoint, which is useful for debugging SPC.
 
@@ -302,7 +304,7 @@ spcplay.exe -bp -u $0F8C
 
 ### Cheat DSP registers
 
-*Since v2.20.7:*  
+*Since v2.21.0:*  
 This command force changes the DSP register value to a different value.  
 You can check how the sound is output by changing the DSP register, which is useful for debugging SPC.
 
@@ -332,7 +334,7 @@ spcplay.exe -dsp -u $00
 
 ### Write to SPC700 ports
 
-*Since v2.20.7:*  
+*Since v2.21.0:*  
 This command writes a specific value to an SPC700 port.  
 You can calling SPC driver functions, such as playing sound effects while playing music.
 
@@ -364,7 +366,7 @@ spcplay.exe -port -t 0=$2A
 
 ### Basic operation commands
 
-*Since v2.20.7:*  
+*Since v2.21.0:*  
 This command performs basic external operations on the "SNES SPC700 Player".  
 You can calling a function in one step by creating a shortcut or registering in a launcher.
 
