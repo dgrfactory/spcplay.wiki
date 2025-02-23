@@ -232,7 +232,8 @@ Notes:
 Usage:
 ```shell
 # Create a wav file
-spcplay.exe -wav [-o <.wav file path>] [[-s <channels: 1~8>]/[-m <channels: 1~8>]] [-v <volume %>] [-f] <.spc file path>
+spcplay.exe -wav [[-s <channels: 1~8>]/[-m <channels: 1~8>]] [-v <volume %>]
+                 [-o <.wav file path>] [-f] <.spc file path>
 ```
 
 Examples:
