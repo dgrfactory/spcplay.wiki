@@ -223,7 +223,6 @@ You can save a separate .wav file for each channel.
 
 Notes:
 * You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 * If target .wav file already exists, nothing is done. Use `-f` option to overwrite force.
 * SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
   Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
