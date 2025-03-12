@@ -14,7 +14,7 @@ Classic Theme on Windows 10
 ## Features
 
 * High quality sound: 32-bits floating-point mixing, max 96kHz, and crackle-noise canceller.
-* Linear, 4point-Cubic, 4point-Gaussian, and 8point-Sinc interporation.
+* 2-points Linear, 4-points Cubic, 4-points Gaussian, and 8-points Sinc interporation.
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
 * Mute, and force noise each channel.
 * Same low-pass filter as in actual device.
