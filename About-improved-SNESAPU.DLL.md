@@ -5,7 +5,7 @@ Some emulators can perfectly reproduce the actual device, but the SNESAPU is not
 Instead, it provides high-quality sound output and a number of features that will especially please those who enjoy the SPC as a soundtrack.
 
 Inherits parts:
-* 32-bit floating point DSP processing.
+* 32-bits floating point processing in DSP.
   * SNESAPU's DSP delivers sound quality that exceeds that of the actual device.
 * Prevents noise caused by continuous volume changes.
   * "Spirit of the Night" of "Secret of Mana" songs will come out beautiful especially.
@@ -13,7 +13,7 @@ Inherits parts:
   * Change speed/pitch, channel mute, disable echo/surround/FIR/pitch modulation, etc.
 
 Customized/updated parts:
-* 8-point sinc interporation.
+* 8-points Sinc interporation.
   * Backported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
 * Low-pass filter with the same cut-off frequency, and noise generator as in the actual device.
   * It improves compatibility with the actual machine, and creates an analog feel output.
@@ -145,19 +145,19 @@ nop                           ; Do nothing (not even waiting)
 
 Parameters (`[TIME],[SRC],[DEST],[CMP1],[CMP2],[VAL]`):
 ```
-#[NUM]                        ; Literal number (32-bit)
+#[NUM]                        ; Literal number (32-bits)
 i[PORT]                       ; SPC700 input port
 o[PORT]                       ; SPC700 output port
-w[WORK]                       ; User work memory (32-bit)
-r[RAM]                        ; Address of Main RAM (8-bit)
-rb[RAM]                       ; Address of Main RAM (8-bit)
-rw[RAM]                       ; Address of Main RAM (16-bit)
-rd[RAM]                       ; Address of Main RAM (32-bit)
-x[XRAM]                       ; Address of memory for swapping between main and IPL (8-bit)
-d[DATA]                       ; Address of data area (8-bit)
-db[DATA]                      ; Address of data area (8-bit)
-dw[DATA]                      ; Address of data area (16-bit)
-dd[DATA]                      ; Address of data area (32-bit)
+w[WORK]                       ; User work memory (32-bits)
+r[RAM]                        ; Address of Main RAM (8-bits)
+rb[RAM]                       ; Address of Main RAM (8-bits)
+rw[RAM]                       ; Address of Main RAM (16-bits)
+rd[RAM]                       ; Address of Main RAM (32-bits)
+x[XRAM]                       ; Address of memory for swapping between main and IPL (8-bits)
+d[DATA]                       ; Address of data area (8-bits)
+db[DATA]                      ; Address of data area (8-bits)
+dw[DATA]                      ; Address of data area (16-bits)
+dd[DATA]                      ; Address of data area (32-bits)
 l[LABEL]                      ; Address of label
 #?, i?, o?, w?, r?, ...       ; Process '?' part with value of [CMP1] or [CMP2]
 ```
