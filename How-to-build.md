@@ -49,6 +49,8 @@ dcc32.exe spcplay.dpr
 
 ## SNESAPU.DLL
 
+### Using Microsoft Visual C++
+
 Required software for build:
   * Microsoft Visual C++ 6.0 Service Pack 6
   * [Netwide Assembler](https://www.nasm.us/) 2.10.09
@@ -86,5 +88,5 @@ If "SNESAPU.map" file output to the "Release" folder after built, this will give
 If the address of "_mix" ends with `00`, it will be successful.
 ```
  0002:00123300       _mix                       10130300     DSP.obj
-            ⬆️                                        ⬆️
+            ⬆️                                       ⬆️
 ```
