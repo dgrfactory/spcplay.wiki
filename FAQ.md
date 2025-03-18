@@ -116,20 +116,20 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
+Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
+For minor software developer, false positives from virus scans are giving a headache.
+
+**[UPDATE]** *Since v2.21.0:*  
+False positives are now almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
+Fortunately, SecureAge has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.
+
 **[UPDATE]** *Since v2.20.1:*  
 The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
-As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.  
-However, there is good news. Free Pascal is free and easily available, and you can [build](https://github.com/dgrfactory/spcplay/wiki/How-to-build) SPCPLAY.EXE yourself from code.
+As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.
 
----
+### Are there any other reliable alternatives?
 
-Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
-Anti-virus softwares from some security vendors may detect it as malware just because it was built with Delphi.
-
-When malware is detected by major vendors, I report it to vendors routinely.  
-I have submitted file to Microsoft and Avast, and received "not detected" responses from both.
-
-If you are worried about, I recommend using other players what can use my improved SNESAPU.DLL.
+If you are worried about using SPCPLAY, I recommend using other players what can use my improved SNESAPU.DLL.
 
 * Kuroneko SPC - https://kurohane.net/seisanbutu.html
 * KbMedia Player - https://kobarin.sakura.ne.jp/
@@ -138,7 +138,7 @@ If you are worried about, I recommend using other players what can use my improv
 
 My recommendation is "Kuroneko SPC".  
 It supports all SNESAPU proprietary extension options, and has been adapted to English recently (without of a few).  
-Since the initial state is display in Japanese, please operate as follows:
+Since the initial state is display in Japanese, please operate as follows to display in English:
 
 1. Download ["Kuroneko SPC"](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
 2. Download [Lang.ini from here](https://dgrfactory.jp/spcplay/Lang.ini) (Right click -> Save link as...), and save to same folder as "KuronekoSPC.exe".
@@ -214,3 +214,14 @@ THEME    0 : 1
 
 \* *Dark theme can be enabled on Windows 10/11 (22H2 or later). Other operating systems or versions may work, but are not confirmed to work.*  
 \* *Uses some non-public APIs in Windows to achieve the dark theme. If SNES SPC700 Player cannot start after changing, please restore the settings.*
+
+## What is the left number of the colon in each item in SPCPLAY.INI?
+
+```
+        ⬇️
+THEME    0 : 0
+```
+
+This number is the version for each item.  
+If the fix makes the item's numeric value incompatible, this number will be incremented.  
+If the version changes, the right value of the colon reverts to the default value.
