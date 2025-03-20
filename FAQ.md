@@ -1,6 +1,6 @@
 ## Sound stops suddenly while playing music, but indicator appears to be working.
 
-The **SNES SPC700 Player** will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
+SPCPLAY will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
 *v2.19.5 or later:*
@@ -55,31 +55,30 @@ LANGUAGE 1 : 2
 1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable FIR Filter".
 1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable Echo".
 
-If this problem does not occur on the actual device, or if the song is from a game that has already been released, it may be a bug in this software.  
+If this problem does not occur on the actual device, or if the song is from a game that made by a game manufacturer, it may be a bug in SPCPLAY.  
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
 ## My homebrew SPC is not playing properly.
 
+1. Try set the output to the same as the actual device.
+   * See ["How to output as close as possible to the actual device"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-output-as-close-as-possible-to-the-actual-device) section.
 1. Try set to 🟥OFF in the "Settings" - "Expansion Flags" - "SNES Echo/FIR Method".
    * If solves problem, the same problem may occur when playing a song on the actual device.  
      Probably not enough memory capacity of the SPC700, not your PC.
    * Try reducing echo delay, changing echo address, or changing position of BRR data.
-1. Try all set to 🟥OFF in the "Settings" - "Expansion Flags".
 
-If this problem does not occur on the actual device, or if the song is from a game that has already been released, it may be a bug in this software.  
+If this problem does not occur on the actual device, or if the song is from a game that made by a game manufacturer, it may be a bug in SPCPLAY.  
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
-
-If you want to test under conditions as close as possible to the actual device, please see ["How to output as close as possible to the actual device"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-output-as-close-as-possible-to-the-actual-device) section.
 
 ### Why can other players play fine?
 
-DSP of SNES is designed for 16-bit and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
+DSP of SNES is designed for 16-bits and 32kHz, and DSP data in processing is then stored in 64KB RAM.  
 However, some emulators support larger bits and sampling rates for high-quality sound reproduction.  
 To achieve this, sound buffer is allocated separately from 64KB APU RAM, where DSP data is stored.
 
 SNESAPU similarly allocates memory for echo separate from the APU RAM.  
 SNESAPU mimics behavior of DSP overwriting to APU RAM just like the actual device when "SNES Echo/FIR Method" option is turned ✅ON.  
-However, the values ​​written to the APU RAM are not used for echo, so the sound quality does not deteriorate.
+However, the values ​​written to the APU RAM are not used for echo.
 
 ## Numeric fonts changed after updating to v2.19.2 or later, I want to change it back.
 
@@ -117,7 +116,7 @@ WAVBLANK 0 : -1
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
 Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
-For minor software developer, false positives from virus scans are giving a headache.
+For minor software developer, false positives are giving a headache.
 
 **[UPDATE]** *Since v2.21.0:*  
 False positives are now almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
@@ -137,7 +136,7 @@ If you are worried about using SPCPLAY, I recommend using other players what can
 * hoot - http://dmpsoft.s17.xrea.com/
 
 My recommendation is "Kuroneko SPC".  
-It supports all SNESAPU proprietary extension options, and has been adapted to English recently (without of a few).  
+It supports all SNESAPU proprietary extension options, and has been adapted to English recently.  
 Since the initial state is display in Japanese, please operate as follows to display in English:
 
 1. Download ["Kuroneko SPC"](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
@@ -149,7 +148,7 @@ Since the initial state is display in Japanese, please operate as follows to dis
 ## This player takes a little time to change the speed, seek, etc. while playing.
 
 By default, the sound buffer is set to about 500ms.  
-Therefore, it takes 500ms from the time some change is made to the time it is actually applied.
+Therefore, SPCPLAY will take 500ms for any configuration changes to actually be applied.
 
 This behavior is effective in preventing sound loss when the PC is overloaded, but may be inconvenient for some purposes.  
 If you want faster response, change the sound buffer to a smaller size by editing SPCPLAY.INI.
@@ -213,13 +212,13 @@ THEME    0 : 1
 ![SNES SPC700 Player - Dark Theme](https://dgrfactory.jp/img/spcplay-004.png)
 
 \* *Dark theme can be enabled on Windows 10/11 (22H2 or later). Other operating systems or versions may work, but are not confirmed to work.*  
-\* *Uses some non-public APIs in Windows to achieve the dark theme. If SNES SPC700 Player cannot start after changing, please restore the settings.*
+\* *Uses some non-public APIs in Windows to achieve the dark theme. If SPCPLAY cannot start after changing, please revert THEME value.*
 
 ## What is the left number of the colon in each item in SPCPLAY.INI?
 
 ```
-        ⬇️
 THEME    0 : 0
+        ⬆️
 ```
 
 This number is the version for each item.  
