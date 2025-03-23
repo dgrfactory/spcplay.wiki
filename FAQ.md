@@ -106,7 +106,7 @@ When some channels are muted, leading blank time is not adjusted regardless of t
 
 ---
 
-Leading blank time adjustment can be disabled by editing SPCPLAY.INI.
+You can disable blank time adjustment by editing SPCPLAY.INI.
 ```
 WAVBLANK 0 : 500
     ⬇️
@@ -119,16 +119,13 @@ Malware may be detected in some vendors by VirusTotal, but this is likely a fals
 For minor software developer, false positives are giving a headache.
 
 **[UPDATE]** *Since v2.21.0:*  
-False positives are now almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
+The compiler for building SPCPLAY.EXE has been changed since v2.20.1 from Borland Delphi to [Free Pascal](https://www.freepascal.org/) to prevent false positives from VirusTotal.  
+Now, false positives are almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
 Fortunately, SecureAge has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.
-
-**[UPDATE]** *Since v2.20.1:*  
-The compiler for building SPCPLAY.EXE has been changed from Boland Delphi to [Free Pascal](https://www.freepascal.org/).  
-As a result, expect to reduce the number of false positives by VirusTotal, but the number of detections will not be completely zero.
 
 ### Are there any other reliable alternatives?
 
-If you are worried about using SPCPLAY, I recommend using other players what can use my improved SNESAPU.DLL.
+If you are worried about using SPCPLAY, I recommend using other players what can use my improved SNESAPU.
 
 * Kuroneko SPC - https://kurohane.net/seisanbutu.html
 * KbMedia Player - https://kobarin.sakura.ne.jp/
@@ -139,7 +136,7 @@ My recommendation is "Kuroneko SPC".
 It supports all SNESAPU proprietary extension options, and has been adapted to English recently.  
 Since the initial state is display in Japanese, please operate as follows to display in English:
 
-1. Download ["Kuroneko SPC"](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
+1. Download [Kuroneko SPC](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
 2. Download [Lang.ini from here](https://dgrfactory.jp/spcplay/Lang.ini) (Right click -> Save link as...), and save to same folder as "KuronekoSPC.exe".
 3. Run KuronekoSPC.exe, and make sure the display is in English.
 
