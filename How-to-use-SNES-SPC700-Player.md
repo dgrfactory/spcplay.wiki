@@ -70,11 +70,11 @@
 |`Shift+Insert`|Insert a file to a playlist|
 |`Delete`|Delete selected a file in a playlist|
 |`Ctrl+Delete`|Clear all files in a playlist|
-|`Pause/Break`|Change DEC / HEX (source number only)|
 |`F1` ~ `F8`|Channel mask|
 |`Ctrl+F1` ~ `Ctrl+F8`|Channel solo|
 |`F9`|Toggle channel mask for all channels|
 |`Ctrl+F9`|Reset channel mask for all channels|
+|`F12` / `Pause/Break`|Change DEC / HEX, and show additional value|
 |`ESC`|Minimize window|
 |`0` (Numeric keypad)|Stop|
 |`1` (Numeric keypad)|Speed to down|
