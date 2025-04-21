@@ -197,11 +197,11 @@ Try the following to suit your taste in the "Settings" menu:
 |101|SNESAPU.DLL is broken or not DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |102|Some APIs are unavailable|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
-|104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|111|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
-|112 ~ 119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.|
-|122 ~ 129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built it yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay).|
+|111 ~ 114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|121 ~ 124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
 |251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
