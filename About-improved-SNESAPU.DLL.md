@@ -4,16 +4,13 @@ The SNESAPU published here is based on v2.0 by [Alpha-II Productions](https://ww
 Some emulators can perfectly reproduce the actual device, but the SNESAPU is not perfect because slightly old design.  
 Instead, it provides high-quality sound output and a number of features that will especially please those who enjoy the SPC as a soundtrack.
 
-Inherits parts:
 * 32-bits floating point processing in DSP.
   * SNESAPU's DSP delivers sound quality that exceeds that of the actual device.
 * Prevents noise caused by continuous volume changes.
   * "Spirit of the Night" of "Secret of Mana" songs will come out beautiful especially.
 * Extensive DSP customization options.
   * Change speed/pitch, channel mute, disable echo/surround/FIR/pitch modulation, etc.
-
-Customized/updated parts:
-* 8-points Sinc interporation.
+* 8-points Sinc interpolation.
   * Backported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
 * Low-pass filter with the same cut-off frequency, and noise generator as in the actual device.
   * It improves compatibility with the actual machine, and creates an analog feel output.
@@ -76,14 +73,14 @@ To use the Script700 with SNESAPU alone, use the following API:
 
 ### Script700 syntax
 
-Script700 has 3 zones with different roles, which are divided with the `e` command.
+Script700 has 3 areas with different roles, which are divided with the `e` command.
 
 ```
-; --- Script commands zone ---
+; --- Script commands area ---
 m   #0  0
 e
 
-; --- Extended commands zone ---
+; --- Extended commands area ---
 m   20
 e
 
@@ -92,8 +89,8 @@ e
 79A3C4E7BB524042
 ```
 
-**Script commands zone:**  
-Each command in the "script commands zone" executes the instruction in a different thread than SPC700.
+**Script commands area:**  
+Each command in the "script commands area" executes the instruction in a different thread than SPC700.
 
 Commands:
 ```
@@ -162,8 +159,8 @@ l[LABEL]                      ; Address of label
 #?, i?, o?, w?, r?, ...       ; Process '?' part with value of [CMP1] or [CMP2]
 ```
 
-**Extended commands zone:**  
-Each command in the "extended commands zone" switches the processing for the DSP.
+**Extended commands area:**  
+Each command in the "extended commands area" switches the processing for the DSP.
 
 Commands:
 ```
