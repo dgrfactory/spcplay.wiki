@@ -3,19 +3,10 @@
 SPCPLAY will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
-*v2.19.5 or later:*
 ```
 EARSAFE  0 : 1
     ⬇️
 EARSAFE  0 : 0
-```
-
-*v2.19.4 or earlier:*
-```
-OPTION   0 : 4353
-    ⬇️
-OPTION   0 : 2147488001
-(Add 2147483648 to original value)
 ```
 
 ## Window is too small on high-resolution display, I want to larger more.
@@ -101,12 +92,8 @@ BMPFONT  0 : 1
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
-**[UPDATE]** *Since v2.19.4:*  
-When some channels are muted, leading blank time is not adjusted regardless of the setting.
-
----
-
-You can disable blank time adjustment by editing SPCPLAY.INI.
+When some channels are muted, leading blank time is not adjusted regardless of the setting.  
+You can disable blank time adjustment all time by editing SPCPLAY.INI.
 ```
 WAVBLANK 0 : 500
     ⬇️
@@ -170,7 +157,6 @@ BUFTIME  2 : 17
 ## I want to create 8 .wav files easily, one for each channel.
 
 **[UPDATE]** *Since v2.21.0:*  
-
 To create multiple .wav files at once operation, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
 For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
 
@@ -180,21 +166,7 @@ timeout 1
 FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
----
-
-\*\* *The method below is **deprecated**, please update SPCPLAY.EXE to v2.21.0 or newer and use the command-line method of SPCPLAY instead.* \*\*
-
-Try use SPCCMD.EXE (CUI tool). SPCCMD is included in the [v2.20.0 package](https://github.com/dgrfactory/spcplay/releases/tag/2.20.0.8227).  
-For example, by creating a `.bat` file with the following content and running it, you can create `output-1 ~ 8.wav` from `input.spc` file.
-
-```batch
-FOR /f "DELIMS=" %%A IN ('spccmd -gm --ch') DO SET MUTE=%%A
-FOR %%I IN (1 2 3 4 5 6 7 8) DO (
-  spccmd -sm %%I --rev --quiet
-  spccmd -cw input.spc output-%%I.wav
-)
-spccmd -sm %MUTE% --quiet
-```
+\*\* *The method using SPCCMD.EXE is **deprecated**, please update SPCPLAY.EXE to v2.21.0 or newer and use the command-line method of SPCPLAY instead.* \*\*
 
 ## I want to display in dark theme.
 
