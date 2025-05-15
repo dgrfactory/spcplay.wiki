@@ -75,7 +75,7 @@
 |`F9`|Toggle channel mask for all channels|
 |`Ctrl+F9`|Reset channel mask for all channels|
 |`F12` / `Pause/Break`|Change DEC / HEX, and show additional value|
-|`ESC`|Minimize window|
+|`Esc`|Minimize window|
 |`0` (Numeric keypad)|Stop|
 |`1` (Numeric keypad)|Speed to down|
 |`2` (Numeric keypad)|Play next file in a playlist|
@@ -95,7 +95,7 @@
 
 |Button|Operation|
 |------|---------|
-|`Right` button|Use another functions (same as `SHIFT` key)|
+|`Right` button|Use another functions (same as `Shift` key)|
 |`4th` / `5th` button|Change the information indicator|
 
 ## Graphic indicator
@@ -253,11 +253,11 @@ start /wait spcplay.exe -wav -m 14 sample.spc
 start /wait spcplay.exe -wav -v 150 sample.spc
 ```
 
-Advanced usage: Batch to create 8 .wav files, one for each channel
+Advanced usage: Batch (.bat file) to create 8 .wav files, one for each channel
 ```batch
 start spcplay.exe
 timeout 1
-FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
+FOR %%I IN (1 2 3 4 5 6 7 8) DO spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
 ### Breakpoint in SPC700 processing
