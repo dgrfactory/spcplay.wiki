@@ -172,7 +172,7 @@ v   [SOUND],!   [VOLUME]      ; Change volume of a specific tone (x1 = 65536)
 
 Parameters (`[SOUND],[CHANGE]`):
 ```
-0~255                         ; Tone number
+0-255                         ; Tone number
 vl                            ; Main left volume  (v command only)
 vr                            ; Main right volume (v command only)
 el                            ; Echo left volume  (v command only)
@@ -204,9 +204,9 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 |-1|Not installed GiveIO or InpOut32.|
 |-2|Not supported EPP/ECP mode.|
 |-3|No space available for boot loader.|
-|1 ~ 9|Failed reset SHVC-SOUND.|
-|10 ~ 19, -10 ~ -19|Failed transfer memory loader.|
-|20 ~ 29, -20 ~ -29|Failed transfer SPC buffer.|
+|1-9|Failed reset SHVC-SOUND.|
+|10-19, -10 to -19|Failed transfer memory loader.|
+|20-29, -20 to -29|Failed transfer SPC buffer.|
 
 ## SPC module support on G.I.M.I.C
 
