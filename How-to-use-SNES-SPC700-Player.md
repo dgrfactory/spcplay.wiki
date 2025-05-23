@@ -70,8 +70,8 @@
 |`Shift+Insert`|Insert a file to a playlist|
 |`Delete`|Delete selected a file in a playlist|
 |`Ctrl+Delete`|Clear all files in a playlist|
-|`F1` ~ `F8`|Channel mask|
-|`Ctrl+F1` ~ `Ctrl+F8`|Channel solo|
+|`F1`-`F8`|Channel mask|
+|`Ctrl+F1`-`Ctrl+F8`|Channel solo|
 |`F9`|Toggle channel mask for all channels|
 |`Ctrl+F9`|Reset channel mask for all channels|
 |`F12` / `Pause/Break`|Change DEC / HEX, and show additional value|
@@ -198,9 +198,9 @@ Try the following to suit your taste in the "Settings" menu:
 |102|Some APIs are unavailable|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built it yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay).|
-|111 ~ 114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|111-114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
 |119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121 ~ 124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|121-124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
 |129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
@@ -231,7 +231,7 @@ Notes:
 Usage:
 ```shell
 # Create a wav file
-spcplay.exe -wav [[-s <channels: 1~8>]/[-m <channels: 1~8>]] [-v <volume %>]
+spcplay.exe -wav [[-s <channels: 1-8>]/[-m <channels: 1-8>]] [-v <volume %>]
                  [-o <.wav file path>] [-f] <.spc file path>
 ```
 
@@ -273,9 +273,9 @@ Notes:
 Usages:
 ```shell
 # Set breakpoint, pause at specified address
-spcplay.exe -bp [-s] <address: $0000~$FFFF> [soft/mixed/hard] ...
+spcplay.exe -bp [-s] <address: $0000-$FFFF> [soft/mixed/hard] ...
 # Unset breakpoint
-spcplay.exe -bp -u <address: $0000~$FFFF> ...
+spcplay.exe -bp -u <address: $0000-$FFFF> ...
 # Pause at next opecode
 spcplay.exe -bp -n [soft/mixed/hard]
 # Resume / Stop at next breakpoint
@@ -315,9 +315,9 @@ Notes:
 Usages:
 ```shell
 # Set cheat DSP
-spcplay.exe -dsp [-s] <address: $00~$7F>=<value: $00~$FF> ...
+spcplay.exe -dsp [-s] <address: $00-$7F>=<value: $00-$FF> ...
 # Unset cheat DSP
-spcplay.exe -dsp -u <address: $00~$7F> ...
+spcplay.exe -dsp -u <address: $00-$7F> ...
 # All clear
 spcplay.exe -dsp -c
 ```
@@ -345,11 +345,11 @@ Notes:
 Usages:
 ```shell
 # Write port
-spcplay.exe -port [-s] <port: 0~3>=<value: $00~$FF> ...
+spcplay.exe -port [-s] <port: 0-3>=<value: $00-$FF> ...
 # Sleep
 spcplay.exe -port -w <time [ms]> ...
 # Write port and undo immediately
-spcplay.exe -port -t <port: 0~3>=<value: $00~$FF> ...
+spcplay.exe -port -t <port: 0-3>=<value: $00-$FF> ...
 ```
 
 Examples:
