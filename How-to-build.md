@@ -14,10 +14,6 @@ I recommend copying the files and replacing them automatically with a batch file
 
 ## SPCPLAY.EXE
 
-There are several ways to build SPCPLAY.
-* [Using Free Pascal](#using-free-pascal) (recommended)
-* [Using Borland Delphi](#using-borland-delphi)
-
 ### Using Free Pascal
 
 *Since v2.20.1:*  
@@ -36,6 +32,7 @@ strip.exe -s -x spcplay.exe
 ### Using Borland Delphi
 
 *Since v2.20.6:*  
+**This method is now deprecated.**  
 Older Delphi versions do not support UTF-8, you need to convert the source code to ANSI before building.
 
 Required software for build:
@@ -85,7 +82,7 @@ How to fix:
 
 The builder may generate a map file.  
 If "SNESAPU.map" file output to the "Release" folder after built, this will give you a hint.  
-If the address of "_mix" ends with `00`, it will be successful.
+Build will be successful when the address of "_mix" ends with `00`.
 ```
  0002:00123300       _mix                       10130300     DSP.obj
             ⬆️                                       ⬆️
