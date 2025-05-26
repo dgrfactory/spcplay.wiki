@@ -37,9 +37,10 @@ Classic Theme on Windows 10
 ## Supported OS
 
 *Latest stable version:*
-* x86 Windows XP, Vista, 7, 8, 8.1, 10
+* x86 Windows XP SP2+, Vista, 7, 8, 8.1, 10
 * x64 Windows Vista, 7, 8, 8.1, 10, 11
 
+\* *In x64, runs on WOW64. No plans to release an x64 native currently.*  
 \* *Maybe also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but NOT guaranteed to, use at your own risk.*
 
 ## Documents
