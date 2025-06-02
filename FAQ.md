@@ -204,4 +204,5 @@ If used fast seeking skips DSP processing, so when the sound driver that reads t
 This issue has been confirmed with Hudson's sound driver.
 
 If you have problems with seeking, try set to 🟥OFF in the "Settings" - "Seek Time" - "Fast Seek".  
+If you want to disable fast seek just for that moment, hold down the Ctrl key and press the seek bar, [REW], or [FF] button.  
 As a side effect, keep in mind that seek processing is slow.
