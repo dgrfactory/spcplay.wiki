@@ -131,8 +131,10 @@ Since the initial state is display in Japanese, please operate as follows to dis
 
 ## This player takes a little time to change the speed, seek, etc. while playing.
 
-By default, the sound buffer is set to about 500ms.  
-Therefore, SPCPLAY will take 500ms for any configuration changes to actually be applied.
+**[UPDATE]** *Since v2.21.2:*  
+By default, the sound buffer is set to about 130ms.  
+Therefore, SPCPLAY will take 130ms for any configuration changes to actually be applied.  
+In addition until v2.21.1, the default was 500 ms.
 
 This behavior is effective in preventing sound loss when the PC is overloaded, but may be inconvenient for some purposes.  
 If you want faster response, change the sound buffer to a smaller size by editing SPCPLAY.INI.
@@ -147,7 +149,8 @@ BUFNUM   2 : 4
 \* *Do not set this 3 or below. The system may become unstable.*
 
 Modern computers are so powerful that prioritizing latency is not a problem in most cases.  
-The following settings render at about 60Hz and provides balanced latency:
+The following settings render at about 60Hz and provides balanced latency:  
+(These values ​​became the default values ​​in v2.21.2)
 
 ```
 BUFNUM   2 : 8
@@ -193,3 +196,12 @@ THEME    0 : 0
 This number is the version for each item.  
 If the fix makes the item's numeric value incompatible, this number will be incremented.  
 If the version changes, the right value of the colon reverts to the default value.
+
+## Seeking does not work properly.
+
+Fast seeking is enabled by default.  
+If used fast seeking skips DSP processing, so when the sound driver that reads the DSP state (register value), you will not be able to seek properly.  
+This issue has been confirmed with Hudson's sound driver.
+
+If you have problems with seeking, try set to 🟥OFF in the "Settings" - "Seek Time" - "Fast Seek".  
+As a side effect, keep in mind that seek processing is slow.
