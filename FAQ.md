@@ -199,6 +199,7 @@ If the version changes, the right value of the colon reverts to the default valu
 
 ## Seeking does not work properly.
 
+*Since v2.21.2:*  
 Fast seeking is enabled by default.  
 If used fast seeking skips DSP processing, so when the sound driver that reads the DSP state (register value), you will not be able to seek properly.  
 This issue has been confirmed with Hudson's sound driver.
