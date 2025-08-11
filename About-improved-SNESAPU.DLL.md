@@ -50,12 +50,12 @@ If you want to apply the Script700 for all SPC files in a folder at once, write 
 Now, here is the script to correctly play an SPC of "PuyoPuyo" series.  
 If you write this in the "65816.700" file, you will be able to play it without patching all SPC files.
 ```
-	m	0	w0	;Read value from port[0], copy to work[0]
-:001	w	16661		;Wait 16661 clocks
-	a	#1	w0	;Increment work[0]
-	m	w0	0	;Write value from work[0] to port[0]
-	bra	001		;Jump to :001
-	e			;End of script
+        m       0       w0      ;Read value from port[0], copy to work[0]
+:001    w       16661           ;Wait 16661 clocks
+        a       #1      w0      ;Increment work[0]
+        m       w0      0       ;Write value from work[0] to port[0]
+        bra     001             ;Jump to :001
+        e                       ;End of script
 ```
 
 There are many scripts that can be adapted to each game.  
