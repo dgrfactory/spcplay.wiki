@@ -76,19 +76,10 @@ However, the values ​​written to the APU RAM are not used for echo.
 **[UPDATE]** *Since v2.21.0:*  
 You can now select numeric font from the "Settings" - "Information Viewer" - "Numeric Font" menu.
 
----
-
-Try editing SPCPLAY.INI to revert to the previous font.
-```
-BMPFONT  0 : 0
-    ⬇️
-BMPFONT  0 : 1
-```
-
-|Value|Font type|
+|Font type|Sample image|
 |---|---|
-|`0`|Font like analog (presents by OffGao6502)<br>![analog font](https://dgrfactory.jp/img/spcplay-bmpfont-002.png)|
-|`1`|Font like 7-segment display<br>![7-segment font](https://dgrfactory.jp/img/spcplay-bmpfont-001.png)|
+|Font like analog (presents by OffGao6502)|![analog font](https://dgrfactory.jp/img/spcplay-bmpfont-002.png)|
+|Font like 7-segment display|![7-segment font](https://dgrfactory.jp/img/spcplay-bmpfont-001.png)|
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
 
@@ -128,6 +119,9 @@ Since the initial state is display in Japanese, please operate as follows to dis
 3. Run KuronekoSPC.exe, and make sure the display is in English.
 
 \* *Display in English is supported from version 220806 or later.*
+
+The most reliable way is to build the binaries yourself from the source code.  
+The build method is explained on the following page: [How to build](https://github.com/dgrfactory/spcplay/wiki/How-to-build)
 
 ## This player takes a little time to change the speed, seek, etc. while playing.
 
