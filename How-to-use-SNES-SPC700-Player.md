@@ -195,12 +195,12 @@ Try the following to suit your taste in the "Settings" menu:
 |Code|Cause|Solution|
 |----|-----|--------|
 |101|SNESAPU.DLL is broken or not DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|102|Some APIs are unavailable|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
-|103|Version mismatch|Please use the same version of the SPCPLAY.EXE and SNESAPU.DLL.|
+|102|Some APIs are unavailable|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
+|103|Version mismatch|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built it yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay).|
 |111-114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
 |119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121-124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as the SPCPLAY.EXE.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|121-124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
 |129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file.|
@@ -222,18 +222,32 @@ This command saves the performance (waveform data) of an SPC file to an uncompre
 You can save a separate .wav file for each channel.
 
 Notes:
-* You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
+* *v2.21.0 - v2.21.2:*  
+  You must start SPCPLAY before executing this command because to operate an already running application.
+* *Since v2.21.3:*  
+  If SPCPLAY is already running, will output in GUI mode. If not running, will output in CUI mode.  
+  SPCPLAY cannot be started while outputting a WAVE file in CUI mode.
 * If target .wav file already exists, nothing is done. Use `-f` option to overwrite force.
-* SPCPLAY.EXE is not a console application, so control is returned before processing is completed when you execute a command.  
+* SPCPLAY is a GUI application, so control is returned before processing is completed when you execute a command.  
   Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
 * SNESAPU cannot perform playback and output .wav file at the same time because it is a single instance design.
 
 Usage:
 ```shell
 # Create a wav file
-spcplay.exe -wav [[-s <channels: 1-8>]/[-m <channels: 1-8>]] [-v <volume %>]
-                 [-o <.wav file path>] [-f] <.spc file path>
+spcplay.exe -wav [[-s <channels: 1-8>]/[-m <channels: 1-8>]] [-v <volume: 0-400>]
+                 [-o <.wav file path>] [-f] [-q] <.spc file path>
 ```
+
+Optional switches:
+|Switch|Description|When omitted|
+|---|---|---|
+|`-s <channels: 1-8>`|Solo channel parts|Same as SPCPLAY settings|
+|`-m <channels: 1-8>`|Mute channel parts|Same as SPCPLAY settings|
+|`-v <volume: 0-400>`|Music volume (percent unit)|Same as SPCPLAY settings|
+|`-o <.wav file path>`|Output full path (including WAVE file name)|Same folder as the specified SPC file|
+|`-f`|Force overwrite when exists same output path|Do nothing when exists|
+|`-q`|*Since v2.21.3:*<br>Work progress is not displayed in CUI mode|Display progress|
 
 Examples:
 ```shell
@@ -253,11 +267,12 @@ start /wait spcplay.exe -wav -m 14 sample.spc
 start /wait spcplay.exe -wav -v 150 sample.spc
 ```
 
-Advanced usage: Batch (.bat file) to create 8 .wav files, one for each channel
+Advanced usage: Batch (.bat file) to create 8 .wav files, one for each channel  
+*Since v2.21.3: The first 2 lines (start, timeout) can be omitted.*
 ```batch
 start spcplay.exe
 timeout 1
-FOR %%I IN (1 2 3 4 5 6 7 8) DO spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
+FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
 ### Breakpoint in SPC700 processing
@@ -267,7 +282,7 @@ This command temporarily stops the opcode processing of SPC700 at a specific add
 You can pause the operation just before execute specific instruction by using a breakpoint, which is useful for debugging SPC.
 
 Notes:
-* You must start the "SNES SPC700 Player" and play an SPC before executing this command.
+* You must start SPCPLAY and play an SPC before executing this command.
 * Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
@@ -309,7 +324,7 @@ This command force changes the DSP register value to a different value.
 You can check how the sound is output by changing the DSP register, which is useful for debugging SPC.
 
 Notes:
-* You must start the "SNES SPC700 Player" and play an SPC before executing this command.
+* You must start SPCPLAY and play an SPC before executing this command.
 * Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
@@ -339,7 +354,7 @@ This command writes a specific value to an SPC700 port.
 You can calling SPC driver functions, such as playing sound effects while playing music.
 
 Notes:
-* You must start the "SNES SPC700 Player" and play an SPC before executing this command.
+* You must start SPCPLAY and play an SPC before executing this command.
 * Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
@@ -367,11 +382,11 @@ spcplay.exe -port -t 0=$2A
 ### Basic operation commands
 
 *Since v2.21.0:*  
-This command performs basic external operations on the "SNES SPC700 Player".  
+This command performs basic external operations on SPCPLAY.  
 You can calling a function in one step by creating a shortcut or registering in a launcher.
 
 Notes:
-* You must start the "SNES SPC700 Player" before executing this command because to operate an already running application.
+* You must start SPCPLAY before executing this command because to operate an already running application.
 * Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
 
 Usages:
