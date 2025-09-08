@@ -16,9 +16,9 @@ Classic Theme on Windows 10
 * High quality sound: 32-bits floating-point mixing, max 96kHz, and crackle-noise canceller.
 * 2-points Linear, 4-points Cubic, 4-points Gaussian, and 8-points Sinc interporation.
 * Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
-* Mute, and force noise each channel.
+* Mute, and force noise each channel (instrumental part).
 * Low-pass filter with the same cutoff frequency as the actual device.
-* Some DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
+* Some additional DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
 * Force disable DSP options (surround, main/echo, FIR, pitch modulation/bend/limit, envelope, and noise).
 * Simple graphic indicator, and SPC700 and DSP registers viewer.
 * Fast seek (especially rewind).
