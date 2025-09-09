@@ -155,7 +155,8 @@ BUFTIME  2 : 17
 
 **[UPDATE]** *Since v2.21.0:*  
 To create multiple .wav files at once operation, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
-For example, by creating a `.bat` file with the following content and running it, you can create `output-1 - 8.wav` from `input.spc` file.
+For example, by creating a `.bat` file with the following content and running it, you can create `output-1 - 8.wav` from `input.spc` file.  
+*Since v2.21.3:* The first 2 lines (start, timeout) can be omitted.
 
 ```batch
 start spcplay.exe
