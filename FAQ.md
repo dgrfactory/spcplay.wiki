@@ -1,5 +1,7 @@
 ## Sound stops suddenly while playing music, but indicator appears to be working.
 
+*:: Target v2.19.5+ ::*
+
 SPCPLAY will stop playback to protect your ears and equipment in the event of unexpectedly loud volume.  
 If you want to disable this behavior, lower volume in settings, or edit SPCPLAY.INI.
 
@@ -10,6 +12,8 @@ EARSAFE  0 : 0
 ```
 
 ## Window is too small on high-resolution display, I want to larger more.
+
+*:: Target v2.18.0+ ::*
 
 You can increase window scale to 150% or 200% by editing SPCPLAY.INI.
 ```
@@ -24,6 +28,8 @@ SCALE    0 : 200
 
 ## Text displayed in indicator is corrupt, I want to change to another font.
 
+*:: Target v2.18.0+ ::*
+
 You can change a font by editing SPCPLAY.INI, please try specifying a name for an evenly spaced font.
 ```
 FONTNAME 3 : 
@@ -32,6 +38,8 @@ FONTNAME 3 : Lucida Console
 ```
 
 ## Menu bar does not displayed in English.
+
+*:: Target v2.18.0+ ::*
 
 Try editing SPCPLAY.INI to force it to display in English.
 ```
@@ -42,6 +50,8 @@ LANGUAGE 1 : 2
 
 ## Sound is broken when loud echoes are used, returns to normal when sound is reduced.
 
+*:: Target v2.18.0+ ::*
+
 1. Try set to 🟥OFF in the "Settings" - "Expansion Flags" - "SNES Echo/FIR Method".
 1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable FIR Filter".
 1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable Echo".
@@ -50,6 +60,8 @@ If this problem does not occur on the actual device, or if the song is from a ga
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
 ## My homebrew SPC is not playing properly.
+
+*:: Target v2.18.0+ ::*
 
 1. Try set the output to the same as the actual device.
    * See ["How to output as close as possible to the actual device"](https://github.com/dgrfactory/spcplay/wiki/How-to-use-SNES-SPC700-Player#how-to-output-as-close-as-possible-to-the-actual-device) section.
@@ -73,7 +85,8 @@ However, the values ​​written to the APU RAM are not used for echo.
 
 ## Numeric fonts changed after updating to v2.19.2 or later, I want to change it back.
 
-**[UPDATE]** *Since v2.21.0:*  
+**[UPDATE]** *:: Target v2.21.0+ ::*
+
 You can now select numeric font from the "Settings" - "Information Viewer" - "Numeric Font" menu.
 
 |Font type|Sample image|
@@ -82,6 +95,8 @@ You can now select numeric font from the "Settings" - "Information Viewer" - "Nu
 |Font like 7-segment display|![7-segment font](https://dgrfactory.jp/img/spcplay-bmpfont-001.png)|
 
 ## I want to prevent the leading blank time from being adjusted when some channels are output.
+
+*:: Target v2.18.0+ ::*
 
 When some channels are muted, leading blank time is not adjusted regardless of the setting.  
 You can disable blank time adjustment all time by editing SPCPLAY.INI.
@@ -93,10 +108,11 @@ WAVBLANK 0 : -1
 
 ## I scanned the package using VirusTotal, so some malwares were detected.
 
+**[UPDATE]** *:: Target v2.21.0+ ::*
+
 Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
 For minor software developer, false positives are giving a headache.
 
-**[UPDATE]** *Since v2.21.0:*  
 The compiler for building SPCPLAY.EXE has been changed since v2.20.1 from Borland Delphi to [Free Pascal](https://www.freepascal.org/) to prevent false positives from VirusTotal.  
 Now, false positives are almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
 Fortunately, SecureAge has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.
@@ -125,7 +141,8 @@ The build method is explained on the following page: [How to build](https://gith
 
 ## This player takes a little time to change the speed, seek, etc. while playing.
 
-**[UPDATE]** *Since v2.21.2:*  
+**[UPDATE]** *:: Target v2.21.2+ ::*
+
 By default, the sound buffer is set to about 130ms.  
 Therefore, SPCPLAY will take 130ms for any configuration changes to actually be applied.  
 In addition until v2.21.1, the default was 500 ms.
@@ -153,10 +170,10 @@ BUFTIME  2 : 17
 
 ## I want to create 8 .wav files easily, one for each channel.
 
-**[UPDATE]** *Since v2.21.0:*  
+**[UPDATE]** *:: Target v2.21.0+ ::*
+
 To create multiple .wav files at once operation, try using the [[command-line option|How-to-use-SNES-SPC700-Player#create-a-wav-file]].  
-For example, by creating a `.bat` file with the following content and running it, you can create `output-1 - 8.wav` from `input.spc` file.  
-*Since v2.21.3:* The first 2 lines (start, timeout) can be omitted.
+For example, by creating a `.bat` file with the following content and running it, you can create `output-1 - 8.wav` from `input.spc` file.
 
 ```batch
 start spcplay.exe
@@ -168,7 +185,8 @@ FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%
 
 ## I want to display in dark theme.
 
-*Since v2.20.3:*  
+**[UPDATE]** *:: Target v2.20.3+ ::*
+
 Try editing SPCPLAY.INI to change theme.
 ```
 THEME    0 : 0
@@ -183,6 +201,8 @@ THEME    0 : 1
 
 ## What is the left number of the colon in each item in SPCPLAY.INI?
 
+*:: Target v2.18.0+ ::*
+
 ```
 THEME    0 : 0
         ⬆️
@@ -194,7 +214,8 @@ If the version changes, the right value of the colon reverts to the default valu
 
 ## Seeking does not work properly.
 
-*Since v2.21.2:*  
+**[UPDATE]** *:: Target v2.21.2+ ::*
+
 Fast seeking is enabled by default.  
 If used fast seeking skips DSP processing, so when the sound driver that reads the DSP state (register value), you will not be able to seek properly.  
 This issue has been confirmed with Hudson's sound driver.
