@@ -7,7 +7,7 @@ The following variable strings are included in codes:
 |`$CAP_FILE_VER`|File version|`2.0.0.0`|
 |`$CAP_PRODUCT_VER`|Product version|`2.0.0`|
 |`$YEAR`|Current year|`2024`|
-|`$DSP_ALIGN`|*Since v2.20.5:*<br>Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
+|`$DSP_ALIGN`|*(v2.20.5+)* Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
 
 These variables are not automatically replaced, so please replace them yourself.  
 I recommend copying the files and replacing them automatically with a batch file.
@@ -16,8 +16,7 @@ I recommend copying the files and replacing them automatically with a batch file
 
 ### Using Free Pascal
 
-*Since v2.20.1:*  
-Building using Free Pascal is supported since v2.20.1 source code.
+*:: Required v2.20.1+ ::*
 
 Required software for build:
 * [Free Pascal](https://www.freepascal.org/) 3.2.2 (Intel x86/i386)
@@ -31,9 +30,7 @@ strip.exe -s -x spcplay.exe
 
 ### Using Borland Delphi
 
-*Since v2.20.6:*  
-**This method is now deprecated.**  
-Older Delphi versions do not support UTF-8, you need to convert the source code to ANSI before building.
+*:: Required v2.18.0 - v2.20.0 ::*
 
 Required software for build:
 * Borland Delphi 6 UP2 RTL3
@@ -47,6 +44,8 @@ dcc32.exe spcplay.dpr
 ## SNESAPU.DLL
 
 ### Using Microsoft Visual C++
+
+*:: Required v2.18.0+ ::*
 
 Required software for build:
   * Microsoft Visual C++ 6.0 Service Pack 6
