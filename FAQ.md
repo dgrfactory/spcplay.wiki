@@ -24,9 +24,9 @@ SCALE    0 : 150
 SCALE    0 : 200
 ```
 
-\* *If `SCALE` set to 150, the display may be slightly corrupted.*
+\* *If `SCALE` set to 150, text display may be slightly corrupted.*
 
-## Text displayed in indicator is corrupt, I want to change to another font.
+## Text displayed in indicator is squashed, I want to change to another font.
 
 *:: Target v2.18.0+ ::*
 
@@ -56,6 +56,7 @@ LANGUAGE 1 : 2
 1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable FIR Filter".
 1. Try set to ✅ON in the "Settings" - "Expansion Flags" - "Disable Echo".
 
+The above steps may work around this problem, but outputted sound will be different from the actual device.  
 If this problem does not occur on the actual device, or if the song is from a game that made by a game manufacturer, it may be a bug in SPCPLAY.  
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
@@ -70,6 +71,7 @@ I would appreciate it if you could report [issues](https://github.com/dgrfactory
      Probably not enough memory capacity of the SPC700, not your PC.
    * Try reducing echo delay, changing echo address, or changing position of BRR data.
 
+The above steps may work around this problem, but outputted sound will be different from the actual device.  
 If this problem does not occur on the actual device, or if the song is from a game that made by a game manufacturer, it may be a bug in SPCPLAY.  
 I would appreciate it if you could report [issues](https://github.com/dgrfactory/spcplay/issues).
 
@@ -81,7 +83,8 @@ To achieve this, sound buffer is allocated separately from 64KB APU RAM, where D
 
 SNESAPU similarly allocates memory for echo separate from the APU RAM.  
 SNESAPU mimics behavior of DSP overwriting to APU RAM just like the actual device when "SNES Echo/FIR Method" option is turned ✅ON.  
-However, the values ​​written to the APU RAM are not used for echo.
+However, the values ​​written to the APU RAM are not used for echo.  
+By this behavior, results may differ from the actual device.
 
 ## Numeric fonts changed after updating to v2.19.2 or later, I want to change it back.
 
@@ -113,9 +116,9 @@ WAVBLANK 0 : -1
 Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
 For minor software developer, false positives are giving a headache.
 
-The compiler for building SPCPLAY.EXE has been changed since v2.20.1 from Borland Delphi to [Free Pascal](https://www.freepascal.org/) to prevent false positives from VirusTotal.  
 Now, false positives are almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
-Fortunately, SecureAge has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.
+Fortunately, SecureAge has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.  
+It takes about a week from the time of requesting reanalysis of a false positive to receiving the results, so the stable release will be delayed by the same amount.
 
 ### Are there any other reliable alternatives?
 
@@ -181,6 +184,7 @@ timeout 1
 FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
+\* *(v2.21.3+) The first 2 lines (start, timeout) can be omitted. If omitted, will run in CUI mode.*  
 \*\* *The method using SPCCMD.EXE is **deprecated**, please update SPCPLAY.EXE to v2.21.0 or newer and use the command-line method of SPCPLAY instead.* \*\*
 
 ## I want to display in dark theme.
@@ -218,7 +222,7 @@ If the version changes, the right value of the colon reverts to the default valu
 
 Fast seeking is enabled by default.  
 If used fast seeking skips DSP processing, so when the sound driver that reads the DSP state (register value), you will not be able to seek properly.  
-This issue has been confirmed with Hudson's sound driver.
+This problem has been confirmed with Hudson's sound driver.
 
 If you have problems with seeking, try set to 🟥OFF in the "Settings" - "Seek Time" - "Fast Seek".  
 If you want to disable fast seek just for that moment, hold down the Ctrl key and press the seek bar, [REW], or [FF] button.  
