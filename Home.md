@@ -9,7 +9,7 @@ Classic Theme on Windows 10
 
 * The **"SNES SPC700 Player"** is a Windows application for playing Super NES (SNES) music files (SPC) on your PC.
 * Based on [[SNESAPU.DLL|About improved SNESAPU.DLL]] v2.0 which has a reputation for sound quality, includes some features of v3.0 and proprietary enhancements, and fixes many bugs.
-* This player has a number of features specific to SPC, see ["Features"](#features) section for details.
+* This player is very simple design, but has a number of features specific to playing SPC, see ["Features"](#features) section for details.
 
 ## Features
 
@@ -26,7 +26,7 @@ Classic Theme on Windows 10
 * Slightly unreliable BPM analyzer (range 60 ~ 200).
 * [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
 * No need to install another runtime and framework packages, works standalone.
-* Not save in system registry, so simply delete application's files to uninstall.
+* Not save data in system registry, so simply delete application's files to uninstall.
 * Simple and compact design condensed into one window.
 
 ## Download binary
