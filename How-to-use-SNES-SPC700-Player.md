@@ -247,8 +247,8 @@ spcplay.exe -wav [[-s <channels: 1-8>]/[-m <channels: 1-8>]] [-v <volume: 0-400>
 Optional switches:
 |Switch|Description|When omitted|
 |---|---|---|
-|`-s <channels: 1-8>`|Solo channel parts|Same as SPCPLAY settings|
-|`-m <channels: 1-8>`|Mute channel parts|Same as SPCPLAY settings|
+|`-s <channels: 1-8>`|Solo channel (instrumental parts)|Same as SPCPLAY settings|
+|`-m <channels: 1-8>`|Mute channel (instrumental parts)|Same as SPCPLAY settings|
 |`-v <volume: 0-400>`|Music volume (percent unit)|Same as SPCPLAY settings|
 |`-o <.wav file path>`|Output full path (including WAVE file name)|Same folder as the specified SPC file|
 |`-f`|Force overwrite when exists same output path|Do nothing when exists|
