@@ -25,11 +25,11 @@
 
 ### How to play from a playlist
 
-* Select a file from a playlist, and push Enter key or double-click an item.
+* Select a file from a playlist, and push `Enter` key or double-click an item.
 
 ### How to endless playback
 
-* Select the "Disable/Endless" item in the "Settings" - "Play Time" menu.
+* Select the "Play Time" - "Disable/Endless" item in the "Settings" menu.
 
 ## Keyboard shortcuts
 
@@ -126,9 +126,11 @@
 ## How to change settings without closing menu
 
 1. Highlight any items you want to select.
-2. Click right button on mouse, or push space key.
+2. Click right button on mouse, or push `Space` key.
 
 ## How to save music as a .wav file
+
+How to run in GUI:
 
 1. Open any SPC file.
 2. Click the "STOP" button, so stop playing.
@@ -136,6 +138,10 @@
 4. Select "WAVE sound (*.wav)" from "Files of type" pulldown.
 5. Input any file name, and click the "Save" button.
 6. Click "OK" button in confirmation dialog.
+
+How to run in CUI (batch):
+
+* See ["Command-Line options" - "Create a .wav file"](#create-a-wav-file) section.
 
 ## How to output as close as possible to the actual device
 
@@ -168,9 +174,9 @@ Try the following to suit your taste in the "Settings" menu:
   * Adjusting the left/right balance of the echo.
 * Expansion Flags
   * SNES Low-Pass Filter : ✅ON
-    * If you don't want to remove the treble, turn it 🟥OFF.
+    * If you do not want to remove the treble, turn it 🟥OFF.
   * SNES Echo/FIR Method : 🟥OFF
-    * If you don't like sounds that are far from the actual thing, turn it ✅ON.
+    * If you do not like sounds that are far from the actual thing, turn it ✅ON.
   * Disable Surround : ✅ON
     * Better to disable SHVC-SOUND's simple surround and adjust effect on your own sound device.
 
@@ -197,14 +203,14 @@ Try the following to suit your taste in the "Settings" menu:
 |101|SNESAPU.DLL is broken or not DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |102|Some APIs are unavailable|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
-|104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built it yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay).|
-|111-114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay) section.|
+|111-114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
 |119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121-124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If doesn't solved, rename folder so that the path is simple alphanumeric characters.|
+|121-124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
 |129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|201, 202|Cannot read SPC file|Please select a file again.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
-|203|SPC format error|Please select a different file.|
-|251, 252|Cannot write file|Please check storage write permissions.<br>If doesn't solved, rename file or folder so that the path is simple alphanumeric characters.|
+|201, 202|Cannot read SPC file|Please check storage read permissions, and open again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
+|203|SPC format error|Please select a different file, opened file is not a valid SPC file.|
+|251, 252|Cannot write file|Please check storage write permissions, and save again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
 |302|Sound device is not ready|Please check a sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
 |306|Sound device driver is broken|Please restart your computer or reinstall the sound driver.|
