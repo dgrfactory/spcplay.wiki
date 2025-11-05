@@ -14,17 +14,22 @@ Classic Theme on Windows 10
 ## Features
 
 * High quality sound: 32-bits floating-point mixing, max 96kHz, and crackle-noise canceller.
+* [[Simple graphic indicator|How-to-use-SNES-SPC700-Player#graphic-indicator]], SPC700/DSP register values and ID666 viewer.
+* [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
+* Mute each channel (instrumental part).
+* Change tone pitch (every semitone, -6 ~ +6), play speed (1% ~ 800%), and volume (5% ~ 400%).
+* Fast seeking using a caching mechanism (rewinding is especially fast).
 * 2-points Linear, 4-points Cubic, 4-points Gaussian, and 8-points Sinc interporation.
-* Change tone pitch (every semitone, -6 ~ +6), and play speed (1% ~ 800%).
-* Mute, and force noise each channel (instrumental part).
 * Low-pass filter with the same cutoff frequency as the actual device.
 * Some additional DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
 * Force disable DSP options (surround, main/echo, FIR, pitch modulation/bend/limit, envelope, and noise).
-* Simple graphic indicator, and SPC700 and DSP registers viewer.
-* Fast seek (especially rewind).
+* Supported ID666 playback/fade-out settings, [[endless playback|How-to-use-SNES-SPC700-Player#how-to-endless-playback]] is also possible.
+* Songs transition seamlessly even if not set playback time in ID666 by silent detection.
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
 * Slightly unreliable BPM analyzer (range 60 ~ 200).
-* [[Script700|About-improved-SNESAPU.DLL#compatible-script700-support]] compatible engine.
+* [[Kankichi-kun driver's reference pitch value searcher|https://github.com/dgrfactory/spcplay/issues/42]].
+* [[SPC to WAV|How-to-use-SNES-SPC700-Player#create-a-wav-file]] in GUI/CUI.
+* Simple debugger in CUI: [[SPC700 break point|How-to-use-SNES-SPC700-Player#breakpoint-in-spc700-processing]], [[DSP cheat|How-to-use-SNES-SPC700-Player#cheat-dsp-registers]], [[write to SPC700 ports|How-to-use-SNES-SPC700-Player#write-to-spc700-ports]].
 * No need to install another runtime and framework packages, works standalone.
 * Not save data in system registry, so simply delete application's files to uninstall.
 * Simple and compact design condensed into one window.
