@@ -27,7 +27,7 @@ Classic Theme on Windows 10
 * Songs transition seamlessly even if not set playback time in ID666 by silent detection.
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
 * Slightly unreliable BPM analyzer (range 60 ~ 200).
-* [[Kankichi-kun driver's reference pitch value searcher|https://github.com/dgrfactory/spcplay/issues/42]].
+* [[Kankichi-kun driver's tuning parameter (base pitch) searcher|https://github.com/dgrfactory/spcplay/issues/42]].
 * [[SPC to WAV|How-to-use-SNES-SPC700-Player#create-a-wav-file]] in GUI/CUI.
 * Simple debugger in CUI: [[SPC700 break point|How-to-use-SNES-SPC700-Player#breakpoint-in-spc700-processing]], [[DSP cheat|How-to-use-SNES-SPC700-Player#cheat-dsp-registers]], [[write to SPC700 ports|How-to-use-SNES-SPC700-Player#write-to-spc700-ports]].
 * No need to install another runtime and framework packages, works standalone.
