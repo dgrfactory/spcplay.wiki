@@ -1,8 +1,8 @@
 ## Features
 
 The SNESAPU published here is based on v2.0 by [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations, some features are ported from v3.0.  
-Some emulators can perfectly reproduce the actual device, but the SNESAPU is not perfect because slightly old design.  
-Instead, it provides high-quality sound output and a number of features that will especially please those who enjoy the SPC as a soundtrack.
+Modern emulators can perfectly reproduce the actual device, but the SNESAPU is not bit-perfect and not cycle-perfect.  
+Instead, this library provides high-quality sound output and especially appealing to those who enjoy listening to SPC music.
 
 * 32-bits floating point processing in DSP.
   * SNESAPU's DSP delivers sound quality that exceeds that of the actual device.
