@@ -116,24 +116,23 @@ WAVBLANK 0 : -1
 Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
 For minor software developer, false positives are giving a headache.
 
-Now, false positives are almost not reported except SecureAge and Yomi Hunter (and rarely Bkav Pro).  
-Fortunately, SecureAge has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.  
+Now, I am aware of false positive detection cases from the following vendors:
+
+* SecureAge (frequently, detected: `Malicious`)
+* Bkav Pro (rarely, detected: `W32.AIDetectMalware`)
+* Microsoft (rarely, detected: `Trojan:Win32/Wacatac.*!ml`)
+* McAfee Scanner (rarely, detected: `Ti!************`)
+
+Fortunately, some vendors has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.  
 It takes about a week from the time of requesting reanalysis of a false positive to receiving the results, so the stable release will be delayed by the same amount.
 
 ### Are there any other reliable alternatives?
 
-If you are worried about using SPCPLAY, I recommend using other players what can use my improved SNESAPU.
-
-* Kuroneko SPC - https://kurohane.net/seisanbutu.html
-* KbMedia Player - https://kobarin.sakura.ne.jp/
-* Music Player - https://debu0510.ifdef.jp/softr/souko.html
-* hoot - http://dmpsoft.s17.xrea.com/
-
-My recommendation is "Kuroneko SPC".  
-It supports all SNESAPU proprietary extension options, and has been adapted to English recently.  
+If you are worried about using SPCPLAY, I recommend using other players what can use my improved SNESAPU.  
+My recommendation is "Kuroneko SPC" (黒猫SPC) because it supported all SNESAPU proprietary extension options, and it supported for English display recently.  
 Since the initial state is display in Japanese, please operate as follows to display in English:
 
-1. Download [Kuroneko SPC](https://kurohane.net/seisanbutu.html) (黒猫SPC), and extract the compressed file.
+1. Download [Kuroneko SPC](https://kurohane.net/seisanbutu.html), and extract the compressed file.
 2. Download [Lang.ini from here](https://dgrfactory.jp/spcplay/Lang.ini) (Right click -> Save link as...), and save to same folder as "KuronekoSPC.exe".
 3. Run KuronekoSPC.exe, and make sure the display is in English.
 
