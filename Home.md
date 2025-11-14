@@ -24,7 +24,7 @@ Classic Theme on Windows 10
 * Some additional DSP functions (BASS boost, reverse L/R, and synchronize envelope speed).
 * Force disable DSP options (surround, main/echo, FIR, pitch modulation/bend/limit, envelope, and noise).
 * Supported ID666 playback/fade-out settings, [[endless playback|How-to-use-SNES-SPC700-Player#how-to-endless-playback]] is also possible.
-* Songs transition seamlessly even if not set playback time in ID666 by silent detection.
+* Songs transition seamlessly by silent detection if not set playback time in ID666.
 * Various repeat methods (single, loop all, random, shuffle, A-B repeat).
 * Slightly unreliable BPM analyzer (range 60 ~ 200).
 * [[Kankichi-kun driver's tuning parameter (base pitch) searcher|https://github.com/dgrfactory/spcplay/issues/42]].
