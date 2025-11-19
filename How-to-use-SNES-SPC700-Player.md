@@ -104,24 +104,24 @@
 
 ### Mixer Bars
 
-* (1) Green bar: Main volume (Left / Right)
-* (2) Orange bar: Echo volume (Left / Right)
-* (3) Cyan bar: Echo delay
-* (4) Red bar: Echo feedback
-* (5) Blue bar: Output level (Left / Right)
+* `1` Green bar : Main volume (Left / Right)
+* `2` Orange bar : Echo volume (Left / Right)
+* `3` Cyan bar : Echo delay
+* `4` Red bar : Echo feedback
+* `5` Blue bar : Output level (Left / Right)
 
 ### Channel Bars
 
-* (6) Green bar: Channel volume (Left / Right)
-* (7) Orange bar: Pitch height
-* (8) Red bar: Envelope height
-* (9) Blue bar: Output level (Left / Right)
+* `6` Green bar : Channel volume (Left / Right)
+* `7` Orange bar : Pitch height
+* `8` Red bar : Envelope height
+* `9` Blue bar : Output level (Left / Right)
 
 ### Channel Effects
 
-* (E): Echo ON
-* (P): Pitch modulation ON
-* (N): Noise ON
+* `E` : Echo ON
+* `P` : Pitch modulation ON
+* `N` : Noise ON
 
 ## How to change settings without closing menu
 
