@@ -113,15 +113,15 @@ WAVBLANK 0 : -1
 
 **[UPDATE]** *:: Target v2.21.0+ ::*
 
-Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to heuristic scanning.  
+Malware may be detected in some vendors by VirusTotal, but this is likely a false-positive due to AI/heuristic scanning.  
 For minor software developer, false positives are giving a headache.
 
 Now, I am aware of false positive detection cases from the following vendors:
 
-* SecureAge (frequently, detected: `Malicious`)
-* Bkav Pro (rarely, detected: `W32.AIDetectMalware`)
-* Microsoft (rarely, detected: `Trojan:Win32/Wacatac.*!ml`)
-* McAfee Scanner (rarely, detected: `Ti!************`)
+* Bkav Pro (detected: `W32.AIDetectMalware`)
+* McAfee Scanner (detected: `Ti!************`, example: `Ti!F93C6AC02DC2`)
+* Microsoft (detected: `Trojan:Win32/Wacatac.*!ml`)
+* SecureAge (detected: `Malicious`)
 
 Fortunately, some vendors has a false positive reporting page, so I plan to report on the stable version, but please note that I will not on the BETA version.  
 It takes about a week from the time of requesting reanalysis of a false positive to receiving the results, so the stable release will be delayed by the same amount.
