@@ -279,12 +279,22 @@ start /wait spcplay.exe -wav -v 150 sample.spc
 ```
 
 Advanced usage:  
-Batch (.bat file) to create 8 .wav files, one for each channel.  
+**1.**  
+Batch (.bat file) to create 8 `.wav` files, one for each channel.  
 *(v2.21.3+)* The first 2 lines (start, timeout) can be omitted. If omitted, will run in CUI mode.
 ```batch
 start spcplay.exe
 timeout 1
 FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
+```
+
+**2.**  
+A batch file (.bat file) that creates `.wav` files from all `.spc` under `spc_folder` folder.  
+*(v2.21.3+)* The first 2 lines (start, timeout) can be omitted. If omitted, will run in CUI mode.
+```batch
+start spcplay.exe
+timeout 1
+FOR %%F IN (spc_folder\*.spc) DO start /wait spcplay.exe -wav "%%F"
 ```
 
 ### Breakpoint in SPC700 processing
