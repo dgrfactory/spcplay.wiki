@@ -204,19 +204,19 @@ Try the following to suit your taste in the "Settings" menu:
 |102|Some APIs are unavailable|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay) section.|
-|111-114|Cannot read SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
-|117-119|SPCPLAY.EXE is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|121-124|Cannot read SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
-|127-129|SNESAPU.DLL is broken or tampered|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|201, 202|Cannot read SPC file|Please check storage read permissions, and open again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
+|111-114|Failed to load SPCPLAY.EXE|Please rename the exe file as `spcplay.exe`.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
+|117-119|Failed to initialize SPCPLAY.EXE|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|121-124|Failed to load SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
+|127-129|Failed to initialize SNESAPU.DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|201, 202|Failed to read SPC file|Please check storage read permissions, and open again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file, opened file is not a valid SPC file.|
-|251, 252|Cannot write file|Please check storage write permissions, and save again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
+|251, 252|Failed to write LST/SPC/WAV file|Please check storage write permissions, and save again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
 |302|Sound device is not ready|Please check a sound device is connected properly.|
 |304|Sound device is busy|Please close other software.|
 |306|Sound device driver is broken|Please restart your computer or reinstall the sound driver.|
 |307|Unable to allocate memory|Please restart your computer.|
 |310|Unable to use direct transfer mode|Please restart your computer.|
-|332|Selected channel, bit, or sampling rate is unsupported|Please change the output settings.|
+|332|Selected channel/bit/sampling rate is unsupported|Please change the output settings.|
 |335|Unable to async mode|Please restart your computer or reinstall the sound driver.|
 
 ## Command-Line options
