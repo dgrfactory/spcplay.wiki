@@ -404,6 +404,41 @@ spcplay.exe -port -s 0=$2A -w 1000 -s 0=$00
 spcplay.exe -port -t 0=$2A
 ```
 
+### Mute voice source
+
+*:: Required v2.21.3 (build 9130+) ::*
+
+This command force a specific voice source number to be muted.  
+You can listen to specific voices within a complex pipeline that sequentially uses available channels.
+
+Notes:
+* You must start SPCPLAY and play an SPC before executing this command.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+
+Usages:
+```shell
+# Solo voice
+spcplay.exe -src [-s] <source: $00-$FF> ...
+# Toggle voice mute
+spcplay.exe -src -m <source: $00-$FF> ...
+# All clear
+spcplay.exe -src -c
+# Exclude voice
+spcplay.exe -src -c <source: $00-$FF> ...
+```
+
+Examples:
+```shell
+# Play only voice number 0x20
+spcplay.exe -src $20
+# Play only voice number 0x20 and 0x24
+spcplay.exe -src -s $20 $24
+# Toggle mute for voice number 0x20 and 0x24
+spcplay.exe -src -m $20 $24
+# Play voices other than 0x20 and 0x24
+spcplay.exe -src -c $20 $24
+```
+
 ### Basic operation commands
 
 *:: Required v2.21.0+ ::*
