@@ -421,10 +421,10 @@ Usages:
 spcplay.exe -src [-s] <source: $00-$FF> ...
 # Toggle voice mute
 spcplay.exe -src -m <source: $00-$FF> ...
-# All clear
-spcplay.exe -src -c
 # Exclude voice
 spcplay.exe -src -c <source: $00-$FF> ...
+# All clear
+spcplay.exe -src -c
 ```
 
 Examples:
