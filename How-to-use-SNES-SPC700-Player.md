@@ -221,6 +221,37 @@ Try the following to suit your taste in the "Settings" menu:
 
 ## Command-Line options
 
+### Basic operation commands
+
+*:: Required v2.21.0+ ::*
+
+This command performs basic external operations on SPCPLAY.  
+You can calling a function in one step by creating a shortcut or registering in a launcher.
+
+Notes:
+* You must start SPCPLAY before executing this command because to operate an already running application.
+* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+
+Usages:
+```shell
+# Play/Pause
+spcplay.exe -p
+# Restart
+spcplay.exe -r
+# Stop
+spcplay.exe -s
+# Exit
+spcplay.exe -q
+# Set volume to the lowest (5%)
+spcplay.exe -l
+# Play a next file selected in a playlist
+spcplay.exe -next
+# Play a previous file selected in a playlist
+spcplay.exe -prev
+# Play a file randomly in a playlist
+spcplay.exe -rand
+```
+
 ### Create a .wav file
 
 *:: Required v2.21.0+ ::*
@@ -406,7 +437,7 @@ spcplay.exe -port -t 0=$2A
 
 ### Mute voice source
 
-*:: Required v2.21.3 (build 9130+) ::*
+*:: Required v2.21.3+ ::*
 
 This command force a specific voice source number to be muted.  
 You can listen to specific voices within a complex pipeline that sequentially uses available channels.
@@ -437,35 +468,4 @@ spcplay.exe -src -s $20 $24
 spcplay.exe -src -m $20 $24
 # Play voices other than 0x20 and 0x24
 spcplay.exe -src -c $20 $24
-```
-
-### Basic operation commands
-
-*:: Required v2.21.0+ ::*
-
-This command performs basic external operations on SPCPLAY.  
-You can calling a function in one step by creating a shortcut or registering in a launcher.
-
-Notes:
-* You must start SPCPLAY before executing this command because to operate an already running application.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
-
-Usages:
-```shell
-# Play/Pause
-spcplay.exe -p
-# Restart
-spcplay.exe -r
-# Stop
-spcplay.exe -s
-# Exit
-spcplay.exe -q
-# Set volume to the lowest (5%)
-spcplay.exe -l
-# Play a next file selected in a playlist
-spcplay.exe -next
-# Play a previous file selected in a playlist
-spcplay.exe -prev
-# Play a file randomly in a playlist
-spcplay.exe -rand
 ```
