@@ -91,7 +91,8 @@ Build will be successful when the address of "_mix" ends with `00`.
 
 *:: Target v2.21.4+ ::*
 
-Found a way to force the alignment to 256, so adjustments are expected to be unnecessary in future versions.
+Found a way to force the alignment to 256, so adjustments are expected to be unnecessary in future versions.  
+If you would like to try it out, please modify the following section and build the project.
 
 DSP.asm:
 ```diff
