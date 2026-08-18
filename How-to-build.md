@@ -7,7 +7,7 @@ The following variable strings are included in codes:
 |`$CAP_FILE_VER`|File version|`2.0.0.0`|
 |`$CAP_PRODUCT_VER`|Product version|`2.0.0`|
 |`$YEAR`|Current year|`2024`|
-|`$DSP_ALIGN`|*(v2.20.5+)* Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
+|`$DSP_ALIGN`|*(v2.20.5 - v2.21.3)* Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
 
 These variables are not automatically replaced, so please replace them yourself.  
 I recommend copying the files and replacing them automatically with a batch file.
@@ -71,6 +71,8 @@ link.exe @option\snesapu-3rd-link.txt
 
 ### If ERROR 104 occurs when started SPCPLAY
 
+*:: Target v2.20.5 - v2.21.3 ::*
+
 ERROR 104 is a memory map error, SPCPLAY has stopped the operation of SNESAPU for safety reasons.  
 In this state, the address to a certain variable is invalid, which could lead to memory-leak and buffer-overflow.  
 Depending on the environment or builder state, you may need to adjust memory map.
@@ -85,4 +87,14 @@ Build will be successful when the address of "_mix" ends with `00`.
 ```
  0002:00123300       _mix                       10130300     DSP.obj
             ⬆️                                       ⬆️
+```
+
+*:: Target v2.21.4+ ::*
+
+Found a way to force the alignment to 256, so adjustments are expected to be unnecessary in future versions.
+
+DSP.asm:
+```diff
+-   resb    DSP_ALIGN                                                           ;Force page alignment
++   ALIGN   256, db 0                                                           ;Force page alignment
 ```
