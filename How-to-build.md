@@ -16,10 +16,10 @@ I recommend copying the files and replacing them automatically with a batch file
 
 ### Using Free Pascal
 
-*:: Required v2.20.1+ ::*
+*:: Target v2.20.1+ ::*
 
 Required software for build:
-* [Free Pascal](https://www.freepascal.org/) 3.2.2 (Intel x86/i386)
+* [Free Pascal](https://www.freepascal.org/) 3.2.2
 
 Build commands:
 ```
@@ -30,7 +30,7 @@ strip.exe -s -x spcplay.exe
 
 ### Using Borland Delphi
 
-*:: Required v2.18.0 - v2.20.0 ::*
+*:: Target v2.18.0 - v2.20.0 ::*
 
 Required software for build:
 * Borland Delphi 6 UP2 RTL3
@@ -45,11 +45,11 @@ dcc32.exe spcplay.dpr
 
 ### Using Microsoft Visual C++ (i386/x86 build)
 
-*:: Required v2.18.0+ ::*
+*:: Target v2.18.0+ ::*
 
 Required software for build:
 * Microsoft Visual C++ 6.0 Service Pack 6
-* [Netwide Assembler](https://www.nasm.us/) 2.10.09+
+* [Netwide Assembler](https://www.nasm.us/) 2.10.09 - 2.16.03
 
 Build commands:
 ```
@@ -64,11 +64,11 @@ link.exe @option\snesapu-link.txt
 
 ### Using Free Pascal (amd64/x86_64 build)
 
-*:: Required v2.21.4+ ::*
+*:: Target v2.21.4+ ::*
 
 Required software for build:
-* [Free Pascal](https://www.freepascal.org/) 3.2.2 (AMD64/Intel 64/x86_64)
-* [Netwide Assembler](https://www.nasm.us/) 2.10.09+
+* [Free Pascal](https://www.freepascal.org/) 3.2.2
+* [Netwide Assembler](https://www.nasm.us/) 2.10.09 - 2.16.03
 
 Build commands:
 ```
@@ -81,6 +81,17 @@ strip.exe -s -x snesapu_amd64.dll
 ```
 
 ### If ERROR 104 occurs when started SPCPLAY
+
+*:: Target v2.21.4+ ::*
+
+Found a way to force the alignment to 256, so adjustments are expected to be unnecessary in future versions.  
+If you would like to try it out, please modify the following section and build the project.
+
+DSP.asm:
+```diff
+-   resb    DSP_ALIGN                                                           ;Force page alignment
++   ALIGN  256, DB  0                                                           ;Force page alignment
+```
 
 *:: Target v2.20.5 - v2.21.3 ::*
 
@@ -98,15 +109,4 @@ Build will be successful when the address of "_mix" ends with `00`.
 ```
  0002:00123300       _mix                       10130300     DSP.obj
             ⬆️                                       ⬆️
-```
-
-*:: Target v2.21.4+ ::*
-
-Found a way to force the alignment to 256, so adjustments are expected to be unnecessary in future versions.  
-If you would like to try it out, please modify the following section and build the project.
-
-DSP.asm:
-```diff
--   resb    DSP_ALIGN                                                           ;Force page alignment
-+   ALIGN  256, DB  0                                                           ;Force page alignment
 ```
