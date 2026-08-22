@@ -43,13 +43,13 @@ dcc32.exe spcplay.dpr
 
 ## SNESAPU.DLL
 
-### Using Microsoft Visual C++
+### Using Microsoft Visual C++ (i386/x86 build)
 
 *:: Required v2.18.0+ ::*
 
 Required software for build:
-  * Microsoft Visual C++ 6.0 Service Pack 6
-  * [Netwide Assembler](https://www.nasm.us/) 2.10.09
+* Microsoft Visual C++ 6.0 Service Pack 6
+* [Netwide Assembler](https://www.nasm.us/) 2.10.09+
 
 Build commands:
 ```
@@ -62,11 +62,22 @@ cl.exe @option\snesapu-cl.txt
 link.exe @option\snesapu-link.txt
 ```
 
-For 3rd-party players:
+### Using Free Pascal (amd64/x86_64 build)
+
+*:: Required v2.21.4+ ::*
+
+Required software for build:
+* [Free Pascal](https://www.freepascal.org/) 3.2.2 (AMD64/Intel 64/x86_64)
+* [Netwide Assembler](https://www.nasm.us/) 2.10.09+
+
+Build commands:
 ```
-copy /y thirdparty\* .
-  : (nasm, rc, cl)
-link.exe @option\snesapu-3rd-link.txt
+nasm.exe -D WIN64 -D STDCALL -O2 -w-macro-params -f win64 -o SPC700.obj SPC700.asm
+nasm.exe -D WIN64 -D STDCALL -O2 -w-macro-params -f win64 -o DSP.obj DSP.asm
+nasm.exe -D WIN64 -D STDCALL -O2 -w-macro-params -f win64 -o APU.obj APU.asm
+windres.exe -l 0x411 -D "NDEBUG" -i version.rc -o version.res
+fpc.exe -Px86_64 -Twin64 -vewin -osnesapu_amd64.dll snesapu_amd64.dpr
+strip.exe -s -x snesapu_amd64.dll
 ```
 
 ### If ERROR 104 occurs when started SPCPLAY
@@ -97,5 +108,5 @@ If you would like to try it out, please modify the following section and build t
 DSP.asm:
 ```diff
 -   resb    DSP_ALIGN                                                           ;Force page alignment
-+   ALIGN   256, db 0                                                           ;Force page alignment
++   ALIGN  256, DB  0                                                           ;Force page alignment
 ```
