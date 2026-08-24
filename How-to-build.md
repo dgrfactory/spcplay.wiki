@@ -9,8 +9,8 @@ The following variable strings are included in codes:
 |`$YEAR`|Current year|`2024`|
 |`$DSP_ALIGN`|*(v2.20.5 - v2.21.3)* Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
 
-These variables are not automatically replaced, so please replace them yourself.  
-I recommend copying the files and replacing them automatically with a batch file.
+These variables are not automatically replaced, so please replace them manually.  
+It is recommended to copy the files and automate the replacement process using a batch file.
 
 ## SPCPLAY.EXE
 
@@ -84,8 +84,8 @@ strip.exe -s -x snesapu_amd64.dll
 
 *:: Target v2.21.4+ ::*
 
-Found a way to force the alignment to 256, so adjustments are expected to be unnecessary in future versions.  
-If you would like to try it out, please modify the following section and build the project.
+A method has been found to enforce 256-byte alignment, so manual adjustments are expected to be unnecessary in future versions.  
+If you would like to try this feature early, please modify the following section and build the project.
 
 DSP.asm:
 ```diff
@@ -95,6 +95,7 @@ DSP.asm:
 
 *:: Target v2.20.5 - v2.21.3 ::*
 
+ERROR 104 is a memory map error. SPCPLAY has stopped SNESAPU operations for safety reasons.In this state, the address of a specific variable is invalid, which could lead to memory leaks and buffer overflows.Depending on your environment or build configuration, you may need to adjust the memory map.
 ERROR 104 is a memory map error, SPCPLAY has stopped the operation of SNESAPU for safety reasons.  
 In this state, the address to a certain variable is invalid, which could lead to memory-leak and buffer-overflow.  
 Depending on the environment or builder state, you may need to adjust memory map.
