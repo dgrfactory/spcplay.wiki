@@ -1,22 +1,22 @@
 ## Features
 
-The SNESAPU published here is based on v2.0 by [Alpha-II Productions](https://www.alpha-ii.com) with various improvements and customizations, some features are ported from v3.0.  
-Modern emulators can perfectly reproduce the actual device, but the SNESAPU is not bit-perfect and not cycle-perfect.  
-Instead, this library provides high-quality sound output and especially appealing to those who enjoy listening to SPC music.
+The SNESAPU library published here is based on v2.0 by [Alpha-II Productions](https://www.alpha-ii.com), with various improvements, customizations, and some features ported from v3.0.  
+While modern emulators can perfectly reproduce the actual device, SNESAPU is neither bit-perfect nor cycle-perfect.  
+Instead, this library focuses on high-quality sound output and is especially appealing to those who enjoy listening to SPC music.
 
-* 32-bits floating point processing in DSP.
-  * SNESAPU's DSP delivers sound quality that exceeds that of the actual device.
+* 32-bit floating-point processing in the DSP.
+  * SNESAPU's DSP delivers sound quality that exceeds that of the actual hardware.
 * Prevents noise caused by continuous volume changes.
-  * "Spirit of the Night" of "Secret of Mana" songs will come out beautiful especially.
+  * The song "Spirit of the Night" from "Secret of Mana" sounds exceptionally beautiful.
 * Extensive DSP customization options.
-  * Change speed/pitch, channel mute, disable echo/surround/FIR/pitch modulation, etc.
-* 8-points Sinc interpolation.
-  * Backported from v3.0, sound is as clear as a CD without the muffled sound of the actual device.
-* Low-pass filter with the same cut-off frequency, and noise generator as in the actual device.
-  * It improves compatibility with the actual machine, and creates an analog feel output.
-* [Script700](#compatible-script700-support) compatible function.
-  * For example, can play SPC files of "PuyoPuyo" series without applying the patch.
-* Other, many new features and improvements.
+  * Change speed/pitch, mute channels, disable echo/surround/FIR/pitch modulation, and more.
+* 8-point Sinc interpolation.
+  * Backported from v3.0, providing audio as clear as a CD without the muffled output of the actual hardware.
+* Low-pass filter with the same cut-off frequency and noise generator as the actual device.
+  * It improves compatibility with the actual hardware and gives the output an analog feel.
+* [Script700](#compatible-script700-support) compatible functions.
+  * For example, it can play SPC files from the "Puyo Puyo" series without applying a patch.
+* Many other new features and improvements.
 
 ## How to emulate
 
@@ -38,17 +38,16 @@ See [APU.h](https://github.com/dgrfactory/spcplay/blob/main/snesapu.dll/APU.h), 
 
 ## Compatible Script700 support
 
-The **Script700** is an assistance script of SPC700 used in Japan.  
-Some songs (ex. "PuyoPuyo" series, "RPG tsukuru 2", "Furai no shiren", etc.) are not played simply by saving an SPC.  
-Because SNES main CPU transfers additional data in real time.  
-If used the Script700, these special SPCs can be played correctly by mimicking main CPU instructions.
+**Script700** is an auxiliary script for the SPC700 widely used in Japan.  
+Some songs (e.g., from the "Puyo Puyo" series, "RPG Tsukuru 2", and "Furai no Shiren") cannot be played simply by saving an SPC file, because the SNES main CPU transfers additional data in real time.  
+By using Script700, these special SPCs can be played correctly by mimicking the main CPU's instructions.
 
-For using the Script700 in the SNES SPC700 Player, save a code of the Script700 to a file with same name as the SPC file, and change extension to "700".  
-For example, if you want to apply the Script700 to "sample.spc", write a code in "sample.700".  
-If you want to apply the Script700 for all SPC files in a folder at once, write script in the "65816.700" file instead.
+To use Script700 in the SNES SPC700 Player, save the Script700 code to a file with the same name as the SPC file, and change the extension to `.700`.  
+For example, if you want to apply Script700 to `sample.spc`, save the code in `sample.700`.  
+If you want to apply Script700 to all SPC files in a folder at once, save the script in a file named `65816.700` instead.
 
-Now, here is the script to correctly play an SPC of "PuyoPuyo" series.  
-If you write this in the "65816.700" file, you will be able to play it without patching all SPC files.
+Here is the script to enable correct playback for the "Puyo Puyo" series.  
+Simply add this code to your `65816.700` file to play all compatible SPCs without any file patching.
 ```
         m       0       w0      ;Read value from port[0], copy to work[0]
 :001    w       16661           ;Wait 16661 clocks
@@ -58,13 +57,13 @@ If you write this in the "65816.700" file, you will be able to play it without p
         e                       ;End of script
 ```
 
-There are many scripts that can be adapted to each game.  
-[KUROHANE Works](https://kurohane.net) has made a summary page for the list of known the Script700.  
+Many other scripts are available for specific games.  
+[KUROHANE Works](https://kurohane.net) provides a summary page containing a list of known Script700 scripts.  
 See also: [About special SPC](https://kurohane.net/spc) (in Japanese)
 
-For coding the Script700, provided an extension plugin for VSCode.  
-This extension provides functions such as instruction highlighting.  
-Summary of Script700 syntax is provided below, but please see the extension's help for more details.  
+A VSCode extension is available for writing Script700 code.  
+This extension provides features such as syntax highlighting.  
+A summary of Script700 syntax is provided below, but please refer to the extension's help documentation for more details.  
 See also: [Script700 Helper](https://marketplace.visualstudio.com/items?itemName=dgrfactory.script700-helper)
 
 To use the Script700 with SNESAPU alone, use the following API:  
@@ -73,7 +72,7 @@ To use the Script700 with SNESAPU alone, use the following API:
 
 ### Script700 syntax
 
-Script700 has 3 areas with different roles, which are divided with the `e` command.
+Script700 consists of three areas with different functions, which are divided by the `e` command.
 
 ```
 ; --- Script commands area ---
@@ -184,10 +183,10 @@ lr                            ; l  + r            (v command only)
 
 ## APU communication support using parallel (LPT) port
 
-\*\* *Now obsolete method, parallel port is not equipped on most modern computers, but you can try it if you have the materials.* \*\*
+\*\* *Although this is now an obsolete method, and parallel ports are not found on most modern computers, you can still try it if you have the necessary hardware.* \*\*
 
-This improved SNESAPU.DLL supports data transfer to SHVC-SOUND using parallel port.  
-Refer to the following pages for electronic circuits for transfer.  
+This improved version of SNESAPU.DLL supports data transfer to the SHVC-SOUND unit via a parallel port.  
+Please refer to the following pages for the required schematic and wiring diagrams.  
 See also: [Snes APU on a PC](https://www.raphnet.net/electronique/snes_apu/snes_apu_en.php)
 
 To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNESAPU in the following order:
@@ -212,11 +211,11 @@ To transfer data, install "GiveIO" or "InpOut32" first, and call APIs of the SNE
 
 \*\* *Sadly, G.I.M.I.C production has ended in 2024 summer.* \*\*
 
-In Japan, there is Dojin hardware called [G.I.M.I.C](https://gimic.jp) which operates a retro music chip and outputs high quality sound.
+In Japan, there is an indie hardware project called [G.I.M.I.C](https://gimic.jp), which controls retro music chips to output high-quality sound.  
 
-This device with [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E) can output real SNES music.  
-In addition, it supports optical output and can extract sound from SNES without degradation.
+This device, when equipped with the [GMC-SPC2 module](https://gimic.jp/index.php?GMC-SPC2%E8%AA%AC%E6%98%8E), can output authentic SNES audio.  
+Furthermore, it supports optical output, allowing for lossless digital audio extraction directly from the SNES sound source.
 
-This improved SNESAPU.DLL supports SPC playing using G.I.M.I.C and fast transfer.  
-Transfer time of is about 1.7 seconds, because unique boot code increases transfer capacity 3 times.  
-Since the memory used for echo is cleared to 0 in advance, loud noise is not generated at the start of playing.
+This improved version of SNESAPU.DLL supports SPC playback via G.I.M.I.C with high-speed data transfer.  
+The transfer time is approximately 1.7 seconds, as a unique boot code increases the transfer speed threefold.  
+Since the memory used for echo processing is cleared to zero in advance, sudden loud bursts of noise are prevented at the beginning of playback.
