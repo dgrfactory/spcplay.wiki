@@ -95,10 +95,10 @@ DSP.asm:
 
 *:: Target v2.20.5 - v2.21.3 ::*
 
-ERROR 104 is a memory map error. SPCPLAY has stopped SNESAPU operations for safety reasons.In this state, the address of a specific variable is invalid, which could lead to memory leaks and buffer overflows.Depending on your environment or build configuration, you may need to adjust the memory map.
-ERROR 104 is a memory map error, SPCPLAY has stopped the operation of SNESAPU for safety reasons.  
-In this state, the address to a certain variable is invalid, which could lead to memory-leak and buffer-overflow.  
-Depending on the environment or builder state, you may need to adjust memory map.
+ERROR 104 is a memory map error.  
+SPCPLAY has stopped SNESAPU operations for safety reasons.  
+In this state, the address of a specific variable is invalid, which could lead to memory leaks and buffer overflows.  
+Depending on your environment or build configuration, you may need to adjust the memory map.
 
 How to fix:
 1. Change `$DSP_ALIGN` variable to `0`, `64`, `128`, or `192`, and rebuild.
