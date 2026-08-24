@@ -163,8 +163,8 @@ Please set the following in the "Settings" menu:
 
 ## How to output as high quality sound as possible
 
-By changing the following settings, the sound will not be the same as the actual device, but it will be higher quality.  
-Try the following to suit your taste in the "Settings" menu:
+Changing the following settings may deviate from the actual device's sound, but it will deliver higher quality.  
+Please adjust the following options in the "Settings" menu to suit your preference:
 
 * Bit : 32-Bit (float)
   * Output results of SNESAPU's DSP processing without degradation.
@@ -184,17 +184,17 @@ Try the following to suit your taste in the "Settings" menu:
 
 ✅ON:
 * Echo processing is closer to the actual device.
-* The FIR filter is emulated in 16-bit equivalent range, and enabled overdrive effect.
-* Writes the result of echo processing to the 64KB RAM.
-* Audio data is created at 32kHz and then upsampled.
-* If you want to test your SPC for the purpose of having it play on the actual device, recommended to turn ✅ON.
+* The FIR filter is emulated in a 16-bit equivalent range, which enables the overdrive effect.
+* The result of echo processing is written to the 64KB RAM.
+* Audio data is generated at 32kHz and then upsampled.
+* If you want to test your SPC files for playback on the actual device, it is recommended to turn this ✅ON.
 
 🟥OFF:
-* The FIR filter is emulated in 17-bit equivalent range, and prevents sound distortion.
-* Prevents the sound from cracking when volume becomes too loud during the echo processing.
-* Overdrive effect with FIR does not work.
-* Upsampled immediately after BRR restoration.
-* If you are not concerned about reproducing the same sound as the actual device, and want higher sound quality, recommended to turn 🟥OFF.
+* The FIR filter is emulated in a 17-bit equivalent range, which prevents sound distortion.
+* It prevents audio clipping when the volume becomes too loud during echo processing.
+* The overdrive effect via the FIR filter does not work.
+* Audio data is upsampled immediately after BRR restoration.
+* If you are not concerned about reproducing the exact sound of the actual device and want higher sound quality, it is recommended to turn this 🟥OFF.
 
 ## Error codes
 
@@ -226,11 +226,11 @@ Try the following to suit your taste in the "Settings" menu:
 *:: Required v2.21.0+ ::*
 
 This command performs basic external operations on SPCPLAY.  
-You can calling a function in one step by creating a shortcut or registering in a launcher.
+You can call a function in a single step by creating a shortcut or registering it with a launcher.
 
 Notes:
-* You must start SPCPLAY before executing this command because to operate an already running application.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+* You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
+* Running from the command line is a simple feature intended for debugging purposes. If the command is incorrect, it will be ignored.
 
 Usages:
 ```shell
@@ -260,19 +260,19 @@ This command saves the performance (waveform data) of an SPC file to an uncompre
 You can save a separate .wav file for each channel.
 
 Notes: (*v2.21.0 - v2.21.2*)
-* You must start SPCPLAY before executing this command because to operate an already running application.
-* If target .wav file already exists, nothing is done. Use `-f` option to overwrite force.
-* SPCPLAY is a GUI application, so control is returned before processing is completed when you execute a command.  
-  Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
-* SNESAPU cannot perform playback and output .wav file at the same time because it is a single instance design.
+* You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
+* If the target `.wav` file already exists, the command will do nothing. Use the `-f` option to force overwrite.
+* Since SPCPLAY is a GUI application, control returns immediately before the process completes.  
+  To wait for completion (e.g., in a batch file), prefix the command with `start /wait`.
+* SNESAPU cannot perform playback and `.wav` output simultaneously due to its single-instance design.
 
 Notes: (*v2.21.3+*)
-* If SPCPLAY is already running, will output in GUI mode. If not running, will output in CUI mode.  
-  SPCPLAY cannot be started while outputting a WAVE file in CUI mode.
-* If target .wav file already exists, nothing is done. Use `-f` option to overwrite force.
-* SPCPLAY is a GUI application, so control is returned before processing is completed when you execute a command.  
-  Therefore, add `start /wait` to the beginning of a command to wait for the process to complete.
-* SNESAPU cannot perform playback and output .wav file at the same time because it is a single instance design.
+* If SPCPLAY is already running, it will output in GUI mode. If it is not running, it will output in CUI mode.  
+  Note that SPCPLAY cannot be started while outputting a WAVE file in CUI mode.
+* If the target `.wav` file already exists, the command will do nothing. Use the `-f` option to force overwrite.
+* Since SPCPLAY is a GUI application, control returns immediately before the process completes.  
+  To wait for completion (e.g., in a batch file), prefix the command with `start /wait`.
+* SNESAPU cannot perform playback and `.wav` output simultaneously due to its single-instance design.
 
 Usage:
 ```shell
@@ -311,8 +311,8 @@ start /wait spcplay.exe -wav -v 150 sample.spc
 
 Advanced usage:  
 **1.**  
-Batch (.bat file) to create 8 `.wav` files, one for each channel.  
-*(v2.21.3+)* The first 2 lines (`start`, `timeout`) can be omitted. If omitted, will run in CUI mode.
+Example batch file (`.bat`) to create 8 separate `.wav` files, one for each channel.  
+*(v2.21.3+)* The first 2 lines (`start`, `timeout`) can be omitted. If omitted, the application will run in CUI mode.
 ```batch
 start spcplay.exe
 timeout 1
@@ -320,8 +320,8 @@ FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%
 ```
 
 **2.**  
-Batch (.bat file) to create `.wav` files from all `.spc` under `spc_folder` folder.  
-*(v2.21.3+)* The first 2 lines (`start`, `timeout`) can be omitted. If omitted, will run in CUI mode.
+Example batch file (`.bat`) to create `.wav` files from all `.spc` files within the `spc_folder`.  
+*(v2.21.3+)* The first 2 lines (`start`, `timeout`) can be omitted. If omitted, the application will run in CUI mode.
 ```batch
 start spcplay.exe
 timeout 1
@@ -332,12 +332,12 @@ FOR %%F IN (spc_folder\*.spc) DO start /wait spcplay.exe -wav "%%F"
 
 *:: Required v2.21.0+ ::*
 
-This command temporarily stops the opcode processing of SPC700 at a specific address.  
-You can pause the operation just before execute specific instruction by using a breakpoint, which is useful for debugging SPC.
+This command temporarily stops the instruction execution of the SPC700 at a specific address.  
+By using a breakpoint, you can pause operation just before executing a specific instruction, which is useful for debugging SPC files.
 
 Notes:
-* You must start SPCPLAY and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+* You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
+* Running from the command line is a simple feature intended for debugging purposes. If the command is incorrect, it will be ignored.
 
 Usages:
 ```shell
@@ -375,12 +375,12 @@ spcplay.exe -bp -u $0F8C
 
 *:: Required v2.21.0+ ::*
 
-This command force changes the DSP register value to a different value.  
-You can check how the sound is output by changing the DSP register, which is useful for debugging SPC.
+This command forcibly changes the DSP register value to a different value.  
+By modifying the DSP registers, you can test how the sound output changes, which is useful for debugging SPC files.
 
 Notes:
-* You must start SPCPLAY and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+* You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
+* Running from the command line is a simple feature intended for debugging purposes. If the command is incorrect, it will be ignored.
 
 Usages:
 ```shell
@@ -407,11 +407,11 @@ spcplay.exe -dsp -u $00
 *:: Required v2.21.0+ ::*
 
 This command writes a specific value to an SPC700 port.  
-You can calling SPC driver functions, such as playing sound effects while playing music.
+You can call SPC driver functions, such as triggering sound effects during music playback.
 
 Notes:
-* You must start SPCPLAY and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+* You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
+* Running from the command line is a simple feature intended for debugging purposes. If the command is incorrect, it will be ignored.
 
 Usages:
 ```shell
@@ -439,12 +439,12 @@ spcplay.exe -port -t 0=$2A
 
 *:: Required v2.21.3+ ::*
 
-This command force a specific voice source number to be muted.  
-You can listen to specific voices within a complex pipeline that sequentially uses available channels.
+This command forcibly mutes a specific voice source number.  
+This allows you to isolate and listen to specific voices, even within a complex pipeline that sequentially allocates available channels.
 
 Notes:
-* You must start SPCPLAY and play an SPC before executing this command.
-* Running from the command-line is a simple feature intended for debugging purposes. If command is incorrect, nothing is done.
+* You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
+* Running from the command line is a simple feature intended for debugging purposes. If the command is incorrect, it will be ignored.
 
 Usages:
 ```shell
