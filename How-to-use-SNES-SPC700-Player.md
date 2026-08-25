@@ -256,8 +256,8 @@ spcplay.exe -rand
 
 *:: Required v2.21.0+ ::*
 
-This command saves the performance (waveform data) of an SPC file to an uncompressed wave (.wav) file.  
-You can save a separate .wav file for each channel.
+This command saves the performance (waveform data) of an SPC file to an uncompressed wave (`.wav`) file.  
+You can save a separate `.wav` file for each channel.
 
 Notes: (*v2.21.0 - v2.21.2*)
 * You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
