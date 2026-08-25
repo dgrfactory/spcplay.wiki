@@ -76,6 +76,9 @@ The above steps may work around this problem, but the resulting sound will diffe
 If this problem does not occur on the actual hardware, or if the song is from a commercial game title, it may be a bug in SPCPLAY.  
 I would appreciate it if you could [report the issue](https://github.com/dgrfactory/spcplay/issues).
 
+However, please note that SNESAPU is not cycle-perfect.  
+Therefore, I may be unable to accommodate requests involving timing-related issues, I ask for your understanding in such cases.
+
 ### Why can other players play fine?
 
 The SNES DSP is originally designed for 16-bit audio at 32kHz, and its internal DSP data is stored in the 64KB RAM.  
