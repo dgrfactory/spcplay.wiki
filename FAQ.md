@@ -125,7 +125,7 @@ Currently, false positive detections have been confirmed with the following vend
 
 Fortunately, some vendors provide a false positive reporting page.  
 I plan to submit reports for stable versions, but please note that I will not do so for BETA releases.  
-It typically takes about a week from submitting a false positive report until the results are received, meaning the stable release will be delayed accordingly.
+It typically takes a few days from submitting a false positive report until the results are received, meaning the stable release will be delayed accordingly.
 
 ### Are there any other reliable alternatives?
 
@@ -184,7 +184,7 @@ timeout 1
 FOR %%I IN (1 2 3 4 5 6 7 8) DO start /wait spcplay.exe -wav -s %%I -o output-%%I.wav input.spc
 ```
 
-\* *(v2.21.3+) The first 2 lines (`start` and `timeout`) can be omitted. If omitted, it will run in CUI mode.*  
+\* *(v2.21.3+) The first 2 lines (`start`, `timeout`) can be omitted. If omitted, the application will run in CUI mode.*  
 \*\* *The method using SPCCMD.EXE is **deprecated**. Please update SPCPLAY.EXE to v2.21.0 or newer and use the command-line options of SPCPLAY instead.* \*\*
 
 ## I want to display in dark theme.
