@@ -72,9 +72,9 @@ Required software for build:
 
 Build commands:
 ```
-nasm.exe -D WIN64 -O2 -w-macro-params -f win64 -o SPC700.obj SPC700.asm
-nasm.exe -D WIN64 -O2 -w-macro-params -f win64 -o DSP.obj DSP.asm
-nasm.exe -D WIN64 -O2 -w-macro-params -f win64 -o APU.obj APU.asm
+nasm.exe -D WIN64 -D WIN32 -O2 -w-macro-params -f win64 -o SPC700.obj SPC700.asm
+nasm.exe -D WIN64 -D WIN32 -O2 -w-macro-params -f win64 -o DSP.obj DSP.asm
+nasm.exe -D WIN64 -D WIN32 -O2 -w-macro-params -f win64 -o APU.obj APU.asm
 windres.exe -l 0x411 -D "NDEBUG" -i version.rc -o version.res
 fpc.exe -Px86_64 -Twin64 -vewin -osnesapu_amd64.dll snesapu_amd64.dpr
 strip.exe -s -x snesapu_amd64.dll
