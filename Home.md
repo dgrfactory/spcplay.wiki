@@ -42,10 +42,11 @@ Classic Theme on Windows 10
 ## Supported OS
 
 *Latest stable version:*
-* x86 Windows XP SP2+, Vista, 7, 8, 8.1, 10
-* x64 Windows Vista, 7, 8, 8.1, 10, 11
+* i386/x86: Windows XP SP2+, Vista, 7, 8, 8.1, 10
+* amd64/x86_64: Windows Vista, 7, 8, 8.1, 10, 11
 
-\* *Runs on WOW64 on x64 environments. There are currently no plans to release a native x64 version.*  
+\* *Runs on WOW64 on amd64 environments. There are currently no plans to release a native x64 version (excluding SNESAPU.DLL).*  
+\* *It has not been tested in arm64/aarch64 environments equipped with ARM-based CPUs.*  
 \* *It may also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but operation is NOT guaranteed. Use at your own risk.*
 
 ## Documents
