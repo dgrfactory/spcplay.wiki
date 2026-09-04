@@ -122,9 +122,13 @@ For independent developers, these false positives are a persistent challenge.
 
 Currently, false positive detections have been confirmed with the following vendors:
 * Bkav Pro (detected: `W32.AIDetectMalware`)
+  * Typically, simply rebuilding to change the binary's hash value eliminates false positives.
 * McAfee Scanner (detected: `Ti!************`, example: `Ti!F93C6AC02DC2`)
+  * Typically, simply rebuilding to change the binary's hash value eliminates false positives.
 * Microsoft (detected: `Trojan:Win32/Wacatac.*!ml`)
+  * Rescanning the file on VirusTotal 48 hours after the initial detection often shows that the false positive has been cleared.
 * SecureAge (detected: `Malicious`)
+  * As a general rule, reporting the false positive to SecureAge is required, and resolution takes at least 72 hours.
 
 Fortunately, some vendors provide a false positive reporting page.  
 I plan to submit reports for stable versions, but please note that I will not do so for BETA releases.  
