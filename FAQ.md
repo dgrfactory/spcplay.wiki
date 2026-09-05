@@ -131,8 +131,8 @@ Currently, false positive detections have been confirmed with the following vend
   * As a general rule, reporting the false positive to SecureAge is required, and resolution takes at least 72 hours.
 
 Fortunately, some vendors provide a false positive reporting page.  
-I plan to submit reports for stable versions, but please note that I will not do so for BETA releases.  
-It typically takes a few days from submitting a false positive report until the results are received, meaning the stable release will be delayed accordingly.
+For the STABLE version, I wait for vendor approval after reporting false positives. It typically takes a few days from submitting a false positive report until the results are received, meaning the stable release will be delayed accordingly.  
+However, for the BETA version, I may release it immediately after reporting without waiting for results. If you are concerned about false positives, please wait until they are resolved or use the stable version.
 
 ### Are there any other reliable alternatives?
 
