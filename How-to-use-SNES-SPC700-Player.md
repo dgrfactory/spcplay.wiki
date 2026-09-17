@@ -200,7 +200,7 @@ Please adjust the following options in the "Settings" menu to suit your preferen
 
 |Code|Cause|Solution|
 |----|-----|--------|
-|101|SNESAPU.DLL is broken or not DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|101|SNESAPU.DLL is broken or not x86 DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>Also, please use the x86 version of SNESAPU.DLL (the x64 version cannot be used).|
 |102|Some APIs are unavailable|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |103|Version mismatch|Please use the same version of SPCPLAY.EXE and SNESAPU.DLL.|
 |104|SNESAPU.DLL has memory map error|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).<br>If you have built yourself, see ["If ERROR 104 occurs when started SPCPLAY"](https://github.com/dgrfactory/spcplay/wiki/How-to-build#if-error-104-occurs-when-started-spcplay) section.|
