@@ -7,7 +7,7 @@ Instead, this library focuses on high-quality audio output and a wide range of c
 * 32-bit floating-point processing in the DSP.
   * SNESAPU's DSP delivers sound quality that exceeds that of the actual hardware.
 * Implementation in pure assembly code.
-  * Floating-point operation results do not change due to compiler optimization or the addition of code.
+  * The results of floating-point calculations (output waveform data) are not affected by the compiler implementation or version.
 * Prevents noise caused by continuous volume changes.
   * The song "Spirit of the Night" from "Secret of Mana" sounds exceptionally beautiful.
 * Extensive DSP customization options.
