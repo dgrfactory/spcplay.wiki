@@ -1,7 +1,7 @@
 ## Features
 
 The SNESAPU library published here is based on v2.0 by [Alpha-II Productions](https://www.alpha-ii.com), with various improvements, customizations, and some features ported from v3.0.  
-While modern emulators can perfectly reproduce the actual device, SNESAPU is neither bit-perfect nor cycle-perfect.  
+While modern emulators can perfectly reproduce the actual device, SNESAPU is neither bit-perfect nor cycle-perfect, because it was implemented based on black-box testing.  
 Instead, this library focuses on high-quality audio output and a wide range of customization options, making it particularly appealing to those who enjoy listening to SPC music.
 
 * 32-bit floating-point processing in the DSP.
