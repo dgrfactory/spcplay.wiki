@@ -123,6 +123,8 @@ For independent developers, these false positives are a persistent challenge.
 Currently, false positive detections have been confirmed with the following vendors:
 * Bkav Pro (detected: `W32.AIDetectMalware`)
   * Typically, simply rebuilding to change the binary's hash value eliminates false positives.
+* DeepInstinct (detected: `MALICIOUS`)
+  * Typically, simply rebuilding to change the binary's hash value eliminates false positives.
 * McAfee Scanner (detected: `Ti!************`, example: `Ti!F93C6AC02DC2`)
   * Typically, simply rebuilding to change the binary's hash value eliminates false positives.
 * Microsoft (detected: `Trojan:Win32/Wacatac.*!ml`)
