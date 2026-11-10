@@ -45,7 +45,7 @@ Classic Theme on Windows 10
 * i386/x86: Windows XP SP2+, Vista, 7, 8, 8.1, 10
 * amd64/x86_64: Windows Vista, 7, 8, 8.1, 10, 11
 
-\* *Runs on WOW64 on amd64 environments. There are currently no plans to release a native x64 version (excluding SNESAPU.DLL).*  
+\* *SPCPLAY runs via WOW64 on amd64/x86_64 systems, and there are no plans to release an x64 version. However, an x64 version of SNESAPU is already available.*  
 \* *It has not been tested in arm64/aarch64 environments equipped with ARM-based CPUs.*  
 \* *It may also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but operation is NOT guaranteed. Use at your own risk.*
 
