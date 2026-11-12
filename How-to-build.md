@@ -7,7 +7,6 @@ The following variable strings are included in codes:
 |`$CAP_FILE_VER`|File version|`2.0.0.0`|
 |`$CAP_PRODUCT_VER`|Product version|`2.0.0`|
 |`$YEAR`|Current year|`2024`|
-|`$DSP_ALIGN`|*(v2.20.5 - v2.21.3)* Align adjustment of DSP memory address<br>Details: [If ERROR 104 occurs when started SPCPLAY](#if-error-104-occurs-when-started-spcplay)|`0`|
 
 These variables are not automatically replaced, so please replace them manually.  
 It is recommended to copy the files and automate the replacement process using a batch file.
@@ -82,17 +81,6 @@ strip.exe -s -x snesapu_x64.dll
 
 ### If ERROR 104 occurs when started SPCPLAY
 
-*:: Target v2.21.4+ ::*
-
-A method has been found to enforce 256-byte alignment, so manual adjustments are expected to be unnecessary in future versions.  
-If you would like to try this feature early, please modify the following section and build the project.
-
-DSP.asm:
-```diff
--   resb    DSP_ALIGN                                                           ;Force page alignment
-+   ALIGN  256, DB  0                                                           ;Force page alignment
-```
-
 *:: Target v2.20.5 - v2.21.3 ::*
 
 ERROR 104 is a memory map error.  
@@ -100,13 +88,15 @@ SPCPLAY has stopped SNESAPU operations for safety reasons.
 In this state, the address of a specific variable is invalid, which could lead to memory leaks and buffer overflows.  
 Depending on your environment or build configuration, you may need to adjust the memory map.
 
-How to fix:
-1. Change `$DSP_ALIGN` variable to `0`, `64`, `128`, or `192`, and rebuild.
-2. Change this value to other until the ERROR 104 does not occur.
+**How to fix:** Edit the following in `DSP.asm`
+```diff
+-   resb    DSP_ALIGN                                                           ;Force page alignment
++   ALIGN  256, DB  0                                                           ;Force page alignment
+```
 
 The builder may generate a map file.  
-If "SNESAPU.map" file output to the "Release" folder after built, this will give you a hint.  
-Build will be successful when the address of "_mix" ends with `00`.
+If `SNESAPU.map` file output to the `Release` folder after built, this will give you a hint.  
+Build will be successful when the address of `_mix` ends with `00`.
 ```
  0002:00123300       _mix                       10130300     DSP.obj
             ⬆️                                       ⬆️
