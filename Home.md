@@ -41,13 +41,29 @@ Classic Theme on Windows 10
 
 ## Supported OS
 
-*Latest stable version:*
+Latest stable version:
 * i386/x86: Windows XP SP2+, Vista, 7, 8, 8.1, 10
 * amd64/x86_64: Windows Vista, 7, 8, 8.1, 10, 11
 
-\* *SPCPLAY runs via WOW64 on amd64/x86_64 systems, and there are no plans to release an x64 version. However, an x64 version of SNESAPU is already available.*  
-\* *It has not been tested in arm64/aarch64 environments equipped with ARM-based CPUs.*  
-\* *It may also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but operation is NOT guaranteed. Use at your own risk.*
+Notes:
+* *SPCPLAY runs via WOW64 on amd64/x86_64 systems, and there are no plans to release an x64 version. However, an x64 version of SNESAPU is already available.*  
+* *It has not been tested in arm64/aarch64 environments equipped with ARM-based CPUs.*  
+* *It may also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but operation is NOT guaranteed. Use at your own risk.*
+
+## Design Philosophy
+
+The design philosophy behind this SPC player (a front-end for SNESAPU) is as follows:
+
+1. Balancing "High Functionality" and "Simplicity" for SNESAPU:  
+   The player focuses on fully utilizing the native capabilities and expressive power of the SNESAPU playback engine.  
+   At the same time, features unrelated to playing and listening to SPC files are intentionally omitted to maintain instant startup, low memory usage, and intuitive operation.
+
+2. High Compatibility and Lightweight Performance via Standard APIs:  
+   This software uses only Windows' standard waveOut API for audio output and basic Win32 APIs for the user interface.  
+   As a result, it runs smoothly without extra drivers or runtimes on systems ranging from Windows XP SP2 to the latest Windows.
+
+3. Long-Term Stability:  
+   By avoiding complex dependencies on external libraries and building on standard OS foundations, the software minimizes the impact of OS upgrades and environmental changes, ensuring stable operation since development began in 2003.
 
 ## Documents
 
