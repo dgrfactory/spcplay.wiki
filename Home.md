@@ -52,18 +52,19 @@ Notes:
 
 ## Design Philosophy
 
-The design philosophy behind this SPC player (a front-end for SNESAPU) is as follows:
+SPCPLAY (a front-end for SNESAPU) is designed with the following core principles in mind:
 
-1. Balancing "High Functionality" and "Simplicity" for SNESAPU:  
-   The player focuses on fully utilizing the native capabilities and expressive power of the SNESAPU playback engine.  
-   At the same time, features unrelated to playing and listening to SPC files are intentionally omitted to maintain instant startup, low memory usage, and intuitive operation.
+1. Balancing High Functionality and Simplicity:  
+   SPCPLAY focuses on fully utilizing the native capabilities and expressive power of the SNESAPU playback engine.  
+   At the same time, features unrelated to playing and listening to SPC files are intentionally omitted to ensure fast startup, low memory usage, and straightforward operation.
 
 2. High Compatibility and Lightweight Performance via Standard APIs:  
-   This software uses only Windows' standard waveOut API for audio output and basic Win32 APIs for the user interface.  
-   As a result, it runs smoothly without extra drivers or runtimes on systems ranging from Windows XP SP2 to the latest Windows.
+   SPCPLAY uses only the standard Windows `waveOut` API for audio output and basic Win32 APIs for the user interface.  
+   As a result, it requires no additional runtime or framework installations, running lightweight and standalone across a wide range of Windows environments.
 
-3. Long-Term Stability:  
-   By avoiding complex dependencies on external libraries and building on standard OS foundations, the software minimizes the impact of OS upgrades and environmental changes, ensuring stable operation since development began in 2003.
+3. Unified Single-Window Interface:  
+   SPCPLAY intentionally avoids multiple windows and does not support full-screen mode.  
+   Free from the excessive whitespace common in modern UIs, it maintains a compact, classic design that takes up minimal screen space even when kept open continuously.
 
 ## Documents
 
