@@ -5,7 +5,7 @@ While modern emulators can perfectly reproduce the actual device, SNESAPU is nei
 Instead, this library focuses on high-quality audio output and a wide range of customization options, making it particularly appealing to those who enjoy listening to SPC music.
 
 * 32-bit floating-point processing in the DSP.
-  * SNESAPU's DSP delivers sound quality that exceeds that of the actual hardware.
+  * SNESAPU's DSP delivers sound quality that exceeds that of the actual device.
 * Implementation in pure assembly code.
   * Floating-point calculation results are stable and unaffected by compiler implementations or versions.
 * Prevents noise caused by continuous volume changes.
@@ -13,12 +13,12 @@ Instead, this library focuses on high-quality audio output and a wide range of c
 * Extensive DSP customization options.
   * Change speed/pitch, mute channels, disable echo/surround/FIR/pitch modulation, and more.
 * 8-point Sinc interpolation.
-  * Backported from v3.0, providing audio as clear as a CD without the muffled output of the actual hardware.
+  * Backported from v3.0, providing audio as clear as a CD without the muffled output of the actual device.
 * Low-pass filter with the same cut-off frequency and noise generator as the actual device.
-  * It improves compatibility with the actual hardware and gives the output an analog feel.
+  * It improves compatibility with the actual device and gives the output an analog feel.
 * [Script700](#compatible-script700-support) compatible functions.
   * For example, it can play SPC files from the "Puyo Puyo" series without applying a patch.
-* Many other new features and improvements.
+* Many other improvements and bug fixes.
 
 ## How to emulate
 
