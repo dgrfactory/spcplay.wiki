@@ -208,6 +208,7 @@ Please adjust the following options in the "Settings" menu to suit your preferen
 |117-119|Failed to initialize SPCPLAY.EXE|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |121-124|Failed to load SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
 |127-129|Failed to initialize SNESAPU.DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
+|131-139|Failed to initialize Media APIs|SPCPLAY does not work on this system.|
 |201, 202|Failed to read SPC file|Please check storage read permissions, and open again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file, opened file is not a valid SPC file.|
 |251, 252|Failed to write LST/SPC/WAV file|Please check storage write permissions, and save again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
@@ -351,6 +352,8 @@ spcplay.exe -bp -n [soft/mixed/hard]
 spcplay.exe -bp -r
 # All clear
 spcplay.exe -bp -c
+# List current settings (v2.21.4+, 'start /wait' is required)
+start /wait spcplay.exe -bp -l
 ```
 
 Stop option|SPC700|Timer|DSP
@@ -390,6 +393,8 @@ spcplay.exe -dsp [-s] <address: $00-$7F>=<value: $00-$FF> ...
 spcplay.exe -dsp -u <address: $00-$7F> ...
 # All clear
 spcplay.exe -dsp -c
+# List current settings (v2.21.4+, 'start /wait' is required)
+start /wait spcplay.exe -dsp -l
 ```
 
 Examples:
@@ -456,6 +461,8 @@ spcplay.exe -src -m <source: $00-$FF> ...
 spcplay.exe -src -c <source: $00-$FF> ...
 # All clear
 spcplay.exe -src -c
+# List current settings (v2.21.4+, 'start /wait' is required)
+start /wait spcplay.exe -src -l
 ```
 
 Examples:
