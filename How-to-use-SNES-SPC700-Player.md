@@ -208,7 +208,7 @@ Please adjust the following options in the "Settings" menu to suit your preferen
 |117-119|Failed to initialize SPCPLAY.EXE|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |121-124|Failed to load SNESAPU.DLL|Please put the SNESAPU.DLL in the same folder as SPCPLAY.EXE.<br>If does not solved, rename folder so that the path is simple alphanumeric characters.|
 |127-129|Failed to initialize SNESAPU.DLL|Please download again from [release page](https://github.com/dgrfactory/spcplay/releases).|
-|131-139|Failed to initialize Media APIs|SPCPLAY does not work on this system.|
+|131-139|Failed to initialize Media APIs|SPCPLAY does not work on this system.<br>Please download the latest version from [release page](https://github.com/dgrfactory/spcplay/releases).|
 |201, 202|Failed to read SPC file|Please check storage read permissions, and open again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
 |203|SPC format error|Please select a different file, opened file is not a valid SPC file.|
 |251, 252|Failed to write LST/SPC/WAV file|Please check storage write permissions, and save again.<br>If does not solved, rename file or folder so that the path is simple alphanumeric characters.|
