@@ -42,11 +42,12 @@ Classic Theme on Windows 10
 ## Supported OS
 
 Latest stable version:
-* i386/x86: Windows XP SP2+, Vista, 7, 8, 8.1, 10
-* amd64/x86_64: Windows Vista, 7, 8, 8.1, 10, 11
+|Package|Supported|
+|---|---|
+|i386/x86 package|32-bit: Windows XP SP2+, Vista, 7, 8, 8.1, 10<br>64-bit: Windows Vista, 7, 8, 8.1, 10, 11|
+|amd64/x64 package|64-bit: Windows 7, 8, 8.1, 10, 11|
 
 Notes:
-* *Since SPCPLAY is a 32-bit (x86) application, it runs on 64-bit (x64) systems via WOW64. Note that a native x64 version of SNESAPU is already available.*  
 * *It has not been tested in arm64/aarch64 environments equipped with ARM-based CPUs.*  
 * *It may also work on macOS/Linux with [Wine](https://www.winehq.org/) installed, but operation is NOT guaranteed. Use at your own risk.*
 
