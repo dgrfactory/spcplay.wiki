@@ -13,7 +13,7 @@ It is recommended to copy the files and automate the replacement process using a
 
 ## SPCPLAY.EXE
 
-### Using Free Pascal
+### Using Free Pascal (i386/x86 build)
 
 *:: Target v2.20.1+ ::*
 
@@ -27,7 +27,17 @@ fpc.exe -dFREEPASCAL -Pi386 -Twin32 -vewin -ospcplay.exe spcplay.dpr
 strip.exe -s -x spcplay.exe
 ```
 
-### Using Borland Delphi
+### Using Free Pascal (amd64/x64 build)
+
+*:: Target v2.21.5+ ::*
+
+Required software for build:
+* [Free Pascal](https://www.freepascal.org/) 3.2.2
+
+Build commands:
+* In preparation...
+
+### Using Borland Delphi (i386/x86 build)
 
 *:: Target v2.18.0 - v2.20.0 ::*
 
@@ -61,7 +71,7 @@ cl.exe @option\snesapu-cl.txt
 link.exe @option\snesapu-link.txt
 ```
 
-### Using Free Pascal (amd64/x86_64 build)
+### Using Free Pascal (amd64/x64 build)
 
 *:: Target v2.21.4+ ::*
 
