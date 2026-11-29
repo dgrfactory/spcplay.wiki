@@ -100,7 +100,7 @@
 
 ## Graphic indicator
 
-![SNES SPC700 Player](https://dgrfactory.jp/img/spcplay-005.png)
+![SNES SPC700 Player](https://dgrfactory.jp/img/spcplay-006.png)
 
 ### Mixer Bars
 
@@ -122,6 +122,7 @@
 * `E` : Echo ON
 * `P` : Pitch modulation ON
 * `N` : Noise ON
+* `X` : *(v2.21.5+)* Mute
 
 ## How to change settings without closing menu
 
