@@ -149,7 +149,7 @@ The default settings are adjusted to sound as similar to the actual device as po
 Please set the following in the "Settings" menu:
 
 * Channels : 2 Channels (Stereo)
-* Bit : 16-Bit
+* Bit : 16-bit
 * Sampling Rate : 32,000 Hz
 * Interpolation : SNES Gaussian Table
 * Pitch : Normal
@@ -166,7 +166,7 @@ Please set the following in the "Settings" menu:
 Changing the following settings may deviate from the actual device's sound, but it will deliver higher quality.  
 Please adjust the following options in the "Settings" menu to suit your preference:
 
-* Bit : 32-Bit (float)
+* Bit : 32-bit (float)
   * Output results of SNESAPU's DSP processing without degradation.
 * Interpolation : Sinc Function
   * Restores the original waveform as closely as possible.
