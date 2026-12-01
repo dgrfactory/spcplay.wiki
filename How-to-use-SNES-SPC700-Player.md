@@ -100,7 +100,7 @@
 
 ## Graphic indicator
 
-![SNES SPC700 Player](https://dgrfactory.jp/img/spcplay-006.png)
+![SNES SPC700 Player](https://dgrfactory.jp/img/spcplay-005.png)
 
 ### Mixer Bars
 
@@ -122,7 +122,6 @@
 * `E` : Echo ON
 * `P` : Pitch modulation ON
 * `N` : Noise ON
-* `X` : *(v2.21.5+)* Mute
 
 ## How to change settings without closing menu
 
@@ -169,7 +168,7 @@ Please adjust the following options in the "Settings" menu to suit your preferen
 
 * Bit : 32-bit (float)
   * Output results of SNESAPU's DSP processing without degradation.
-* Interpolation : Sinc Function
+* Interpolation : Band-limited Sinc Function *(v2.21.5+)* or Sinc Function
   * Restores the original waveform as closely as possible.
 * Feedback Mixer (Echo Feedback) : 75%
   * Adjusting the left/right balance of the echo.
@@ -261,14 +260,14 @@ spcplay.exe -rand
 This command saves the performance (waveform data) of an SPC file to an uncompressed wave (`.wav`) file.  
 You can save a separate `.wav` file for each channel.
 
-Notes: (*v2.21.0 - v2.21.2*)
+Notes: *(v2.21.0 - v2.21.2)*
 * You must start SPCPLAY before executing this command, as it is designed to operate an already running application.
 * If the target `.wav` file already exists, the command will do nothing. Use the `-f` option to force overwrite.
 * Since SPCPLAY is a GUI application, control returns immediately before the process completes.  
   To wait for completion (e.g., in a batch file), prefix the command with `start /wait`.
 * SNESAPU cannot perform playback and `.wav` output simultaneously due to its single-instance design.
 
-Notes: (*v2.21.3+*)
+Notes: *(v2.21.3+)*
 * If SPCPLAY is already running, it will output in GUI mode. If it is not running, it will output in CUI mode.  
   Note that SPCPLAY cannot be started while outputting a WAVE file in CUI mode.
 * If the target `.wav` file already exists, the command will do nothing. Use the `-f` option to force overwrite.
