@@ -12,7 +12,7 @@ Instead, this library focuses on high-quality audio output and a wide range of c
   * The song "Spirit of the Night" from "Secret of Mana" sounds exceptionally beautiful.
 * Extensive DSP customization options.
   * Change speed/pitch, mute channels, disable echo/surround/FIR/pitch modulation, and more.
-* 8-point Sinc interpolation.
+* 8-point Sinc/Band-limited Sinc interpolation.
   * Backported from v3.0, providing audio as clear as a CD without the muffled output of the actual device.
 * Low-pass filter with the same cut-off frequency and noise generator as the actual device.
   * It improves compatibility with the actual device and gives the output an analog feel.
