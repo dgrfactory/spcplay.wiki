@@ -236,3 +236,9 @@ This issue has been confirmed with the Hudson sound driver.
 If you experience problems with seeking, try setting it to 🟥OFF in the "Settings" - "Seek Time" - "Fast Seek" menu.  
 If you want to disable fast seek temporarily, hold down the Ctrl key while clicking the seek bar, [REW], or [FF] buttons.  
 Please note that as a side effect, the seek processing will be slower.
+
+## The SMTC dialog box displays "Unknown app".
+
+Windows 11 does not display the application title in the taskbar's media controls for EXE files located in unrecognized directories.  
+Even if it remains as "Unknown app", this will not affect the software's functionality.  
+If you would like to fix this, place a shortcut to SPCPLAY.EXE anywhere in the Start Menu folder.
