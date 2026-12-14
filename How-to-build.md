@@ -35,7 +35,11 @@ Required software for build:
 * [Free Pascal](https://www.freepascal.org/) 3.2.2
 
 Build commands:
-* In preparation...
+```
+windres.exe -l 0x411 -D "NDEBUG" -i spcplay.rc -o spcplay.res
+fpc.exe -dFREEPASCAL -Px86_64 -Twin64 -vewin -ospcplay.exe spcplay.dpr
+strip.exe -s -x spcplay.exe
+```
 
 ### Using Borland Delphi (i386/x86 build)
 
@@ -101,7 +105,7 @@ Depending on your environment or build configuration, you may need to adjust the
 **How to fix:** Edit the following in `DSP.asm`
 ```diff
 -   resb    DSP_ALIGN                                                           ;Force page alignment
-+   ALIGN  256, DB  0                                                           ;Force page alignment
++   ALIGNB  256                                                                 ;Force page alignment
 ```
 
 The builder may generate a map file.  
